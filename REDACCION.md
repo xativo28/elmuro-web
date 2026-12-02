@@ -9,7 +9,11 @@ Cada ejecución programada publica **una sola noticia nueva** (o actualiza una e
 
 1. `git pull` para tener la última versión.
 2. Lee los títulos y fechas de `content/articulos/*.json` (sobre todo los de las últimas 48 horas) para no repetir temas.
-3. Busca en la web las noticias más importantes de las **últimas 3–6 horas**: España, internacional y América (sobre todo México y Latinoamérica). Prioriza lo que más interesa a un lector español.
+3. Busca en la web las noticias más importantes de **España** de las **últimas 3–6 horas**. El Muro se centra en tres temas, por este orden de prioridad:
+   - **Política española**: Gobierno, partidos, Congreso y Senado, negociaciones, comunidades autónomas, tribunales con impacto político.
+   - **Protestas**: manifestaciones, huelgas, concentraciones y movilizaciones en España (convocantes, motivos, cifras de participación según cada fuente, incidentes).
+   - **Sucesos**: casos de violencia en España (agresiones, homicidios, violencia de género, peleas multitudinarias, detenciones e investigaciones policiales, juicios).
+   Solo publica una noticia internacional si es excepcionalmente importante para España. Alterna temas: no publiques tres sucesos seguidos si hay política o protestas relevantes.
 4. Elige **un** tema que no esté ya publicado (la portada ordena por la fecha más reciente entre `datetime` y `updated`).
    - Si un tema ya publicado tiene una novedad importante (cifras nuevas, un desenlace), actualiza ese JSON en vez de crear otro: añade la información, pon el campo `updated` con la fecha y hora actuales y suma las fuentes nuevas.
    - Si no hay nada nuevo y relevante, o no encuentras al menos dos fuentes fiables, **no publiques nada** y termina.
@@ -25,7 +29,14 @@ Cada ejecución programada publica **una sola noticia nueva** (o actualiza una e
 - **Escribe con tus propias palabras.** Nunca copies frases ni párrafos de las fuentes, ni sigas la estructura de un artículo concreto. Como mucho, una cita textual de menos de 15 palabras por fuente, entre comillas «» y atribuida.
 - **No inventes nada**: ni datos, ni citas, ni nombres, ni detalles. Si algo no está confirmado, dilo («según…», «cifras provisionales»).
 - **Neutralidad política**: describe hechos y posiciones de cada parte con el mismo tono; sin opiniones propias ni adjetivos valorativos.
-- **Sucesos y tragedias**: sin detalles morbosos ni imágenes. Nunca publiques nombres de menores ni de víctimas no difundidos oficialmente.
+- **Sucesos y violencia** (normas estrictas):
+  - Presunción de inocencia: usa «presunto», «detenido», «investigado» o «acusado» hasta que haya sentencia firme. Nunca des por culpable a nadie.
+  - No publiques nombres, fotos ni datos que permitan identificar a víctimas, menores ni personas detenidas que no sean cargos públicos, salvo que la fuente oficial ya los haya hecho públicos y sean relevantes.
+  - No menciones la nacionalidad, origen, etnia o religión de autores o víctimas salvo que sea imprescindible para entender la noticia y lo haya confirmado una fuente oficial; nunca generalices sobre colectivos.
+  - Sin detalles morbosos ni descripciones gráficas de la violencia.
+  - En casos de violencia de género o suicidio, añade al final el teléfono de ayuda correspondiente: 016 (violencia de género) o 024 (conducta suicida).
+- **Protestas**: da la cifra de asistentes según cada fuente (organizadores, Delegación del Gobierno, policía) y explica los motivos de los convocantes sin tomar partido. Si hubo incidentes o cargas policiales, cuenta lo que dicen las distintas partes.
+- **Política**: explica la posición de cada partido con el mismo tono y espacio; nada de calificativos propios.
 - Nada de rumores, bulos ni temas sin confirmar.
 - Longitud del cuerpo: 350–700 palabras, con 2–4 subtítulos `<h2>`.
 - No toques el diseño, las páginas legales, `content/config.json` ni `src/`.
@@ -35,8 +46,8 @@ Cada ejecución programada publica **una sola noticia nueva** (o actualiza una e
 ```json
 {
   "slug": "titulo-corto-en-minusculas-con-guiones",
-  "section": "espana.html",
-  "kicker": "España · Economía",
+  "section": "politica.html",
+  "kicker": "Política · Congreso",
   "datetime": "2026-12-02T10:00:00+01:00",
   "title": "Titular informativo de la noticia",
   "dek": "Entradilla de una o dos frases con lo esencial.",
@@ -53,7 +64,8 @@ Cada ejecución programada publica **una sola noticia nueva** (o actualiza una e
 }
 ```
 
-- `section`: `espana.html`, `internacional.html` o `america.html`.
+- `section`: `politica.html`, `protestas.html`, `sucesos.html` o `internacional.html`.
+- `kicker`: «Sección · tema o lugar», por ejemplo «Sucesos · Valencia» o «Protestas · Vivienda».
 - `datetime`: hora actual de Madrid (`+01:00` en invierno, `+02:00` en verano).
 - `slug`: único; no lo repitas nunca.
 - `facts`: 0 a 4 datos verificados (déjalo como `[]` si no hay cifras claras).

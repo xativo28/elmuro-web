@@ -6,8 +6,8 @@ OUT = os.path.join(ROOT, "site")
 DOMAIN = "https://elmuronoticias.com"   # cámbialo por tu dominio
 SITE = "El Muro"
 
-NAV = [("index.html", "Portada"), ("espana.html", "España"), ("internacional.html", "Internacional"),
-       ("america.html", "América"), ("quienes-somos.html", "Quiénes somos")]
+NAV = [("index.html", "Portada"), ("politica.html", "Política"), ("protestas.html", "Protestas"),
+       ("sucesos.html", "Sucesos"), ("internacional.html", "Internacional"), ("quienes-somos.html", "Quiénes somos")]
 
 def ad(kind, fmt="auto", label="Anuncio adaptable", layout=None):
     lay = f' data-layout="{layout}"' if layout else ""
@@ -210,13 +210,14 @@ home = f"""
     <aside class="side">{ad("tall", "vertical", "Anuncio 300×600")}</aside>
   </div>
 </div>"""
-page("index.html", f"{SITE} | Noticias de España y del mundo",
-     "Noticias de actualidad de España, América y el resto del mundo, explicadas con claridad y con sus fuentes.", home, "index.html")
+page("index.html", f"{SITE} | Noticias de España",
+     "Noticias de España: política, protestas y sucesos, explicadas con claridad y con sus fuentes.", home, "index.html")
 
 # ---------- Secciones ----------
-SECTIONS = {"espana.html": ("España", "Política, sociedad y economía en España."),
-            "internacional.html": ("Internacional", "Europa, Asia, Oriente Medio, África y el resto del mundo."),
-            "america.html": ("América", "México, Latinoamérica y Norteamérica.")}
+SECTIONS = {"politica.html": ("Política", "Gobierno, partidos, Parlamento y tribunales en España."),
+            "protestas.html": ("Protestas", "Manifestaciones, huelgas y movilizaciones en España."),
+            "sucesos.html": ("Sucesos", "Casos de violencia, investigaciones policiales y juicios en España."),
+            "internacional.html": ("Internacional", "Las noticias del mundo que más afectan a España.")}
 for fn, (name, desc) in SECTIONS.items():
     items = [a for a in A if a["section"] == fn]
     lst = "".join(card(a) for a in items) or '<p>Aún no hay noticias en esta sección.</p>'
@@ -233,7 +234,7 @@ F = lambda t: OWNER[t] if OWNER.get(t) else f'<span class="fill">{t}</span>'
 page("quienes-somos.html", f"Quiénes somos | {SITE}", f"Quiénes hacen {SITE} y cómo trabajamos.", f"""
 <div class="wrap"><section class="page">
 <h1>Quiénes somos</h1>
-<p class="dek">{SITE} es un medio digital independiente que explica la actualidad de España, América y el resto del mundo de forma clara y breve.</p>
+<p class="dek">{SITE} es un medio digital independiente centrado en la actualidad de España: política, protestas y sucesos, contados de forma clara y con sus fuentes.</p>
 <h2>Cómo trabajamos</h2>
 <ul>
 <li>Redactamos nuestras propias noticias a partir de fuentes oficiales y de agencias y medios de referencia, y enlazamos siempre esas fuentes al final de cada artículo.</li>
@@ -305,7 +306,7 @@ with open(os.path.join(OUT, "ads.txt"), "w") as f:
     f.write(f"google.com, {CONFIG['adsense_client'].replace('ca-pub', 'pub')}, DIRECT, f08c47fec0942fa0\n")
 with open(os.path.join(OUT, "robots.txt"), "w") as f:
     f.write(f"User-agent: *\nAllow: /\n\nSitemap: {DOMAIN}/sitemap.xml\n")
-urls = ["index.html", "espana.html", "internacional.html", "america.html", "quienes-somos.html", "contacto.html",
+urls = ["index.html"] + list(SECTIONS) + ["quienes-somos.html", "contacto.html",
         "aviso-legal.html", "privacidad.html"] + [f'noticias/{a["slug"]}.html' for a in A]
 with open(os.path.join(OUT, "sitemap.xml"), "w") as f:
     f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
