@@ -108,3 +108,12 @@ footer a{padding:6px 0;display:inline-block}
 .cards{grid-template-columns:minmax(0,1fr)}.card,.card+.card{padding:20px 0;border-right:0;border-bottom:1px solid var(--line)}.card:last-child{border-bottom:0}}
 @media(max-width:600px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(3){padding-left:0}.facts div:nth-child(n+3){border-top:1px solid var(--line)}table{font-size:13px}}
 @media(prefers-reduced-motion:no-preference){.trace{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw 2.4s ease-out .2s forwards}@keyframes draw{to{stroke-dashoffset:0}}}
+
+/* Fotos de las noticias (Wikimedia Commons, con crédito) */
+.photo{margin:20px 0 0}
+.photo img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:var(--paper)}
+.photo figcaption{font:400 13px/1.45 Archivo,sans-serif;color:var(--mute);padding:8px 0 0}
+.photo figcaption a{color:inherit}
+.lead .photo{margin:0}
+.card .thumb{display:block;margin-bottom:12px}
+.card .thumb img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:var(--paper)}

@@ -62,6 +62,7 @@ Cada ejecución programada (6 al día, de 8:30 a 23:30) publica **hasta 2 notici
   "dek": "Entradilla de una o dos frases con lo esencial.",
   "summary": "Resumen de una frase para la portada.",
   "figure": "",
+  "foto": "congreso-fachada",
   "facts": [
     {"etiqueta": "Dato clave", "valor": "12 %", "nota": "Explicación corta"}
   ],
@@ -81,3 +82,15 @@ Cada ejecución programada (6 al día, de 8:30 a 23:30) publica **hasta 2 notici
 - `figure`: déjalo vacío `""`.
 - `body`: HTML sencillo (`<p>`, `<h2>`, `<ul><li>`, `<strong>`, `<blockquote>`). Pon `<!--ANUNCIO-->` una vez, tras el segundo párrafo.
 - `src`: todas las fuentes usadas, con URL real.
+- `foto` (**obligatorio siempre que haya una adecuada**): el `id` de una foto de `content/fotos.json`. Ver la sección «Fotos».
+
+## Fotos (obligatorio)
+
+Cada noticia debe llevar foto. Usa **solo** las fotos de la biblioteca `content/fotos.json`: todas tienen licencia libre de Wikimedia Commons ya verificada, y la web añade sola el pie y el crédito del autor.
+
+- Elige la foto cuyos `temas` y `pie` mejor encajen con la noticia: el lugar o la institución protagonista (Congreso, sede del partido, tribunal, cuerpo policial que investiga, bomberos o ambulancia en un suceso…). Escribe solo su `id`: `"foto": "tribunal-supremo"`.
+- Si ninguna encaja de verdad, elige la más neutra relacionada (por ejemplo `congreso-fachada` para política nacional, `policia-nacional` o `guardia-civil` para sucesos según quién investigue). Solo si ninguna tiene relación, omite el campo.
+- Si la foto podría confundirse con el hecho (por ejemplo, un camión de bomberos en un incendio), añade `"foto_pie"` aclarándolo: «Un camión de bomberos (imagen de archivo, no corresponde a este incendio)».
+- Intenta no repetir la misma foto que las dos noticias más recientes si hay otra adecuada.
+- **Prohibido** usar cualquier otra imagen: ni fotos de agencias, periódicos, redes sociales o Google Imágenes (tienen derechos de autor), ni retratos de personas, víctimas, detenidos o menores. No edites `content/fotos.json`.
+

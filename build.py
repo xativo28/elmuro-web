@@ -129,6 +129,8 @@ PUBLISHER = {"@type": "NewsMediaOrganization", "name": SITE, "url": f"{DOMAIN}/"
 
 # ---------- Imagen propia de cada noticia (titular sobre fondo de la marca) ----------
 def card_url(a):
+    if foto_ok(a):
+        return a["foto"]["url"]
     return f'{DOMAIN}/assets/cards/{a["slug"]}.png' if a.get("_card") else f"{DOMAIN}/assets/og.png"
 
 def make_card(a):
@@ -193,6 +195,18 @@ for fn in os.listdir(os.path.join(CONTENT, "articulos")):
         A.append(json.load(open(os.path.join(CONTENT, "articulos", fn), encoding="utf-8")))
 A.sort(key=lambda a: max(a["datetime"], a.get("updated", "")), reverse=True)
 BRIEFS = json.load(open(os.path.join(CONTENT, "breves.json"), encoding="utf-8"))
+# Fotos: "foto" puede ser el id de una foto de content/fotos.json (lo normal) o un objeto completo.
+FOTOS = {f["id"]: f for f in json.load(open(os.path.join(CONTENT, "fotos.json"), encoding="utf-8"))}
+for _a in A:
+    _f = _a.get("foto")
+    if isinstance(_f, str):
+        if _f in FOTOS:
+            _a["foto"] = dict(FOTOS[_f])
+        else:
+            print("Aviso: foto desconocida", _f, "en", _a["slug"]); _a.pop("foto")
+    if isinstance(_a.get("foto"), dict):
+        _a["foto"] = dict(_a["foto"])
+        _a["foto"]["pie"] = _a.get("foto_pie") or (_a["foto"].get("pie", "").rstrip(".") + " (imagen de archivo)").strip()
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
 
 def date_es(d, hora=False):
@@ -205,7 +219,42 @@ def date_es(d, hora=False):
 UPDATED = max(a.get("updated", a["datetime"]) for a in A)[:10]
 UPDATED_TXT = date_es(UPDATED)
 
+LICENSES = {"CC BY-SA 4.0": "https://creativecommons.org/licenses/by-sa/4.0/deed.es",
+            "CC BY-SA 3.0": "https://creativecommons.org/licenses/by-sa/3.0/deed.es",
+            "CC BY-SA 2.5": "https://creativecommons.org/licenses/by-sa/2.5/deed.es",
+            "CC BY-SA 2.0": "https://creativecommons.org/licenses/by-sa/2.0/deed.es",
+            "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/deed.es",
+            "CC BY 3.0": "https://creativecommons.org/licenses/by/3.0/deed.es",
+            "CC BY 2.0": "https://creativecommons.org/licenses/by/2.0/deed.es",
+            "CC BY-SA 3.0 es": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.es",
+            "CC0": "https://creativecommons.org/publicdomain/zero/1.0/deed.es"}
+
+def esc(t):
+    return html.escape(str(t or ""), quote=True)
+
+def foto_ok(a):
+    f = a.get("foto") or {}
+    return bool(f.get("url", "").startswith("https://upload.wikimedia.org/") and f.get("autor") and f.get("licencia") and f.get("pagina"))
+
+def foto_credit(f):
+    lic = esc(f["licencia"]); href = LICENSES.get(f["licencia"])
+    lic_html = f'<a href="{href}" rel="noopener license">{lic}</a>' if href else lic
+    return f'Foto: {esc(f["autor"])} / <a href="{esc(f["pagina"])}" rel="noopener">Wikimedia Commons</a> ({lic_html})'
+
+def foto_img(a, cls="", eager=False):
+    f = a["foto"]
+    load = 'fetchpriority="high"' if eager else 'loading="lazy"'
+    return f'<img class="{cls}" src="{esc(f["url"])}" alt="{esc(f.get("alt", ""))}" width="1280" height="720" {load} decoding="async" referrerpolicy="no-referrer">'
+
+def foto_figure(a, eager=True):
+    f = a["foto"]
+    pie = esc(f.get("pie", ""))
+    return (f'<figure class="photo">{foto_img(a, eager=eager)}'
+            f'<figcaption>{pie + " · " if pie else ""}{foto_credit(f)}</figcaption></figure>')
+
 def figure(a):
+    if foto_ok(a) and not a.get("figure"):
+        return foto_figure(a)
     if a.get("figure") == "hemiciclo":
         return hemicycle()
     if a.get("figure") == "sismograma":
@@ -259,9 +308,10 @@ for a in A:
 # ---------- Portada ----------
 lead, rest = A[0], A[1:7]
 older = A[7:30]
-card = lambda a: f'<div class="card"><p class="kicker">{a["kicker"]}</p><h3><a href="noticias/{a["slug"]}.html">{a["title"]}</a></h3><p>{a["summary"]}</p><p class="meta">{date_es(a["datetime"], True)}</p></div>'
+card = lambda a: (f'<div class="card">' + (f'<a class="thumb" href="noticias/{a["slug"]}.html" tabindex="-1" aria-hidden="true">{foto_img(a)}</a>' if foto_ok(a) else "") +
+    f'<p class="kicker">{a["kicker"]}</p><h3><a href="noticias/{a["slug"]}.html">{a["title"]}</a></h3><p>{a["summary"]}</p><p class="meta">{date_es(a["datetime"], True)}</p></div>')
 cards = "".join(card(a) for a in rest)
-lead_fig = figure(lead) if lead.get("figure") else ""
+lead_fig = figure(lead) if (lead.get("figure") or foto_ok(lead)) else ""
 lead_side = f'<a href="noticias/{lead["slug"]}.html" aria-label="Leer la noticia" style="text-decoration:none">{lead_fig}</a>' if lead_fig else \
     '<div class="side"><h2>Lo esencial</h2><ul style="font-size:17px">' + "".join(f'<li>{s}</li>' for s in lead.get("side", [])) + '</ul></div>'
 briefs = "".join(f'<li><b>{b["pais"]}</b>{b["texto"]} <a class="meta" href="{b["url"]}" rel="noopener">Fuente</a></li>' for b in BRIEFS)

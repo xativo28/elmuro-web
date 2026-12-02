@@ -1,0 +1,290 @@
+[
+  {
+    "id": "congreso-fachada",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Congreso_de_los_Diputados_%28Espa%C3%B1a%29_17.jpg/1280px-Congreso_de_los_Diputados_%28Espa%C3%B1a%29_17.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados_(Espa%C3%B1a)_17.jpg",
+    "autor": "Luis García (Zaqarbal)",
+    "licencia": "CC BY-SA 4.0",
+    "alt": "Fachada del Palacio de las Cortes, sede del Congreso de los Diputados, en Madrid",
+    "pie": "Fachada del Congreso de los Diputados, en Madrid",
+    "temas": [
+      "congreso",
+      "investidura",
+      "parlamento",
+      "leyes",
+      "votación",
+      "diputados",
+      "gobierno",
+      "partidos"
+    ]
+  },
+  {
+    "id": "congreso-columnas",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Congreso_de_los_Diputados_%28Espa%C3%B1a%29_05.jpg/1280px-Congreso_de_los_Diputados_%28Espa%C3%B1a%29_05.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados_(Espa%C3%B1a)_05.jpg",
+    "autor": "Yann Droneaud",
+    "licencia": "CC BY-SA 2.0",
+    "alt": "Columnas y frontón de la fachada del Congreso de los Diputados",
+    "pie": "Detalle de la fachada del Congreso de los Diputados",
+    "temas": [
+      "congreso",
+      "investidura",
+      "parlamento",
+      "partidos",
+      "pactos"
+    ]
+  },
+  {
+    "id": "senado",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Senado_de_Espa%C3%B1a_%28edificio_antiguo%29_01.jpg/1280px-Senado_de_Espa%C3%B1a_%28edificio_antiguo%29_01.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Senado_de_Espa%C3%B1a_(edificio_antiguo)_01.jpg",
+    "autor": "Luis García (Zaqarbal)",
+    "licencia": "CC BY-SA 3.0 es",
+    "alt": "Edificio histórico del Senado de España, en Madrid",
+    "pie": "Sede del Senado, en Madrid",
+    "temas": [
+      "senado",
+      "cortes",
+      "parlamento",
+      "leyes"
+    ]
+  },
+  {
+    "id": "moncloa",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Fachada_del_edificio_del_Consejo_de_Ministros%2C_Complejo_de_la_Moncloa.jpg/1280px-Fachada_del_edificio_del_Consejo_de_Ministros%2C_Complejo_de_la_Moncloa.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Fachada_del_edificio_del_Consejo_de_Ministros,_Complejo_de_la_Moncloa.jpg",
+    "autor": "Presidencia del Gobierno de España / Fernando Calvo",
+    "licencia": "Attribution",
+    "alt": "Edificio del Consejo de Ministros en el Complejo de la Moncloa",
+    "pie": "Edificio del Consejo de Ministros, en el Complejo de la Moncloa",
+    "temas": [
+      "gobierno",
+      "moncloa",
+      "consejo de ministros",
+      "presidente",
+      "traspaso"
+    ]
+  },
+  {
+    "id": "sede-pp",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Sede_Partido_Popular_Calle_G%C3%A9nova_de_Madrid.jpg/1280px-Sede_Partido_Popular_Calle_G%C3%A9nova_de_Madrid.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Sede_Partido_Popular_Calle_G%C3%A9nova_de_Madrid.jpg",
+    "autor": "Historiadeafricad",
+    "licencia": "CC BY-SA 4.0",
+    "alt": "Sede nacional del Partido Popular en la calle Génova de Madrid",
+    "pie": "Sede nacional del PP, en la calle Génova de Madrid",
+    "temas": [
+      "pp",
+      "partido popular",
+      "génova",
+      "feijóo"
+    ]
+  },
+  {
+    "id": "sede-psoe",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Sede_del_PSOE_%28Madrid%29_01.jpg/1280px-Sede_del_PSOE_%28Madrid%29_01.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Sede_del_PSOE_(Madrid)_01.jpg",
+    "autor": "Luis García (Zaqarbal)",
+    "licencia": "CC BY-SA 3.0",
+    "alt": "Sede federal del PSOE en la calle Ferraz de Madrid",
+    "pie": "Sede federal del PSOE, en la calle Ferraz de Madrid",
+    "temas": [
+      "psoe",
+      "ferraz",
+      "socialistas",
+      "gestora",
+      "comité federal"
+    ]
+  },
+  {
+    "id": "tribunal-supremo",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Tribunal_Supremo_de_Espa%C3%B1a_%28Madrid%29_01.jpg/1280px-Tribunal_Supremo_de_Espa%C3%B1a_%28Madrid%29_01.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Tribunal_Supremo_de_Espa%C3%B1a_(Madrid)_01.jpg",
+    "autor": "Luis García (Zaqarbal)",
+    "licencia": "CC BY-SA 3.0",
+    "alt": "Fachada del Palacio de las Salesas Reales, sede del Tribunal Supremo, en Madrid",
+    "pie": "Sede del Tribunal Supremo, en Madrid",
+    "temas": [
+      "supremo",
+      "tribunales",
+      "justicia",
+      "juicio",
+      "sentencia",
+      "aforados"
+    ]
+  },
+  {
+    "id": "audiencia-nacional",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Salas_de_la_Audiencia_Nacional_en_el_pol%C3%ADgono_de_San_Fernando_de_Henares.jpg/1280px-Salas_de_la_Audiencia_Nacional_en_el_pol%C3%ADgono_de_San_Fernando_de_Henares.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Salas_de_la_Audiencia_Nacional_en_el_pol%C3%ADgono_de_San_Fernando_de_Henares.jpg",
+    "autor": "Luisangelzas",
+    "licencia": "CC BY-SA 4.0",
+    "alt": "Entrada de las salas de la Audiencia Nacional en San Fernando de Henares",
+    "pie": "Sede de la Audiencia Nacional en San Fernando de Henares (Madrid)",
+    "temas": [
+      "audiencia nacional",
+      "terrorismo",
+      "corrupción",
+      "narcotráfico",
+      "juicio",
+      "tribunales"
+    ]
+  },
+  {
+    "id": "juzgados-plaza-castilla",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Madrid%2C_juzgados_%28003%29.jpg/1280px-Madrid%2C_juzgados_%28003%29.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Madrid,_juzgados_(003).jpg",
+    "autor": "Juandev",
+    "licencia": "CC BY-SA 4.0",
+    "alt": "Edificio de los juzgados de Plaza de Castilla, en Madrid",
+    "pie": "Juzgados de Plaza de Castilla, en Madrid",
+    "temas": [
+      "juzgado",
+      "juez",
+      "instrucción",
+      "madrid",
+      "declaración",
+      "tribunales"
+    ]
+  },
+  {
+    "id": "palacio-justicia-bcn",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Barcelona_palacio_justicia.jpg/1280px-Barcelona_palacio_justicia.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Barcelona_palacio_justicia.jpg",
+    "autor": "Isiwal",
+    "licencia": "CC BY-SA 3.0",
+    "alt": "Fachada del Palacio de Justicia de Barcelona entre árboles",
+    "pie": "Palacio de Justicia de Barcelona",
+    "temas": [
+      "barcelona",
+      "cataluña",
+      "audiencia",
+      "tsjc",
+      "juicio",
+      "sentencia",
+      "tribunales"
+    ]
+  },
+  {
+    "id": "guardia-civil",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Guardia_civil_car_102.jpg/1280px-Guardia_civil_car_102.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Guardia_civil_car_102.jpg",
+    "autor": "Dickelbers",
+    "licencia": "CC BY-SA 4.0",
+    "alt": "Coche patrulla de la Guardia Civil en una carretera",
+    "pie": "Un vehículo de la Guardia Civil",
+    "temas": [
+      "guardia civil",
+      "uco",
+      "investigación",
+      "detenidos",
+      "operación",
+      "carretera",
+      "sucesos"
+    ]
+  },
+  {
+    "id": "policia-nacional",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Jornadas_Policiales_de_Vigo%2C_22-28_de_junio_de_2012_%287419983712%29.jpg/1280px-Jornadas_Policiales_de_Vigo%2C_22-28_de_junio_de_2012_%287419983712%29.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Jornadas_Policiales_de_Vigo,_22-28_de_junio_de_2012_(7419983712).jpg",
+    "autor": "Contando Estrelas from Vigo, España",
+    "licencia": "CC BY-SA 2.0",
+    "alt": "Furgón de la Policía Nacional aparcado",
+    "pie": "Un vehículo de la Policía Nacional",
+    "temas": [
+      "policía nacional",
+      "detenidos",
+      "operación",
+      "investigación",
+      "sucesos",
+      "agresión",
+      "homicidio"
+    ]
+  },
+  {
+    "id": "mossos",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/SEAT_Arona_-_Mossos_d%27Esquadra.jpg/1280px-SEAT_Arona_-_Mossos_d%27Esquadra.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:SEAT_Arona_-_Mossos_d'Esquadra.jpg",
+    "autor": "Brian Adamson",
+    "licencia": "CC BY 2.0",
+    "alt": "Coche patrulla de los Mossos d'Esquadra en una calle",
+    "pie": "Un coche de los Mossos d'Esquadra",
+    "temas": [
+      "mossos",
+      "cataluña",
+      "barcelona",
+      "detenidos",
+      "investigación",
+      "sucesos"
+    ]
+  },
+  {
+    "id": "bomberos",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Cami%C3%B3_de_bombers_Almenar_2014-06-08_18-58.JPG/1280px-Cami%C3%B3_de_bombers_Almenar_2014-06-08_18-58.JPG",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cami%C3%B3_de_bombers_Almenar_2014-06-08_18-58.JPG",
+    "autor": "Chixoy",
+    "licencia": "CC BY-SA 3.0",
+    "alt": "Camión de bomberos de los Bombers de la Generalitat",
+    "pie": "Un camión de bomberos",
+    "temas": [
+      "incendio",
+      "bomberos",
+      "fuego",
+      "explosión",
+      "rescate",
+      "sucesos"
+    ]
+  },
+  {
+    "id": "ambulancia",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Ambulancia-samur-leon-villadiego-junio-2021-a.jpg/1280px-Ambulancia-samur-leon-villadiego-junio-2021-a.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ambulancia-samur-leon-villadiego-junio-2021-a.jpg",
+    "autor": "MottaW",
+    "licencia": "CC0",
+    "alt": "Ambulancia aparcada junto a un edificio",
+    "pie": "Una ambulancia",
+    "temas": [
+      "heridos",
+      "accidente",
+      "atropello",
+      "emergencias",
+      "sanitarios",
+      "sucesos",
+      "muertos"
+    ]
+  },
+  {
+    "id": "generalitat",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Barcelona_-_Palau_de_la_Generalitat_1.JPG/1280px-Barcelona_-_Palau_de_la_Generalitat_1.JPG",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Palau_de_la_Generalitat_1.JPG",
+    "autor": "Zarateman",
+    "licencia": "CC0",
+    "alt": "Fachada del Palau de la Generalitat de Catalunya iluminada de noche",
+    "pie": "Palau de la Generalitat, en Barcelona",
+    "temas": [
+      "generalitat",
+      "cataluña",
+      "govern",
+      "independentismo",
+      "junts",
+      "erc",
+      "puigdemont"
+    ]
+  },
+  {
+    "id": "puerta-del-sol",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Real_Casa_de_Correos%2C_Madrid%2C_Espa%C3%B1a%2C_2023-01-03%2C_DD_81.jpg/1280px-Real_Casa_de_Correos%2C_Madrid%2C_Espa%C3%B1a%2C_2023-01-03%2C_DD_81.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Real_Casa_de_Correos,_Madrid,_Espa%C3%B1a,_2023-01-03,_DD_81.jpg",
+    "autor": "Diego Delso",
+    "licencia": "CC BY-SA 4.0",
+    "alt": "Real Casa de Correos en la Puerta del Sol de Madrid",
+    "pie": "Real Casa de Correos, sede del Gobierno de la Comunidad de Madrid",
+    "temas": [
+      "comunidad de madrid",
+      "ayuso",
+      "puerta del sol",
+      "madrid",
+      "manifestación madrid"
+    ]
+  }
+]
