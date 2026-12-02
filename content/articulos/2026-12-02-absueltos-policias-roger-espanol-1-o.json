@@ -1,0 +1,28 @@
+{
+  "slug": "absueltos-policias-roger-espanol-1-o",
+  "section": "sucesos.html",
+  "kicker": "Sucesos · Barcelona",
+  "datetime": "2026-12-02T14:41:00+01:00",
+  "title": "La Audiencia de Barcelona absuelve a los cuatro policías juzgados por la pérdida de un ojo de Roger Español el 1-O",
+  "dek": "El tribunal no aprecia delito en la actuación de los agentes durante el referéndum de 2017. La Fiscalía y la Abogacía del Estado pedían la absolución; las acusaciones reclamaban entre 12 y 13 años de cárcel.",
+  "summary": "La única causa por las cargas del 1-O que llegó a juicio termina con la absolución de los cuatro agentes de la Policía Nacional.",
+  "figure": "",
+  "facts": [
+    {"etiqueta": "Acusados", "valor": "4 policías", "nota": "El tirador, un inspector y dos subinspectores"},
+    {"etiqueta": "Penas pedidas", "valor": "12-13 años", "nota": "Por las acusaciones particular y populares"},
+    {"etiqueta": "Sentencia", "valor": "160 páginas", "nota": "Sección segunda de la Audiencia de Barcelona"}
+  ],
+  "side": [
+    "Es el único caso de las cargas del 1-O que llegó a juicio, al quedar fuera de la amnistía.",
+    "La Fiscalía y la Abogacía del Estado sostuvieron que los agentes actuaron en cumplimiento del deber.",
+    "Irídia, Òmnium y la ANC ejercían la acusación popular junto a la defensa de Español."
+  ],
+  "body": "<p>La Audiencia Provincial de Barcelona ha absuelto a los cuatro agentes de la Policía Nacional que fueron juzgados por la lesión que hizo perder la visión de un ojo a Roger Español, alcanzado por una pelota de goma durante las cargas del referéndum independentista del 1 de octubre de 2017 en Barcelona. La sentencia, notificada este miércoles a las partes, absuelve a los acusados con todos los pronunciamientos favorables.</p>\n<p>Los acusados eran el agente que efectuó el disparo, un inspector y dos subinspectores. Se enfrentaban a acusaciones por lesiones agravadas por la pérdida de un órgano principal, torturas y delitos contra la integridad moral.</p>\n<!--ANUNCIO-->\n<h2>Los argumentos del tribunal</h2>\n<p>La sentencia, de unas 160 páginas y dictada por la sección segunda que preside el magistrado José Carlos Iglesias, rechaza que los agentes cometieran los delitos de los que se les acusaba. Según Tot Barcelona, la clave del fallo es que el tribunal no aprecia dolo eventual, es decir, no considera probado que los policías asumieran que con su actuación podían mutilar o herir gravemente a alguien. En el juicio, los peritos de la Guardia Civil declararon que no es posible prever dónde terminará una pelota de goma.</p>\n<p>Los agentes alegaron durante la vista que se encontraban en una situación de peligro y que retrocedían hacia sus furgones en la calle Ramon Llull mientras, según su versión, les lanzaban objetos. El tirador admitió que no podía precisar la distancia exacta del disparo, que situó en torno a 15 metros.</p>\n<h2>Posiciones de las partes</h2>\n<p>La Fiscalía y la Abogacía del Estado defendieron la absolución al entender que los policías actuaron en cumplimiento de su deber y que su intervención no fue desproporcionada ante la hostilidad de parte de los concentrados. En el otro lado, la defensa de Roger Español y las entidades Irídia, Òmnium Cultural y la Assemblea Nacional Catalana, que ejercían la acusación popular, pedían entre 12 y 13 años de prisión e inhabilitación, además de una indemnización superior a 320.000 euros, según Naiz.</p>\n<p>Español, que tras los hechos fue candidato de Junts al Senado, ha denunciado en entrevistas anteriores lo que considera un trato sesgado del Estado en este caso. Los representantes de Irídia, Òmnium, la ANC y la plataforma Stop Bales de Goma tenían previsto valorar la sentencia a la salida del Palau de Justícia. La resolución no es firme y puede ser recurrida.</p>\n<h2>La única causa del 1-O que llegó a juicio</h2>\n<p>Este proceso era el único de los abiertos por las cargas policiales del 1-O que llegó a la vista oral. La ley de amnistía excluye expresamente los actos dolosos que causen la pérdida o la inutilidad de un órgano, por lo que el tribunal descartó aplicarla a los agentes. Roger Español, que también fue procesado por atentado contra la autoridad por aquellos hechos, sí quedó amnistiado.</p>",
+  "src": [
+    {"titulo": "Telecinco: la Audiencia de Barcelona absuelve a los cuatro policías", "url": "https://www.telecinco.es/noticias/catalunya/20261202/audiencia-provincial-barcelona-absuelve-cuatro-policias-juzgados-pelota-goma-roger-espanol-referemdum-1-o_18_020874189.html"},
+    {"titulo": "ElNacional.cat: composición del tribunal y posiciones de las partes", "url": "https://www.elnacional.cat/es/sociedad/absueltos-cuatro-policias-espanoles-juzgados-haber-mutilado-roger-espanol-1-o_1734557_102.html"},
+    {"titulo": "Tot Barcelona: extensión de la sentencia y ausencia de dolo eventual", "url": "https://www.totbarcelona.cat/es/politica-es/absueltos-los-policias-acusados-de-dejar-sin-un-ojo-a-roger-espanol-el-1-o-758739/"},
+    {"titulo": "Naiz: acusaciones, penas e indemnización solicitadas y exclusión de la amnistía", "url": "https://www.naiz.eus/info/noticia/20261202/absueltos-los-cuatro-policias-juzgados-por-dejar-tuerto-a-roger-espanol-el-1-o"},
+    {"titulo": "EFE (vía Infobae): temas del día, 14.00", "url": "https://www.infobae.com/espana/agencias/2026/12/02/temas-del-dia-de-efe-espana-del-miercoles-2-de-diciembre-de-2026-1400-horas/"}
+  ]
+}
