@@ -3,7 +3,7 @@
 Este repositorio es la web de noticias **El Muro** (https://elmuronoticias.com).
 Netlify publica automáticamente la carpeta `site/` cada vez que se hace `git push` a `main`.
 
-Cada ejecución programada (6 al día, de 8:30 a 23:30) publica **hasta 2 noticias nuevas, de secciones distintas** (o actualiza una existente si hay novedades importantes) y renueva los breves del día. Elige primero las secciones que lleven más tiempo sin noticia nueva. Si en una sección no hay nada nuevo, relevante y confirmado, no publiques en ella: es mejor 0 o 1 noticia buena que 2 flojas.
+Cada ejecución programada (6 al día, de 8:30 a 23:30) publica **hasta 2 noticias nuevas, las de mayor repercusión del momento** (o actualiza una existente si hay novedades importantes) y renueva los breves del día. Si en una sección no hay nada nuevo, relevante y confirmado, no publiques en ella: es mejor 0 o 1 noticia buena que 2 flojas.
 
 ## Pasos de cada ejecución
 
@@ -13,8 +13,17 @@ Cada ejecución programada (6 al día, de 8:30 a 23:30) publica **hasta 2 notici
    - **Política española**: Gobierno, partidos, Congreso y Senado, negociaciones, comunidades autónomas, tribunales con impacto político.
    - **Protestas**: manifestaciones, huelgas, concentraciones y movilizaciones en España (convocantes, motivos, cifras de participación según cada fuente, incidentes).
    - **Sucesos**: casos de violencia en España (agresiones, homicidios, violencia de género, peleas multitudinarias, detenciones e investigaciones policiales, juicios).
-   Solo publica una noticia internacional si es excepcionalmente importante para España. Reparte entre Política, Protestas y Sucesos: no publiques dos de la misma sección en una ejecución.
-4. Elige **uno o dos** temas de secciones distintas que no estén ya publicados (la portada ordena por la fecha más reciente entre `datetime` y `updated`).
+   Solo publica una noticia internacional si es excepcionalmente importante para España.
+
+   **Elige siempre las noticias de MAYOR REPERCUSIÓN.** Antes de decidir, haz una lista de 5–8 candidatas y ordénalas por repercusión según estas señales:
+   - Aparece destacada a la vez en las portadas de varios medios nacionales (RTVE, EFE, Europa Press, El País, El Mundo, ABC, La Vanguardia, elDiario.es, 20minutos, El Confidencial…).
+   - Afecta a mucha gente (leyes, pactos de gobierno, huelgas generales o de sectores grandes, transporte, vivienda, sanidad, educación).
+   - Implica a figuras o instituciones de primer nivel (Gobierno, líderes de partidos, Congreso, Tribunal Supremo, Casa Real).
+   - Provoca reacciones oficiales, debate político o seguimiento en directo.
+   - En sucesos: casos con gran impacto social o informativo (no los más morbosos).
+   Publica las 1–2 de mayor repercusión. Como desempate, prefiere secciones distintas y las que lleven más tiempo sin noticia nueva. Solo publica dos de la misma sección si las dos son claramente las más importantes del momento.
+   La repercusión nunca justifica saltarse las normas: nada de rumores, morbo ni temas sin confirmar.
+4. Elige los **uno o dos** temas de mayor repercusión que no estén ya publicados (la portada ordena por la fecha más reciente entre `datetime` y `updated`).
    - Si un tema ya publicado tiene una novedad importante (cifras nuevas, un desenlace), actualiza ese JSON en vez de crear otro: añade la información, pon el campo `updated` con la fecha y hora actuales y suma las fuentes nuevas.
    - Si no hay nada nuevo y relevante, o no encuentras al menos dos fuentes fiables, **no publiques nada** y termina.
 5. Investiga el tema en **al menos 2–3 fuentes fiables e independientes** (agencias como EFE, Reuters, AP o AFP, medios de referencia y fuentes oficiales). Comprueba cada cifra, nombre y fecha.
