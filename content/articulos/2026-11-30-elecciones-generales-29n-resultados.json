@@ -1,0 +1,62 @@
+{
+  "slug": "elecciones-generales-29n-resultados",
+  "section": "espana.html",
+  "kicker": "España · Elecciones 29N",
+  "date": "2026-11-30",
+  "title": "El PP gana las elecciones y suma mayoría absoluta con Vox; Sánchez deja el liderazgo del PSOE",
+  "dek": "El partido de Feijóo logra 132 escaños, cinco menos que en 2023, pero con los 52 de Vox supera los 176 necesarios para gobernar. La participación rozó el 80 %.",
+  "summary": "El PP logra 132 escaños y, con los 52 de Vox, supera la mayoría absoluta. Sánchez deja la secretaría general del PSOE.",
+  "figure": "hemiciclo",
+  "facts": [
+    {
+      "etiqueta": "PP",
+      "valor": "132",
+      "nota": "32,5 % · 5 escaños menos"
+    },
+    {
+      "etiqueta": "PSOE",
+      "valor": "116",
+      "nota": "28,9 % · 5 escaños menos"
+    },
+    {
+      "etiqueta": "Vox",
+      "valor": "52",
+      "nota": "16,1 % · 19 escaños más"
+    },
+    {
+      "etiqueta": "Participación",
+      "valor": "79,5 %",
+      "nota": "Unos 9 puntos más que en 2023"
+    }
+  ],
+  "side": [
+    "Elecciones generales anticipadas del 29 de noviembre.",
+    "PP y Vox suman 184 escaños; 186 con UPN.",
+    "Sánchez sigue como presidente en funciones.",
+    "Las nuevas Cortes se constituyen el 23 de diciembre."
+  ],
+  "body": "<p>El Partido Popular fue la fuerza más votada en las elecciones generales anticipadas del domingo 29 de noviembre. Según el escrutinio provisional del Ministerio del Interior, el partido de Alberto Núñez Feijóo obtuvo 9.203.551 votos (el 32,53 %) y 132 diputados, cinco menos que en 2023.</p>\n<p>El PSOE quedó en segundo lugar con 8.168.941 votos (28,87 %) y 116 escaños, también cinco menos. Vox, el partido de Santiago Abascal, fue el que más creció: pasó de 33 a 52 diputados, con el 16,10 % de los votos.</p>\n<!--ANUNCIO-->\n<h2>Una mayoría que pasa por Vox</h2>\n<p>Ningún partido alcanza por sí solo los 176 escaños de la mayoría absoluta en un Congreso de 350 diputados. El PP y Vox suman 184, y si se añaden los dos diputados de UPN, la coalición con la que el PP concurre en Navarra, el bloque llega a 186.</p>\n<p>Vox tendrá un papel clave en las negociaciones, aunque su apoyo todavía tiene que concretarse. Este martes, Feijóo reúne a los dirigentes regionales de su partido con la vista puesta en esas conversaciones.</p>\n<table>\n<thead><tr><th>Partido</th><th class=\"n\">Escaños</th><th class=\"n\">Votos</th><th class=\"n\">Cambio frente a 2023</th></tr></thead>\n<tbody>\n<tr><td>PP</td><td class=\"n\">132</td><td class=\"n\">32,5 %</td><td class=\"n\">−5</td></tr>\n<tr><td>PSOE</td><td class=\"n\">116</td><td class=\"n\">28,9 %</td><td class=\"n\">−5</td></tr>\n<tr><td>Vox</td><td class=\"n\">52</td><td class=\"n\">16,1 %</td><td class=\"n\">+19</td></tr>\n<tr><td>ERC</td><td class=\"n\">11</td><td class=\"n\">3,0 %</td><td class=\"n\"></td></tr>\n<tr><td>Frente Amplio</td><td class=\"n\">10</td><td class=\"n\">5,1 %</td><td class=\"n\"></td></tr>\n<tr><td>EH Bildu</td><td class=\"n\">7</td><td class=\"n\">1,8 %</td><td class=\"n\"></td></tr>\n<tr><td>Junts</td><td class=\"n\">5</td><td class=\"n\">1,5 %</td><td class=\"n\"></td></tr>\n<tr><td>Adelante Andalucía</td><td class=\"n\">4</td><td class=\"n\">1,9 %</td><td class=\"n\">Entra</td></tr>\n<tr><td>Compromís, BNG y PNV</td><td class=\"n\">3 cada uno</td><td class=\"n\"></td><td class=\"n\"></td></tr>\n<tr><td>Coalición Canaria y UPN</td><td class=\"n\">2 cada uno</td><td class=\"n\"></td><td class=\"n\"></td></tr>\n</tbody></table>\n<h2>Participación alta</h2>\n<p>La participación provisional entre los residentes en España fue de alrededor del 79,5 %, unos nueve puntos más que en 2023. El censo superaba los 38,7 millones de electores, de los que más de 2,7 millones viven en el extranjero. Cerca de 1,6 millones de personas votaban por primera vez en unas generales.</p>\n<h2>Sánchez se va</h2>\n<p>Pedro Sánchez, que convocó estos comicios el 5 de octubre alegando la dificultad de sacar adelante sus iniciativas en el Parlamento, anunció el lunes que deja la secretaría general del PSOE y que no recogerá su acta de diputado. Seguirá como presidente del Gobierno en funciones hasta que haya un sucesor. El partido ha iniciado el proceso para renovar su dirección.</p>\n<h2>Qué pasa ahora</h2>\n<ul>\n<li>El 23 de diciembre, a las 10:00, se constituyen el nuevo Congreso y el nuevo Senado.</li>\n<li>Después, el rey Felipe VI consultará a los representantes de los partidos y propondrá un candidato a la presidencia del Gobierno.</li>\n<li>En la primera votación de investidura, el candidato necesita 176 votos a favor. Si no los logra, 48 horas después le basta con más síes que noes.</li>\n<li>Si pasan dos meses desde la primera votación sin investidura, habría que repetir las elecciones. Aún no hay fecha para el debate.</li>\n</ul>",
+  "src": [
+    {
+      "titulo": "eldiario.es: resultados de las elecciones generales",
+      "url": "https://www.eldiario.es/politica/elecciones-2026-directo-ultima-hora-elecciones-generales-29n_133_13701663.html"
+    },
+    {
+      "titulo": "Informativos.net: votos y escaños por candidatura",
+      "url": "https://informativos.net/2026/el-pp-gana-las-elecciones-generales-del-29n-y-suma-con-vox-una-mayoria-absoluta-de-184-escanos/"
+    },
+    {
+      "titulo": "Política Electoral: resultados y participación",
+      "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional"
+    },
+    {
+      "titulo": "Infopoder: dimisión de Sánchez y próximos pasos",
+      "url": "https://infopoder.com/finanzas-mundo/internacionales/elecciones-espana-2026-resultados-pp-vox-pedro-sanchez/"
+    },
+    {
+      "titulo": "EFE vía Infobae: reunión de Feijóo y renovación del PSOE",
+      "url": "https://www.infobae.com/america/agencias/2026/12/01/martes-1-de-diciembre-de-2026-0200-gmt/"
+    }
+  ],
+  "datetime": "2026-11-30T09:00:00+01:00"
+}

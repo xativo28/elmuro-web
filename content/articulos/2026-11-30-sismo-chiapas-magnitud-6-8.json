@@ -1,0 +1,71 @@
+{
+  "slug": "sismo-chiapas-magnitud-6-8",
+  "section": "america.html",
+  "kicker": "México · Sismo",
+  "date": "2026-11-30",
+  "title": "Sismo de magnitud 6,8 sacude Chiapas y se siente hasta la Ciudad de México",
+  "dek": "El temblor del lunes por la mañana obligó a evacuar edificios en el sur del país y en la capital. No se han reportado muertes; hay daños en iglesias de los Altos de Chiapas.",
+  "summary": "El temblor obligó a evacuar edificios en el sur de México y en la capital. No hay muertes; sí daños en iglesias.",
+  "figure": "sismograma",
+  "facts": [
+    {
+      "etiqueta": "Magnitud",
+      "valor": "6,8",
+      "nota": "SSN y USGS coinciden"
+    },
+    {
+      "etiqueta": "Hora local",
+      "valor": "07:36",
+      "nota": "Lunes 30 de noviembre"
+    },
+    {
+      "etiqueta": "Profundidad",
+      "valor": "80 km",
+      "nota": "SSN; el USGS calcula 112 km"
+    },
+    {
+      "etiqueta": "Víctimas mortales",
+      "valor": "0",
+      "nota": "Sin reportes hasta ahora"
+    }
+  ],
+  "side": [
+    "Magnitud 6,8, lunes 30 de noviembre a las 07:36.",
+    "Epicentro en la costa de Chiapas, cerca de Tonalá.",
+    "Se sintió en CDMX, Oaxaca, Veracruz y Guatemala.",
+    "Sin víctimas mortales; daños en iglesias.",
+    "Emergencias en México: 911."
+  ],
+  "body": "<p>Un sismo de magnitud 6,8 sacudió el sur de México a las 07:36 (hora del centro) del lunes 30 de noviembre. Según el Servicio Sismológico Nacional (SSN), el epicentro se localizó a unos 30 kilómetros al suroeste de Tonalá, en la costa de Chiapas, el estado fronterizo con Guatemala.</p>\n<p>El movimiento se sintió con fuerza en San Cristóbal de las Casas y en otras localidades de los Altos de Chiapas, y también en Oaxaca, Veracruz, la Ciudad de México y Guatemala. En la capital se activó la alerta sísmica y miles de personas salieron a la calle.</p>\n<!--ANUNCIO-->\n<h2>Dos cálculos del epicentro</h2>\n<p>Las dos agencias que miden el sismo coinciden en la magnitud, pero sitúan el epicentro en puntos algo distintos. Es habitual en las primeras horas, y las cifras pueden revisarse cuando los sismólogos analicen más datos.</p>\n<table>\n<thead><tr><th>Agencia</th><th>Epicentro</th><th class=\"n\">Profundidad</th></tr></thead>\n<tbody>\n<tr><td>SSN (México)</td><td>30 km al suroeste de Tonalá, Chiapas</td><td class=\"n\">80 km</td></tr>\n<tr><td>USGS (EE.&nbsp;UU.)</td><td>8 km al suroeste de Julián Grajales, Chiapas</td><td class=\"n\">112 km</td></tr>\n</tbody></table>\n<p>Que el foco estuviera a tanta profundidad ayuda a explicar por qué el sismo se sintió en una zona tan amplia y, a la vez, causó relativamente pocos daños en superficie.</p>\n<h2>Daños</h2>\n<p>Las autoridades no han informado de muertes ni de daños graves en la Ciudad de México ni en el conjunto de Chiapas. Sí hay daños en templos: en vídeos difundidos en redes sociales se ve una iglesia chiapaneca sacudiéndose mientras caen fragmentos de la fachada, y vecinos de Zinacantán y de la zona de Nuevo México revisaban los daños en sus iglesias. También se han reportado afectaciones en templos de San Andrés Larráinzar y San Cristóbal de las Casas. En Oaxaca, el alcance de los posibles daños todavía no estaba claro el lunes por la tarde.</p>\n<h2>Reacciones oficiales</h2>\n<p>La presidenta Claudia Sheinbaum habló del sismo en su conferencia de prensa matutina. Explicó que su equipo se comunicó con los gobiernos de Chiapas, Oaxaca y el Estado de México y con la jefa de Gobierno capitalina, Clara Brugada.</p>\n<blockquote>«Hasta el momento no hay ningún daño».<cite>Claudia Sheinbaum, tras hablar con el gobernador de Chiapas</cite></blockquote>\n<p>El gobernador de Chiapas, Eduardo Ramírez, indicó en redes sociales que los primeros reportes no mostraban daños que lamentar y que Protección Civil seguía evaluando la situación en todo el estado.</p>\n<h2>Qué hacer si hay réplicas</h2>\n<ul>\n<li><strong>Antes:</strong> ten a mano agua, linterna, radio de pilas, botiquín y tus documentos, y acuerda con tu familia un punto de reunión.</li>\n<li><strong>Durante:</strong> si no puedes salir con seguridad, agáchate, cúbrete bajo una mesa firme y sujétate. Aléjate de las ventanas y no uses el ascensor.</li>\n<li><strong>Después:</strong> revisa si hay fugas de gas o grietas antes de volver a entrar, e infórmate por canales oficiales como Protección Civil y el SSN.</li>\n</ul>",
+  "src": [
+    {
+      "titulo": "CNN en Español: datos del SSN y del USGS",
+      "url": "https://www.local3news.com/regional-national/en-espanol/un-sismo-de-magnitud-6-8-sacude-el-sur-de-m-xico/article_ed98921b-916e-5266-861d-8204283e8f7d.html"
+    },
+    {
+      "titulo": "EFE: hora del sismo y declaraciones de Sheinbaum",
+      "url": "https://elnacional.com.do/mundo/sismo-6-8-sacude-sur-mexico-autoridades-reportan-danos-forma-preliminar_587565.html"
+    },
+    {
+      "titulo": "AFP: el sismo en San Cristóbal de las Casas",
+      "url": "https://es-us.noticias.yahoo.com/sismo-magnitud-6-8-sacude-141200837.html"
+    },
+    {
+      "titulo": "AP / NBC News: daños en iglesias de Chiapas",
+      "url": "https://www.nbcnews.com/world/mexico/powerful-68-earthquake-rocks-southern-mexico-no-immediate-damage-repor-rcna611973"
+    },
+    {
+      "titulo": "AP: Zinacantán y estados donde se sintió",
+      "url": "https://www.newser.com/article/c15263eb16ace908046101ae5d461cb0/powerful-68-magnitude-earthquake-rocks-southern-mexico-with-no-major-damage-reported.html"
+    },
+    {
+      "titulo": "Quartz: situación en Oaxaca",
+      "url": "https://es.qz.com/mexico-earthquake-magnitude-6-8-chiapas-no-deaths-113026"
+    },
+    {
+      "titulo": "Servicio Sismológico Nacional (UNAM)",
+      "url": "https://www.ssn.unam.mx/"
+    }
+  ],
+  "datetime": "2026-11-30T15:00:00+01:00"
+}

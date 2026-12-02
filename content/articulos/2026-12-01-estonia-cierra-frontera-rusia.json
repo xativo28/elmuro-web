@@ -1,0 +1,62 @@
+{
+  "slug": "estonia-cierra-frontera-rusia",
+  "section": "internacional.html",
+  "kicker": "Europa · Estonia",
+  "date": "2026-12-01",
+  "title": "Estonia cierra su frontera con Rusia durante al menos seis meses y culpa a Moscú de varios sabotajes",
+  "dek": "Los cinco pasos fronterizos por carretera quedaron cerrados el 1 de diciembre. Tallin vincula a los servicios secretos rusos con ataques contra su industria de defensa.",
+  "summary": "Los cinco pasos por carretera quedan cerrados al menos seis meses. Tallin atribuye a Moscú ataques contra su industria de defensa.",
+  "figure": "",
+  "facts": [
+    {
+      "etiqueta": "Pasos cerrados",
+      "valor": "5",
+      "nota": "Todos los de carretera"
+    },
+    {
+      "etiqueta": "Duración",
+      "valor": "6 meses",
+      "nota": "Como mínimo"
+    },
+    {
+      "etiqueta": "Detenidos",
+      "valor": "8",
+      "nota": "Por el intento de incendio de noviembre"
+    },
+    {
+      "etiqueta": "Incidentes",
+      "valor": "29+",
+      "nota": "Atribuidos a Rusia desde 2022"
+    }
+  ],
+  "side": [
+    "Cierre desde el martes 1 de diciembre.",
+    "Origen: un intento de incendio frustrado en noviembre.",
+    "Moscú lo califica de maniobra antirrusa.",
+    "Letonia queda como el único país de la UE con frontera abierta con Rusia."
+  ],
+  "body": "<p>Estonia cerró este martes su frontera con Rusia. Los últimos viajeros pudieron cruzar el lunes y, desde el 1 de diciembre, los cinco pasos fronterizos por carretera permanecen cerrados durante al menos seis meses. Las autoridades no han fijado una fecha de reapertura.</p>\n<p>La decisión llega tras una serie de sabotajes contra la industria de defensa estonia que el servicio de seguridad interior del país atribuye a Rusia.</p>\n<!--ANUNCIO-->\n<h2>El detonante</h2>\n<p>El primer ministro, Kristen Michal, anunció el cierre a mediados de noviembre, después de que se frustrara un intento de incendio contra una empresa de tecnología de defensa cerca de Tallin. Ocho personas fueron detenidas. Según Michal, cerrar la frontera reduce la amenaza para la población y deja claro que los ataques contra la industria de defensa del país son inaceptables.</p>\n<p>No era el primer incidente. El servicio de seguridad interior estonio (KAPO) sostiene que la inteligencia rusa estuvo detrás del incendio que el 15 de agosto afectó a Milrem Robotics, una empresa que fabrica vehículos terrestres no tripulados y que suministra a Ucrania. El Kremlin negó entonces cualquier implicación. Las autoridades estonias cuentan al menos 29 incidentes atribuidos a Rusia desde la invasión de Ucrania en 2022.</p>\n<h2>La respuesta de Moscú</h2>\n<p>El Ministerio de Exteriores ruso calificó el cierre de maniobra antirrusa. En Narva, la principal ciudad fronteriza, los pasos ya estaban tranquilos el lunes, antes del cierre, a ambos lados de la frontera.</p>\n<h2>Europa, cada vez más cerrada a Rusia</h2>\n<p>Con esta decisión, Letonia queda como el único Estado miembro de la Unión Europea que mantiene abiertos sus pasos terrestres con Rusia.</p>",
+  "src": [
+    {
+      "titulo": "AP: Estonia cierra su frontera tras culpar a Moscú de sabotajes",
+      "url": "https://wtop.com/world/2026/12/estonia-closes-its-border-with-russia-after-officials-blame-moscow-for-sabotage-and-arson-plots"
+    },
+    {
+      "titulo": "France 24: cierre de al menos seis meses",
+      "url": "https://www.france24.com/en/europe/20261130-estonia-border-russia-alleged-sabotage-plot"
+    },
+    {
+      "titulo": "ABC News (Australia): los cinco pasos por carretera",
+      "url": "https://www.abc.net.au/news/2026-12-01/estonia-closes-land-borders-to-russia/107442528"
+    },
+    {
+      "titulo": "CNN: anuncio del cierre y detenciones",
+      "url": "https://www.cnn.com/2026/11/15/europe/estonia-close-russian-border-attack-intl"
+    },
+    {
+      "titulo": "The Washington Post: KAPO y la reacción rusa",
+      "url": "https://www.washingtonpost.com/world/2026/12/01/estonia-russia-border-close-sabotage-arson-intelligence/3432536c-ed44-11f1-9a60-dca748881cec_story.html"
+    }
+  ],
+  "datetime": "2026-12-01T07:00:00+01:00"
+}

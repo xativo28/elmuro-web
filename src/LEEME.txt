@@ -1,0 +1,43 @@
+EL MURO: CÓMO PUBLICAR LA WEB Y ACTIVAR ADSENSE
+====================================================
+
+1. CAMBIA EL NOMBRE Y TUS DATOS (si quieres)
+   - El nombre "El Muro" aparece en todos los .html. Si algún día lo cambias, usa "Buscar y reemplazar en
+     todos los archivos" de tu editor (por ejemplo, VS Code) para cambiarlo.
+   - En quienes-somos, contacto, aviso-legal y privacidad hay campos resaltados en
+     amarillo (Tu nombre, Tu NIF, tu correo...). Rellénalos: AdSense y la ley española
+     (LSSI y RGPD) los exigen. Conviene que un profesional revise los textos legales.
+
+2. PUBLICA GRATIS EN NETLIFY
+   - Crea una cuenta en https://app.netlify.com
+   - "Add new site" > "Deploy manually" y arrastra ESTA CARPETA entera.
+   - Te dará una dirección del tipo algo.netlify.app. El formulario de contacto
+     funciona solo en Netlify (pestaña "Forms" del panel).
+
+3. CONECTA UN DOMINIO PROPIO (necesario para AdSense)
+   - Compra un dominio (.com o .es, unos 10-15 euros al año) en Netlify o en cualquier
+     registrador.
+   - En Netlify: "Domain management" > "Add a domain" y sigue los pasos.
+   - El dominio elmuronoticias.com ya está puesto en sitemap.xml, robots.txt y
+     en todas las páginas.
+
+4. SOLICITA ADSENSE
+   - Entra en https://adsense.google.com, añade tu dominio y copia tu ID de editor
+     (ca-pub-XXXXXXXXXXXXXXXX).
+   - assets/site.js, línea 7: pon tu ID en ADSENSE_CLIENT.
+   - ads.txt: cambia pub-XXXXXXXXXXXXXXXX por tu número (sin "ca-").
+   - En AdSense, crea bloques de anuncios ("Anuncios" > "Por bloque de anuncios") y
+     cambia cada data-slot="0000000000" de los .html por el ID de cada bloque.
+     Alternativa más sencilla: activa los "Anuncios automáticos" en AdSense; con tu
+     ID puesto en site.js ya basta, y puedes dejar los huecos como están.
+   - Vuelve a subir la carpeta a Netlify y pide la revisión en AdSense.
+
+5. CONSENTIMIENTO DE COOKIES (obligatorio en España y la UE)
+   - En AdSense: "Privacidad y mensajes" > "Europe regulations" > crea el mensaje
+     de consentimiento. Google lo muestra solo en tu web; no hay que programar nada.
+
+6. ANTES DE PEDIR LA APROBACIÓN
+   - AdSense suele rechazar webs con poco contenido. Publica más noticias propias
+     (al menos 15-20) durante unas semanas antes de solicitarla.
+   - Nunca copies artículos de otros medios: escribe con tus palabras y enlaza las
+     fuentes, como en las noticias de ejemplo.

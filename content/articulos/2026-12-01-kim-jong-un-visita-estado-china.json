@@ -1,0 +1,65 @@
+{
+  "slug": "kim-jong-un-visita-estado-china",
+  "section": "internacional.html",
+  "kicker": "Asia · China y Corea del Norte",
+  "date": "2026-12-01",
+  "title": "Kim Jong-un llega a Pekín en su primera visita de Estado a China",
+  "dek": "El líder norcoreano se reúne con Xi Jinping en un viaje que refuerza el papel de China como posible mediador entre Pyongyang y Washington.",
+  "summary": "El líder norcoreano se reúne con Xi Jinping en un viaje que refuerza el papel de China como mediador con Washington.",
+  "figure": "",
+  "facts": [
+    {
+      "etiqueta": "Llegada",
+      "valor": "1 dic",
+      "nota": "Martes por la tarde"
+    },
+    {
+      "etiqueta": "Estancia",
+      "valor": "2 días",
+      "nota": "En Pekín"
+    },
+    {
+      "etiqueta": "Viajes a China",
+      "valor": "7.º",
+      "nota": "Desde finales de 2011"
+    },
+    {
+      "etiqueta": "Rango",
+      "valor": "De Estado",
+      "nota": "Por primera vez"
+    }
+  ],
+  "side": [
+    "Kim viaja con su esposa, Ri Sol Ju, y la ministra de Exteriores, Choe Son Hui.",
+    "Es la respuesta a la visita de Xi a Pyongyang en junio.",
+    "Llega dos semanas después de la cumbre de Xi con Trump y Putin."
+  ],
+  "body": "<p>El líder norcoreano, Kim Jong-un, llegó a Pekín en la tarde del martes 1 de diciembre, según la agencia oficial china Xinhua. Es su primera visita de Estado a China, y está previsto que pase dos días en la capital, donde se reunirá con el presidente Xi Jinping.</p>\n<p>Kim salió de Pyongyang el lunes en su tren especial, acompañado por su esposa, Ri Sol Ju, y por la ministra de Exteriores, Choe Son Hui. El convoy cruzó la ciudad fronteriza de Dandong a primera hora del martes.</p>\n<!--ANUNCIO-->\n<h2>Un gesto de máximo nivel</h2>\n<p>Es el séptimo viaje de Kim a China desde que llegó al poder a finales de 2011, pero ninguno de los anteriores había recibido el rango de visita de Estado, el de mayor protocolo diplomático. Esa categoría lo sitúa al nivel de los líderes de Rusia o Estados Unidos, y se interpreta como la respuesta a la visita que Xi hizo a Pyongyang en junio.</p>\n<p>Según el Ministerio de Exteriores chino, ambos dirigentes intercambiarán opiniones sobre las relaciones bilaterales y otros asuntos de interés común.</p>\n<h2>China, posible mediador con Trump</h2>\n<p>La visita llega dos semanas después de que Xi recibiera en China a Donald Trump y a Vladímir Putin en una cumbre trilateral a la que Kim no asistió. Trump intentó entonces, sin éxito, reunirse con el líder norcoreano. Pekín busca ahora reforzar su influencia sobre Pyongyang y su papel en un posible nuevo encuentro entre Kim y Trump.</p>\n<p>Algunos analistas creen que Xi podría usar una mayor cooperación con Corea del Norte como baza para presionar a Washington. China es desde hace décadas el principal apoyo diplomático y económico del régimen norcoreano.</p>",
+  "src": [
+    {
+      "titulo": "France 24: llegada de Kim a Pekín",
+      "url": "https://www.france24.com/en/asia-pacific/20261201-north-korea-s-kim-jong-un-arrives-in-china-for-first-state-visit-with-xi-jinping"
+    },
+    {
+      "titulo": "Al Jazeera: duración de la visita y comitiva",
+      "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+    },
+    {
+      "titulo": "NPR: séptimo viaje y objetivos de la reunión",
+      "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit"
+    },
+    {
+      "titulo": "Reuters vía ThePrint: el rango de visita de Estado",
+      "url": "https://theprint.in/world/factbox-north-korean-leader-kim-makes-first-state-visit-to-china-after-15-years-in-power/3113954/"
+    },
+    {
+      "titulo": "NBC News: la cumbre con Trump y Putin",
+      "url": "https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927"
+    },
+    {
+      "titulo": "SBS (Corea del Sur): paso por Dandong",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008871888"
+    }
+  ],
+  "datetime": "2026-12-01T14:00:00+01:00"
+}

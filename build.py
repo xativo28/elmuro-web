@@ -1,0 +1,315 @@
+"""Genera la web estática de El Diario Muro en ./site"""
+import json, math, os, shutil, html
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(ROOT, "site")
+DOMAIN = "https://elmuronoticias.com"   # cámbialo por tu dominio
+SITE = "El Muro"
+
+NAV = [("index.html", "Portada"), ("espana.html", "España"), ("internacional.html", "Internacional"),
+       ("america.html", "América"), ("quienes-somos.html", "Quiénes somos")]
+
+def ad(kind, fmt="auto", label="Anuncio adaptable", layout=None):
+    lay = f' data-layout="{layout}"' if layout else ""
+    return f'<div class="ad {kind}" data-slot="0000000000" data-format="{fmt}"{lay}><span class="ph">{label}</span></div>'
+
+def page(path, title, desc, body, active=None, extra_head=""):
+    depth = path.count("/")
+    pre = "../" * depth
+    nav = "".join(
+        f'<a href="{pre}{h}"{" aria-current=page" if h == active else ""}>{t}</a>' for h, t in NAV)
+    doc = f"""<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{html.escape(title)}</title>
+<meta name="description" content="{html.escape(desc)}">
+<link rel="canonical" href="{DOMAIN}/{path}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{SITE}">
+<meta property="og:title" content="{html.escape(title)}">
+<meta property="og:description" content="{html.escape(desc)}">
+<meta property="og:url" content="{DOMAIN}/{path}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{pre}assets/style.css">
+{extra_head}</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top">
+  <div class="wrap date" id="today">Martes, 1 de diciembre de 2026</div>
+  <div class="wrap mast">
+    <a class="logo" href="{pre}index.html">El <b>Muro</b></a>
+    <nav aria-label="Secciones">{nav}</nav>
+  </div>
+</header>
+<main id="main">
+{body}
+</main>
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="{pre}quienes-somos.html">Quiénes somos</a><a href="{pre}contacto.html">Contacto</a>
+      <a href="{pre}aviso-legal.html">Aviso legal</a><a href="{pre}privacidad.html">Privacidad y cookies</a>
+    </div>
+    © 2026 {SITE}. Los anuncios aparecen señalados como «Publicidad».
+  </div>
+</footer>
+<script src="{pre}assets/site.js"></script>
+</body>
+</html>
+"""
+    full = os.path.join(OUT, path)
+    os.makedirs(os.path.dirname(full), exist_ok=True)
+    with open(full, "w", encoding="utf-8") as f:
+        f.write(doc)
+
+# ---------- Hemiciclo con datos reales ----------
+PARTIES = [  # orden de izquierda a derecha en el hemiciclo
+    ("EH Bildu", 7, "#9fbf1a"), ("ERC", 11, "#f5a623"), ("BNG", 3, "#76b4dd"),
+    ("Frente Amplio", 10, "#8e44ad"), ("Adelante Andalucía", 4, "#0f766e"), ("Compromís", 3, "#e46c2c"),
+    ("PSOE", 116, "#e1061a"), ("PNV", 3, "#2e7d32"), ("Junts", 5, "#20c0b2"),
+    ("CC", 2, "#e0b800"), ("PP", 132, "#1d84ce"), ("UPN", 2, "#1f3f8a"), ("Vox", 52, "#5ab030"),
+]
+assert sum(p[1] for p in PARTIES) == 350
+
+def hemicycle():
+    W, H, cx, cy = 600, 320, 300, 300
+    rows, rmin, rmax = 12, 110, 285
+    radii = [rmin + (rmax - rmin) * i / (rows - 1) for i in range(rows)]
+    total_len = sum(radii)
+    counts = [round(350 * r / total_len) for r in radii]
+    counts[-1] += 350 - sum(counts)
+    seats = []
+    for r, n in zip(radii, counts):
+        for k in range(n):
+            a = math.pi - math.pi * k / (n - 1)
+            seats.append((a, cx + r * math.cos(a), cy - r * math.sin(a)))
+    seats.sort(key=lambda s: -s[0])
+    colors = []
+    for name, n, c in PARTIES:
+        colors += [c] * n
+    dots = "".join(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5.6" fill="{c}"/>' for (_, x, y), c in zip(seats, colors))
+    legend = "".join(f'<li><i style="background:{c}"></i>{n} {s}</li>' for n, s, c in sorted(PARTIES, key=lambda p: -p[1]))
+    return (f'<figure class="fig" style="margin:20px 0 0"><svg viewBox="0 0 {W} {H}" role="img" '
+            f'aria-label="Reparto de los 350 escaños del Congreso: PP 132, PSOE 116, Vox 52, ERC 11, Frente Amplio 10, EH Bildu 7, Junts 5, Adelante Andalucía 4, Compromís 3, BNG 3, PNV 3, CC 2, UPN 2">'
+            f'{dots}<text x="300" y="262" text-anchor="middle" font-family="Archivo,sans-serif" font-size="40" font-weight="800" fill="var(--ink)">350</text>'
+            f'<text x="300" y="290" text-anchor="middle" font-family="Archivo,sans-serif" font-size="14" fill="var(--mute)">escaños · mayoría absoluta: 176</text></svg>'
+            f'<ul class="legend">{legend}</ul>'
+            f'<figcaption class="figcap">Resultados provisionales del Ministerio del Interior. Partidos ordenados aproximadamente de izquierda a derecha.</figcaption></figure>')
+
+def sources(items):
+    li = "".join(f'<li><a href="{s["url"]}" rel="noopener">{s["titulo"]}</a></li>' for s in items)
+    return f'<div class="src"><h2>Fuentes</h2><ul>{li}</ul><p class="note">Información actualizada el {UPDATED_TXT}. Los datos pueden cambiar.</p></div>'
+
+def jsonld(a):
+    return ('<script type="application/ld+json">' + json.dumps({
+        "@context": "https://schema.org", "@type": "NewsArticle", "headline": a["title"],
+        "description": a["dek"], "datePublished": a["datetime"], "dateModified": UPDATED,
+        "author": {"@type": "Organization", "name": f"Redacción {SITE}"},
+        "publisher": {"@type": "Organization", "name": SITE},
+        "mainEntityOfPage": f'{DOMAIN}/noticias/{a["slug"]}.html'}, ensure_ascii=False) + "</script>\n")
+
+
+# ---------- Contenido: un archivo JSON por noticia en content/articulos ----------
+CONTENT = os.path.join(ROOT, "content")
+CONFIG = json.load(open(os.path.join(CONTENT, "config.json"), encoding="utf-8"))
+A = []
+for fn in os.listdir(os.path.join(CONTENT, "articulos")):
+    if fn.endswith(".json"):
+        A.append(json.load(open(os.path.join(CONTENT, "articulos", fn), encoding="utf-8")))
+A.sort(key=lambda a: a["datetime"], reverse=True)
+BRIEFS = json.load(open(os.path.join(CONTENT, "breves.json"), encoding="utf-8"))
+MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
+
+def date_es(d, hora=False):
+    y, m, dd = d[:10].split("-")
+    s = f"{int(dd)} de {MESES[int(m) - 1]} de {y}"
+    if hora and len(d) >= 16:
+        s += f", {d[11:16]}"
+    return s
+
+UPDATED = max(a.get("updated", a["datetime"]) for a in A)[:10]
+UPDATED_TXT = date_es(UPDATED)
+
+def figure(a):
+    if a.get("figure") == "hemiciclo":
+        return hemicycle()
+    if a.get("figure") == "sismograma":
+        return '<div class="fig seis"><svg id="seis" aria-hidden="true"></svg></div><p class="figcap">Ilustración de un sismograma; no es el registro real de la estación.</p>'
+    return ""
+
+if os.path.exists(OUT):
+    shutil.rmtree(OUT)
+os.makedirs(os.path.join(OUT, "assets"))
+shutil.copy(os.path.join(ROOT, "src", "style.css"), os.path.join(OUT, "assets", "style.css"))
+js = open(os.path.join(ROOT, "src", "site.js"), encoding="utf-8").read()
+js = js.replace("var ADSENSE_CLIENT = 'ca-pub-XXXXXXXXXXXXXXXX';", f"var ADSENSE_CLIENT = '{CONFIG['adsense_client']}';")
+open(os.path.join(OUT, "assets", "site.js"), "w", encoding="utf-8").write(js)
+shutil.copy(os.path.join(ROOT, "src", "LEEME.txt"), os.path.join(OUT, "LEEME.txt"))
+
+INART = ad("inart", "fluid", "Anuncio dentro del artículo", "in-article")
+for a in A:
+    facts = "".join(f'<div><dt>{f["etiqueta"]}</dt><dd>{f["valor"]}<small>{f["nota"]}</small></dd></div>' for f in a.get("facts", []))
+    facts = f'<dl class="facts">{facts}</dl>' if facts else ""
+    side = "".join(f"<li>{s}</li>" for s in a.get("side", []))
+    others = "".join(f'<li><a href="{o["slug"]}.html">{o["title"]}</a></li>' for o in A[:8] if o is not a)
+    body_html = a["body"].replace("<!--ANUNCIO-->", INART, 1).replace("<!--ANUNCIO-->", "")
+    if INART not in body_html:
+        parts = body_html.split("</p>", 2)
+        body_html = "</p>".join(parts[:2]) + "</p>" + INART + parts[2] if len(parts) == 3 else body_html + INART
+    upd = a.get("updated", a["datetime"])
+    body = f"""
+<div class="wrap">{ad("wide", "horizontal", "Anuncio 728×90 / adaptable")}</div>
+<section class="wrap art-head">
+  <p class="kicker">{a["kicker"]}</p>
+  <h1>{a["title"]}</h1>
+  <p class="dek">{a["dek"]}</p>
+  <p class="meta">Redacción {SITE} · Publicado el {date_es(a["datetime"], True)}{" · Actualizado el " + date_es(upd, True) if upd != a["datetime"] else ""}</p>
+  {figure(a)}
+  {facts}
+</section>
+<div class="wrap grid">
+  <article>{body_html}{ad("inart", "auto")}{sources(a["src"])}</article>
+  <aside class="side">
+    <div><h2>Lo esencial</h2><ul>{side}</ul></div>
+    {ad("tall", "vertical", "Anuncio 300×600")}
+    <div><h2>Más noticias</h2><ul>{others}</ul></div>
+  </aside>
+</div>"""
+    page(f'noticias/{a["slug"]}.html', f'{a["title"]} | {SITE}', a["dek"], body, a["section"], jsonld(a))
+
+# ---------- Portada ----------
+lead, rest = A[0], A[1:7]
+older = A[7:30]
+card = lambda a: f'<div class="card"><p class="kicker">{a["kicker"]}</p><h3><a href="noticias/{a["slug"]}.html">{a["title"]}</a></h3><p>{a["summary"]}</p><p class="meta">{date_es(a["datetime"], True)}</p></div>'
+cards = "".join(card(a) for a in rest)
+lead_fig = figure(lead) if lead.get("figure") else ""
+lead_side = f'<a href="noticias/{lead["slug"]}.html" aria-label="Leer la noticia" style="text-decoration:none">{lead_fig}</a>' if lead_fig else \
+    '<div class="side"><h2>Lo esencial</h2><ul style="font-size:17px">' + "".join(f'<li>{s}</li>' for s in lead.get("side", [])) + '</ul></div>'
+briefs = "".join(f'<li><b>{b["pais"]}</b>{b["texto"]} <a class="meta" href="{b["url"]}" rel="noopener">Fuente</a></li>' for b in BRIEFS)
+more = "".join(f'<li><b>{a["kicker"]}</b><a href="noticias/{a["slug"]}.html">{a["title"]}</a></li>' for a in older)
+more_html = f'<section class="briefs" style="margin-top:32px"><h2>Más noticias</h2><ul>{more}</ul></section>' if more else ""
+home = f"""
+<div class="wrap">{ad("wide", "horizontal", "Anuncio 728×90 / adaptable")}</div>
+<div class="wrap">
+  <section class="lead">
+    <div>
+      <p class="kicker">{lead["kicker"]}</p>
+      <h2><a href="noticias/{lead["slug"]}.html">{lead["title"]}</a></h2>
+      <p>{lead["dek"]}</p>
+      <p class="meta">{date_es(lead["datetime"], True)}</p>
+    </div>
+    <div>{lead_side}</div>
+  </section>
+  <section class="cards" aria-label="Otras noticias">{cards}</section>
+  <div class="home">
+    <div><section class="briefs"><h2>Breves del día</h2><ul>{briefs}</ul></section>{more_html}</div>
+    <aside class="side">{ad("tall", "vertical", "Anuncio 300×600")}</aside>
+  </div>
+</div>"""
+page("index.html", f"{SITE} | Noticias de España y del mundo",
+     "Noticias de actualidad de España, América y el resto del mundo, explicadas con claridad y con sus fuentes.", home, "index.html")
+
+# ---------- Secciones ----------
+SECTIONS = {"espana.html": ("España", "Política, sociedad y economía en España."),
+            "internacional.html": ("Internacional", "Europa, Asia, Oriente Medio, África y el resto del mundo."),
+            "america.html": ("América", "México, Latinoamérica y Norteamérica.")}
+for fn, (name, desc) in SECTIONS.items():
+    items = [a for a in A if a["section"] == fn]
+    lst = "".join(card(a) for a in items) or '<p>Aún no hay noticias en esta sección.</p>'
+    body = f"""<div class="wrap"><section class="page" style="max-width:none"><h1>{name}</h1><p class="dek">{desc}</p>
+<div class="cards" style="border-top:1px solid var(--line)">{lst}</div>{ad("wide", "horizontal", "Anuncio 728×90 / adaptable")}</section></div>"""
+    page(fn, f"{name} | {SITE}", f"Últimas noticias de la sección {name} de {SITE}. {desc}", body, fn)
+
+# ---------- Páginas institucionales ----------
+OWNER = {"Tu nombre": "Javier Muro González", "Tu nombre o razón social": "Javier Muro González",
+         "Tu NIF": "79057242D", "tu correo de contacto": '<a href="mailto:marki1426g@gmail.com">marki1426g@gmail.com</a>',
+         "Tu dirección": None}
+F = lambda t: OWNER[t] if OWNER.get(t) else f'<span class="fill">{t}</span>'
+
+page("quienes-somos.html", f"Quiénes somos | {SITE}", f"Quiénes hacen {SITE} y cómo trabajamos.", f"""
+<div class="wrap"><section class="page">
+<h1>Quiénes somos</h1>
+<p class="dek">{SITE} es un medio digital independiente que explica la actualidad de España, América y el resto del mundo de forma clara y breve.</p>
+<h2>Cómo trabajamos</h2>
+<ul>
+<li>Redactamos nuestras propias noticias a partir de fuentes oficiales y de agencias y medios de referencia, y enlazamos siempre esas fuentes al final de cada artículo.</li>
+<li>Indicamos la fecha de publicación y la de la última actualización. Cuando una cifra es provisional, lo decimos.</li>
+<li>Si cometemos un error, lo corregimos y lo señalamos en el propio artículo.</li>
+<li>Separamos la información de la publicidad: los anuncios aparecen siempre marcados como «Publicidad» y no influyen en lo que publicamos.</li>
+</ul>
+<h2>Equipo</h2>
+<p>Director y editor: {F("Tu nombre")}.</p>
+<h2>Contacto</h2>
+<p>Para correcciones, sugerencias o publicidad, escríbenos desde la página de <a href="contacto.html">contacto</a>.</p>
+</section></div>""", "quienes-somos.html")
+
+page("contacto.html", f"Contacto | {SITE}", f"Escribe a la redacción de {SITE}.", f"""
+<div class="wrap"><section class="page">
+<h1>Contacto</h1>
+<p>Escríbenos para enviarnos correcciones, sugerencias o propuestas de colaboración. También puedes escribir a {F("tu correo de contacto")}.</p>
+<form name="contacto" method="POST" action="gracias.html" data-netlify="true" netlify-honeypot="empresa">
+  <input type="hidden" name="form-name" value="contacto">
+  <p style="display:none"><label>No rellenes este campo <input name="empresa"></label></p>
+  <label for="c-nombre">Nombre<input id="c-nombre" name="nombre" autocomplete="name" required></label>
+  <label for="c-email">Correo electrónico<input id="c-email" name="email" type="email" autocomplete="email" required></label>
+  <label for="c-msg">Mensaje<textarea id="c-msg" name="mensaje" required></textarea></label>
+  <label class="chk"><input type="checkbox" name="acepto" required>He leído la <a href="privacidad.html">política de privacidad</a> y acepto que tratéis mis datos para responder a mi mensaje.</label>
+  <button type="submit">Enviar mensaje</button>
+</form>
+</section></div>""", None)
+
+page("gracias.html", f"Mensaje enviado | {SITE}", "Gracias por escribirnos.", """
+<div class="wrap"><section class="page"><h1>Gracias por escribirnos</h1><p>Hemos recibido tu mensaje y te responderemos lo antes posible.</p><p><a href="index.html">Volver a la portada</a></p></section></div>""")
+
+page("aviso-legal.html", f"Aviso legal | {SITE}", f"Aviso legal de {SITE}.", f"""
+<div class="wrap"><section class="page">
+<h1>Aviso legal</h1>
+<p>En cumplimiento de la Ley 34/2002, de servicios de la sociedad de la información y de comercio electrónico (LSSI-CE), se informa de los datos del titular de este sitio web:</p>
+<ul>
+<li>Titular: {F("Tu nombre o razón social")}</li>
+<li>NIF/CIF: {F("Tu NIF")}</li>
+<li>Correo electrónico: {F("tu correo de contacto")}</li>
+</ul>
+<h2>Propiedad intelectual</h2>
+<p>Los textos, gráficos y el diseño de {SITE} pertenecen a su titular, salvo que se indique otra cosa. Se permite citar fragmentos breves enlazando al artículo original.</p>
+<h2>Enlaces</h2>
+<p>{SITE} enlaza a fuentes externas para que los lectores puedan comprobar la información. No nos hacemos responsables del contenido de esos sitios.</p>
+<h2>Publicidad</h2>
+<p>Este sitio muestra anuncios servidos por Google AdSense. Los anuncios aparecen señalados como «Publicidad».</p>
+</section></div>""")
+
+page("privacidad.html", f"Privacidad y cookies | {SITE}", f"Política de privacidad y de cookies de {SITE}.", f"""
+<div class="wrap"><section class="page">
+<h1>Política de privacidad y cookies</h1>
+<h2>Responsable del tratamiento</h2>
+<p>{F("Tu nombre o razón social")}, con NIF {F("Tu NIF")} y correo {F("tu correo de contacto")}.</p>
+<h2>Qué datos tratamos y para qué</h2>
+<p>Si nos escribes desde el formulario de contacto, tratamos tu nombre, tu correo y tu mensaje únicamente para responderte. La base legal es tu consentimiento. Conservamos los mensajes el tiempo necesario para atenderlos y, como máximo, un año. El formulario se gestiona a través de nuestro proveedor de alojamiento, Netlify, que actúa como encargado del tratamiento.</p>
+<h2>Publicidad y cookies de terceros</h2>
+<p>Este sitio usa Google AdSense para mostrar anuncios. Google y sus socios pueden usar cookies para mostrar anuncios basados en tus visitas anteriores a este y a otros sitios web, siempre que hayas dado tu consentimiento. Puedes consultar cómo usa Google los datos en <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">policies.google.com/technologies/partner-sites</a> y desactivar la publicidad personalizada en <a href="https://adssettings.google.com" rel="noopener">adssettings.google.com</a>.</p>
+<p>Al entrar por primera vez te mostramos un aviso de consentimiento en el que puedes aceptar, rechazar o configurar las cookies. Puedes cambiar tu elección en cualquier momento desde ese mismo aviso.</p>
+<h2>Tus derechos</h2>
+<p>Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo a {F("tu correo de contacto")}. Si crees que no hemos tratado bien tus datos, puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" rel="noopener">aepd.es</a>).</p>
+<p class="note">Última actualización: {UPDATED_TXT}.</p>
+</section></div>""")
+
+page("404.html", f"Página no encontrada | {SITE}", "La página que buscas no existe.", """
+<div class="wrap"><section class="page"><h1>No encontramos esta página</h1><p>Puede que el enlace esté mal o que la noticia se haya movido.</p><p><a href="index.html">Volver a la portada</a></p></section></div>""")
+
+# ---------- Archivos técnicos ----------
+with open(os.path.join(OUT, "ads.txt"), "w") as f:
+    f.write(f"google.com, {CONFIG['adsense_client'].replace('ca-pub', 'pub')}, DIRECT, f08c47fec0942fa0\n")
+with open(os.path.join(OUT, "robots.txt"), "w") as f:
+    f.write(f"User-agent: *\nAllow: /\n\nSitemap: {DOMAIN}/sitemap.xml\n")
+urls = ["index.html", "espana.html", "internacional.html", "america.html", "quienes-somos.html", "contacto.html",
+        "aviso-legal.html", "privacidad.html"] + [f'noticias/{a["slug"]}.html' for a in A]
+with open(os.path.join(OUT, "sitemap.xml"), "w") as f:
+    f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
+    for u in urls:
+        f.write(f"  <url><loc>{DOMAIN}/{u}</loc><lastmod>{UPDATED}</lastmod></url>\n")
+    f.write("</urlset>\n")
+print("OK", len(os.listdir(OUT)))
