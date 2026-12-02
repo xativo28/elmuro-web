@@ -28,6 +28,7 @@ def page(path, title, desc, body, active=None, extra_head="", og_type="website",
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc)}">
 <meta name="robots" content="{robots}">
+<meta name="google-site-verification" content="Cyp0u_bc-lQ61yOLEy-lLOc9NMMtWUxf7Spr8tyP03s">
 <link rel="canonical" href="{url}">
 <link rel="alternate" type="application/rss+xml" title="{SITE}" href="{DOMAIN}/feed.xml">
 <link rel="icon" href="{pre}favicon.ico" sizes="any">
