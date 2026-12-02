@@ -57,6 +57,7 @@ def page(path, title, desc, body, active=None, extra_head=""):
     © 2026 {SITE}. Los anuncios aparecen señalados como «Publicidad».
   </div>
 </footer>
+<script data-goatcounter="https://elmuronoticias.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script src="{pre}assets/site.js"></script>
 </body>
 </html>
