@@ -1,5 +1,6 @@
 """Genera la web estática de El Diario Muro en ./site"""
 import json, math, os, shutil, html
+from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "site")
@@ -13,8 +14,9 @@ def ad(kind, fmt="auto", label="Anuncio adaptable", layout=None):
     lay = f' data-layout="{layout}"' if layout else ""
     return f'<div class="ad {kind}" data-slot="0000000000" data-format="{fmt}"{lay}><span class="ph">{label}</span></div>'
 
-def page(path, title, desc, body, active=None, extra_head=""):
+def page(path, title, desc, body, active=None, extra_head="", og_type="website", robots="index, follow, max-image-preview:large, max-snippet:-1"):
     depth = path.count("/")
+    url = f"{DOMAIN}/" if path == "index.html" else f"{DOMAIN}/{path}"
     pre = "../" * depth
     nav = "".join(
         f'<a href="{pre}{h}"{" aria-current=page" if h == active else ""}>{t}</a>' for h, t in NAV)
@@ -25,12 +27,27 @@ def page(path, title, desc, body, active=None, extra_head=""):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc)}">
-<link rel="canonical" href="{DOMAIN}/{path}">
-<meta property="og:type" content="website">
+<meta name="robots" content="{robots}">
+<link rel="canonical" href="{url}">
+<link rel="alternate" type="application/rss+xml" title="{SITE}" href="{DOMAIN}/feed.xml">
+<link rel="icon" href="{pre}favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="{pre}assets/icon.png">
+<link rel="apple-touch-icon" href="{pre}assets/apple-touch-icon.png">
+<meta name="theme-color" content="#c8001a">
+<meta property="og:type" content="{og_type}">
+<meta property="og:locale" content="es_ES">
 <meta property="og:site_name" content="{SITE}">
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(desc)}">
-<meta property="og:url" content="{DOMAIN}/{path}">
+<meta property="og:url" content="{url}">
+<meta property="og:image" content="{DOMAIN}/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{SITE}: noticias de España">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{html.escape(title)}">
+<meta name="twitter:description" content="{html.escape(desc)}">
+<meta name="twitter:image" content="{DOMAIN}/assets/og.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
@@ -105,13 +122,27 @@ def sources(items):
     li = "".join(f'<li><a href="{s["url"]}" rel="noopener">{s["titulo"]}</a></li>' for s in items)
     return f'<div class="src"><h2>Fuentes</h2><ul>{li}</ul><p class="note">Información actualizada el {UPDATED_TXT}. Los datos pueden cambiar.</p></div>'
 
+SECTION_NAMES = {"politica.html": "Política", "protestas.html": "Protestas", "sucesos.html": "Sucesos", "internacional.html": "Internacional"}
+PUBLISHER = {"@type": "NewsMediaOrganization", "name": SITE, "url": f"{DOMAIN}/",
+             "logo": {"@type": "ImageObject", "url": f"{DOMAIN}/assets/logo.png", "width": 600, "height": 60}}
+
 def jsonld(a):
-    return ('<script type="application/ld+json">' + json.dumps({
-        "@context": "https://schema.org", "@type": "NewsArticle", "headline": a["title"],
-        "description": a["dek"], "datePublished": a["datetime"], "dateModified": UPDATED,
-        "author": {"@type": "Organization", "name": f"Redacción {SITE}"},
-        "publisher": {"@type": "Organization", "name": SITE},
-        "mainEntityOfPage": f'{DOMAIN}/noticias/{a["slug"]}.html'}, ensure_ascii=False) + "</script>\n")
+    url = f'{DOMAIN}/noticias/{a["slug"]}.html'
+    sec = SECTION_NAMES.get(a["section"], "")
+    art = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": a["title"][:110],
+        "description": a["dek"], "datePublished": a["datetime"], "dateModified": a.get("updated", a["datetime"]),
+        "image": [f"{DOMAIN}/assets/og.png"], "articleSection": sec, "inLanguage": "es-ES",
+        "isAccessibleForFree": True, "url": url, "mainEntityOfPage": {"@type": "WebPage", "@id": url},
+        "author": {"@type": "Organization", "name": f"Redacción {SITE}", "url": f"{DOMAIN}/quienes-somos.html"},
+        "publisher": PUBLISHER}
+    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Portada", "item": f"{DOMAIN}/"},
+        {"@type": "ListItem", "position": 2, "name": sec, "item": f'{DOMAIN}/{a["section"]}'},
+        {"@type": "ListItem", "position": 3, "name": a["title"]}]}
+    meta = (f'<meta property="article:published_time" content="{a["datetime"]}">\n'
+            f'<meta property="article:modified_time" content="{a.get("updated", a["datetime"])}">\n'
+            f'<meta property="article:section" content="{sec}">\n')
+    return meta + "".join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False) + "</script>\n" for x in (art, crumbs))
 
 
 # ---------- Contenido: un archivo JSON por noticia en content/articulos ----------
@@ -150,6 +181,9 @@ js = open(os.path.join(ROOT, "src", "site.js"), encoding="utf-8").read()
 js = js.replace("var ADSENSE_CLIENT = 'ca-pub-XXXXXXXXXXXXXXXX';", f"var ADSENSE_CLIENT = '{CONFIG['adsense_client']}';")
 open(os.path.join(OUT, "assets", "site.js"), "w", encoding="utf-8").write(js)
 shutil.copy(os.path.join(ROOT, "src", "LEEME.txt"), os.path.join(OUT, "LEEME.txt"))
+for img in ("og.png", "logo.png", "icon.png", "apple-touch-icon.png"):
+    shutil.copy(os.path.join(ROOT, "src", img), os.path.join(OUT, "assets", img))
+shutil.copy(os.path.join(ROOT, "src", "favicon.ico"), os.path.join(OUT, "favicon.ico"))
 
 INART = ad("inart", "fluid", "Anuncio dentro del artículo", "in-article")
 for a in A:
@@ -180,7 +214,7 @@ for a in A:
     <div><h2>Más noticias</h2><ul>{others}</ul></div>
   </aside>
 </div>"""
-    page(f'noticias/{a["slug"]}.html', f'{a["title"]} | {SITE}', a["dek"], body, a["section"], jsonld(a))
+    page(f'noticias/{a["slug"]}.html', f'{a["title"]} | {SITE}', a["dek"], body, a["section"], jsonld(a), og_type="article")
 
 # ---------- Portada ----------
 lead, rest = A[0], A[1:7]
@@ -211,8 +245,12 @@ home = f"""
     <aside class="side">{ad("tall", "vertical", "Anuncio 300×600")}</aside>
   </div>
 </div>"""
-page("index.html", f"{SITE} | Noticias de España",
-     "Noticias de España: política, protestas y sucesos, explicadas con claridad y con sus fuentes.", home, "index.html")
+HOME_LD = '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": [
+    {"@type": "WebSite", "name": SITE, "url": f"{DOMAIN}/", "inLanguage": "es-ES"},
+    PUBLISHER | {"description":"Medio digital sobre la actualidad de España: política, protestas y sucesos."}]},
+    ensure_ascii=False) + "</script>\n"
+page("index.html", f"{SITE} | Noticias de España: política, protestas y sucesos",
+     "Noticias de España: política, protestas y sucesos, explicadas con claridad y con sus fuentes.", home, "index.html", HOME_LD)
 
 # ---------- Secciones ----------
 SECTIONS = {"politica.html": ("Política", "Gobierno, partidos, Parlamento y tribunales en España."),
@@ -264,7 +302,7 @@ page("contacto.html", f"Contacto | {SITE}", f"Escribe a la redacción de {SITE}.
 </form>
 </section></div>""", None)
 
-page("gracias.html", f"Mensaje enviado | {SITE}", "Gracias por escribirnos.", """
+page("gracias.html", f"Mensaje enviado | {SITE}", "Gracias por escribirnos.", robots="noindex, follow", body="""
 <div class="wrap"><section class="page"><h1>Gracias por escribirnos</h1><p>Hemos recibido tu mensaje y te responderemos lo antes posible.</p><p><a href="index.html">Volver a la portada</a></p></section></div>""")
 
 page("aviso-legal.html", f"Aviso legal | {SITE}", f"Aviso legal de {SITE}.", f"""
@@ -299,19 +337,45 @@ page("privacidad.html", f"Privacidad y cookies | {SITE}", f"Política de privaci
 <p class="note">Última actualización: {UPDATED_TXT}.</p>
 </section></div>""")
 
-page("404.html", f"Página no encontrada | {SITE}", "La página que buscas no existe.", """
+page("404.html", f"Página no encontrada | {SITE}", "La página que buscas no existe.", robots="noindex, follow", body="""
 <div class="wrap"><section class="page"><h1>No encontramos esta página</h1><p>Puede que el enlace esté mal o que la noticia se haya movido.</p><p><a href="index.html">Volver a la portada</a></p></section></div>""")
 
 # ---------- Archivos técnicos ----------
 with open(os.path.join(OUT, "ads.txt"), "w") as f:
     f.write(f"google.com, {CONFIG['adsense_client'].replace('ca-pub', 'pub')}, DIRECT, f08c47fec0942fa0\n")
 with open(os.path.join(OUT, "robots.txt"), "w") as f:
-    f.write(f"User-agent: *\nAllow: /\n\nSitemap: {DOMAIN}/sitemap.xml\n")
-urls = ["index.html"] + list(SECTIONS) + ["quienes-somos.html", "contacto.html",
-        "aviso-legal.html", "privacidad.html"] + [f'noticias/{a["slug"]}.html' for a in A]
-with open(os.path.join(OUT, "sitemap.xml"), "w") as f:
+    f.write(f"User-agent: *\nAllow: /\n\nSitemap: {DOMAIN}/sitemap.xml\nSitemap: {DOMAIN}/news-sitemap.xml\n")
+x = lambda t: html.escape(t, quote=False)
+art_mod = lambda a: a.get("updated", a["datetime"])
+pages = [("", UPDATED)] + [(sec, max([art_mod(a) for a in A if a["section"] == sec] or [UPDATED])) for sec in SECTIONS] + \
+        [(p, UPDATED) for p in ("quienes-somos.html", "contacto.html", "aviso-legal.html", "privacidad.html")] + \
+        [(f'noticias/{a["slug"]}.html', art_mod(a)) for a in A]
+with open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8") as f:
     f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
-    for u in urls:
-        f.write(f"  <url><loc>{DOMAIN}/{u}</loc><lastmod>{UPDATED}</lastmod></url>\n")
+    for u, mod in pages:
+        f.write(f"  <url><loc>{DOMAIN}/{u}</loc><lastmod>{mod}</lastmod></url>\n")
     f.write("</urlset>\n")
+# Sitemap de Google News: solo noticias de las últimas 48 horas
+now = datetime.now(timezone.utc)
+recent = [a for a in A if now - datetime.fromisoformat(a["datetime"]) <= timedelta(days=2)]
+with open(os.path.join(OUT, "news-sitemap.xml"), "w", encoding="utf-8") as f:
+    f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+            'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n')
+    for a in recent:
+        f.write(f'  <url><loc>{DOMAIN}/noticias/{a["slug"]}.html</loc><news:news><news:publication><news:name>{SITE}</news:name>'
+                f'<news:language>es</news:language></news:publication><news:publication_date>{a["datetime"]}</news:publication_date>'
+                f'<news:title>{x(a["title"])}</news:title></news:news></url>\n')
+    f.write("</urlset>\n")
+# Feed RSS con las 30 noticias más recientes
+rfc = lambda d: datetime.fromisoformat(d).strftime("%a, %d %b %Y %H:%M:%S %z")
+with open(os.path.join(OUT, "feed.xml"), "w", encoding="utf-8") as f:
+    f.write(f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>'
+            f'<title>{SITE}</title><link>{DOMAIN}/</link><description>Noticias de España: política, protestas y sucesos.</description>'
+            f'<language>es-es</language><atom:link href="{DOMAIN}/feed.xml" rel="self" type="application/rss+xml"/>\n')
+    for a in A[:30]:
+        u = f'{DOMAIN}/noticias/{a["slug"]}.html'
+        f.write(f'<item><title>{x(a["title"])}</title><link>{u}</link><guid isPermaLink="true">{u}</guid>'
+                f'<pubDate>{rfc(a["datetime"])}</pubDate><category>{SECTION_NAMES.get(a["section"], "")}</category>'
+                f'<description>{x(a["dek"])}</description></item>\n')
+    f.write("</channel></rss>\n")
 print("OK", len(os.listdir(OUT)))
