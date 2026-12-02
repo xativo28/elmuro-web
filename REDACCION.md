@@ -3,7 +3,7 @@
 Este repositorio es la web de noticias **El Muro** (https://elmuronoticias.com).
 Netlify publica automáticamente la carpeta `site/` cada vez que se hace `git push` a `main`.
 
-Cada ejecución programada publica **una sola noticia nueva** (o actualiza una existente si hay novedades importantes) y renueva los breves del día.
+Cada ejecución programada (6 al día, de 8:30 a 23:30) publica **hasta 2 noticias nuevas, de secciones distintas** (o actualiza una existente si hay novedades importantes) y renueva los breves del día. Elige primero las secciones que lleven más tiempo sin noticia nueva. Si en una sección no hay nada nuevo, relevante y confirmado, no publiques en ella: es mejor 0 o 1 noticia buena que 2 flojas.
 
 ## Pasos de cada ejecución
 
@@ -13,15 +13,15 @@ Cada ejecución programada publica **una sola noticia nueva** (o actualiza una e
    - **Política española**: Gobierno, partidos, Congreso y Senado, negociaciones, comunidades autónomas, tribunales con impacto político.
    - **Protestas**: manifestaciones, huelgas, concentraciones y movilizaciones en España (convocantes, motivos, cifras de participación según cada fuente, incidentes).
    - **Sucesos**: casos de violencia en España (agresiones, homicidios, violencia de género, peleas multitudinarias, detenciones e investigaciones policiales, juicios).
-   Solo publica una noticia internacional si es excepcionalmente importante para España. Alterna temas: no publiques tres sucesos seguidos si hay política o protestas relevantes.
-4. Elige **un** tema que no esté ya publicado (la portada ordena por la fecha más reciente entre `datetime` y `updated`).
+   Solo publica una noticia internacional si es excepcionalmente importante para España. Reparte entre Política, Protestas y Sucesos: no publiques dos de la misma sección en una ejecución.
+4. Elige **uno o dos** temas de secciones distintas que no estén ya publicados (la portada ordena por la fecha más reciente entre `datetime` y `updated`).
    - Si un tema ya publicado tiene una novedad importante (cifras nuevas, un desenlace), actualiza ese JSON en vez de crear otro: añade la información, pon el campo `updated` con la fecha y hora actuales y suma las fuentes nuevas.
    - Si no hay nada nuevo y relevante, o no encuentras al menos dos fuentes fiables, **no publiques nada** y termina.
 5. Investiga el tema en **al menos 2–3 fuentes fiables e independientes** (agencias como EFE, Reuters, AP o AFP, medios de referencia y fuentes oficiales). Comprueba cada cifra, nombre y fecha.
-6. Escribe la noticia en `content/articulos/AAAA-MM-DD-slug.json` con el formato de abajo.
+6. Escribe cada noticia en su propio archivo `content/articulos/AAAA-MM-DD-slug.json` con el formato de abajo.
 7. Sustituye `content/breves.json` por 5–6 breves del día (una frase cada uno, con fuente) sobre temas distintos a la noticia principal.
 8. Ejecuta `python3 build.py`. Debe terminar con `OK` y sin errores.
-9. `git add -A && git commit -m "Noticia: <título corto>" && git push`.
+9. `git add -A && git commit -m "Noticias: <títulos cortos>" && git push` (un solo commit por ejecución).
 
 ## Normas de redacción (obligatorias)
 
