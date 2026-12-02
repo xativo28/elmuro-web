@@ -1,0 +1,30 @@
+{
+  "slug": "incendio-sant-boi-cuatro-muertos",
+  "section": "sucesos.html",
+  "kicker": "Sucesos · Sant Boi de Llobregat",
+  "datetime": "2026-12-02T11:55:00+01:00",
+  "title": "Cuatro muertos y 17 heridos en el incendio de un piso en Sant Boi de Llobregat",
+  "dek": "El fuego se declaró de madrugada en una planta baja del barrio de Camps Blancs con ventanas enrejadas. La alcaldesa descarta por ahora indicios de criminalidad y los Mossos investigan el origen.",
+  "summary": "Un incendio en un bajo de Sant Boi deja cuatro hombres muertos y 17 heridos, entre ellos cuatro policías; los Mossos investigan las causas.",
+  "figure": "",
+  "facts": [
+    {"etiqueta": "Fallecidos", "valor": "4", "nota": "Hombres que vivían en el piso"},
+    {"etiqueta": "Heridos", "valor": "17", "nota": "Uno grave; cuatro son policías"},
+    {"etiqueta": "Residentes", "valor": "unos 12", "nota": "Según el Ayuntamiento, vía EFE"},
+    {"etiqueta": "Duelo oficial", "valor": "2 días", "nota": "Minuto de silencio el jueves a las 12.00"}
+  ],
+  "side": [
+    "El aviso llegó hacia las cuatro de la madrugada del miércoles.",
+    "La Policía Local forzó una reja para que salieran ocho personas.",
+    "El fuego no salió de la vivienda y el edificio no sufre daños estructurales.",
+    "Protección Civil activó el plan PROCICAT en prealerta."
+  ],
+  "body": "<p>Cuatro personas han muerto y diecisiete han resultado heridas en el incendio de una vivienda en Sant Boi de Llobregat (Barcelona) durante la madrugada de este miércoles. El fuego se originó en un piso de planta baja de la calle de Camps Blancs, en el barrio del mismo nombre, y los Mossos d'Esquadra han abierto una investigación para aclarar cómo empezó.</p>\n<p>Los cuatro fallecidos eran hombres que residían en la vivienda, según las primeras informaciones recogidas por varios medios. No hay mujeres ni menores entre las víctimas. Sus identidades no se han hecho públicas.</p>\n<!--ANUNCIO-->\n<h2>Una salida bloqueada por rejas</h2>\n<p>El aviso a los servicios de emergencia se produjo hacia las cuatro de la madrugada. Una vecina del piso superior alertó del fuego, que seguía activo cuando llegaron los Bombers de la Generalitat, que desplazaron seis dotaciones. Las ventanas de la planta baja estaban protegidas con rejas y la única salida practicable era la puerta de entrada, según El Caso.</p>\n<p>Agentes de la Policía Local forzaron una de esas rejas para abrir un hueco por el que lograron salir ocho personas. Dentro, los bomberos localizaron después a las cuatro víctimas mortales. En el piso vivían unas doce personas, según explicó el Ayuntamiento, y varios medios lo describen como una vivienda sobreocupada, aunque sus residentes no la ocupaban de forma ilegal.</p>\n<h2>Balance de heridos</h2>\n<p>El balance de heridos ha ido variando a lo largo de la mañana. Las cifras difundidas a primera hora hablaban de trece, pero la alcaldesa elevó después el número a diecisiete, cuatro de ellos policías. Uno de los heridos se encuentra en estado grave por quemaduras e inhalación de humo y fue trasladado al Hospital Moisès Broggi; otros heridos fueron llevados a ese centro y al Hospital Sant Joan de Déu, mientras que varios con lesiones leves fueron atendidos en el lugar. El Sistema d'Emergències Mèdiques (SEM) movilizó seis ambulancias y un equipo de apoyo psicológico para familiares y afectados.</p>\n<p>Protección Civil de Cataluña activó el plan PROCICAT en fase de prealerta.</p>\n<h2>Sin indicios de criminalidad</h2>\n<p>La alcaldesa de Sant Boi, Lluïsa Moret, ha afirmado que por ahora no hay «ningún indicio de criminalidad» en el origen del fuego, según recoge EFE. El jefe del dispositivo de Bombers, Miquel Vila, explicó que las llamas no salieron de la vivienda y que una puerta cerrada impidió que se extendieran a todas las habitaciones.</p>\n<p>El arquitecto municipal ha descartado daños estructurales en el edificio, de modo que los vecinos de las demás viviendas podrán volver a sus casas. El Ayuntamiento ha decretado dos días de duelo oficial y ha convocado un minuto de silencio el jueves a las 12.00. Los investigadores deberán determinar dónde se inició el incendio, qué lo provocó y si las condiciones de la vivienda influyeron en su desenlace.</p>",
+  "src": [
+    {"titulo": "EFE (vía Infobae): la alcaldesa descarta origen criminal y eleva el balance a 17 heridos", "url": "https://www.infobae.com/espana/agencias/2026/12/02/el-incendio-con-cuatro-muertos-en-sant-boi-no-tiene-origen-criminal-segun-la-alcaldesa/"},
+    {"titulo": "101TV: hora del aviso, hospitales y recursos del SEM", "url": "https://www.101tv.es/espana/cuatro-muertos-y-trece-heridos-en-un-incendio-de-madrugada-en-una-vivienda-de-sant-boi-de-llobregat/"},
+    {"titulo": "El Caso: rejas en las ventanas y características del edificio", "url": "https://elcaso.elnacional.cat/es/noticias/cuatro-hombres-muertos-en-incendio-piso-en-calle-camps-blancs-en-sant-boi-llobregat_1734317102.html"},
+    {"titulo": "ESdiario: rescate por la Policía Local y dotaciones de Bombers", "url": "https://www.esdiario.com/nacional/261202/204554/cuatro-muertos-incendio-sant-boi-vivienda-sobreocupada-ventanas-enrejadas.html"},
+    {"titulo": "EFE (vía Infobae): temas del día", "url": "https://www.infobae.com/espana/agencias/2026/12/02/temas-del-dia-de-efe-espana-del-miercoles-2-de-diciembre-de-2026/"}
+  ]
+}
