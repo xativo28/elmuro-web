@@ -1,0 +1,62 @@
+{
+  "slug": "audiencia-barcelona-libera-tres-huelguistas-11n",
+  "section": "protestas.html",
+  "kicker": "Protestas · Barcelona",
+  "datetime": "2026-12-02T23:42:00+01:00",
+  "title": "La Audiencia de Barcelona deja en libertad a los tres jóvenes encarcelados tras la huelga general del 11N",
+  "dek": "El tribunal revoca la prisión preventiva que pesaba sobre ellos desde mediados de noviembre al no ver riesgo de fuga ni motivos suficientes, en contra del criterio de la Fiscalía. La causa por daños, desórdenes públicos y atentado a la autoridad sigue abierta.",
+  "summary": "La Audiencia de Barcelona revoca la prisión de los tres huelguistas detenidos el 11N; la causa sigue abierta.",
+  "figure": "",
+  "foto": "palacio-justicia-bcn",
+  "foto_pie": "Palacio de Justicia de Barcelona (imagen de archivo)",
+  "facts": [
+    {
+      "etiqueta": "Investigados",
+      "valor": "3",
+      "nota": "Dos de 21 años y uno de 26, según elDiario.es"
+    },
+    {
+      "etiqueta": "Días en prisión",
+      "valor": "unos 20",
+      "nota": "Prisión provisional sin fianza"
+    },
+    {
+      "etiqueta": "Huelga general",
+      "valor": "11 nov.",
+      "nota": "Por la vivienda y los salarios"
+    }
+  ],
+  "side": [
+    "La Sección Tercera estima los recursos de las tres defensas.",
+    "La Fiscalía había pedido mantenerlos en prisión.",
+    "Siguen investigados por daños, desórdenes y atentado a la autoridad.",
+    "Sus apoyos anunciaron que la concentración de la tarde sería un acto de bienvenida."
+  ],
+  "body": "<p>La Sección Tercera de la Audiencia de Barcelona ha ordenado la puesta en libertad de los tres jóvenes que estaban en prisión provisional por los incidentes ocurridos en la capital catalana durante la huelga general del 11 de noviembre. El tribunal ha estimado los recursos de sus defensas y ha revocado los autos de un juzgado de instrucción que los envió a prisión comunicada y sin fianza, pese a que la Fiscalía había pedido mantener la medida.</p>\n<p>Los tres, de 21, 21 y 26 años según elDiario.es, fueron detenidos la noche del paro general y llevaban unas tres semanas en los centros penitenciarios de Brians I y La Roca del Vallès, según El Salto. Siguen investigados por presuntos delitos de daños, desórdenes públicos y atentado contra agentes de la autoridad, y la causa continúa abierta. Según elDiario.es, eran las únicas personas en prisión preventiva en España por incidentes durante esa huelga.</p>\n<!--ANUNCIO-->\n<h2>Los argumentos del tribunal</h2>\n<p>Los magistrados consideran que no hay elementos objetivos que justifiquen mantener una medida tan grave y que no existe un riesgo de fuga «mínimamente valorable». Admiten que al principio la prisión pudo apoyarse en el tipo de delito y la pena posible, pero sostienen que el paso del tiempo obliga a valorar las circunstancias personales de cada investigado. La resolución recuerda que la prisión provisional solo sirve para proteger el proceso y rechaza que la alarma social pueda justificarla, una práctica que, según el auto, quedó atrás en los tribunales españoles. ElDiario.es añade que la sala califica de «preocupante» el razonamiento del instructor sobre el riesgo de reiteración delictiva.</p>\n<h2>Fiscalía y defensas</h2>\n<p>En la vista celebrada el martes, la Fiscalía defendió que siguieran en prisión. Argumentó que su arraigo en Barcelona y Cardedeu era insuficiente, que persistía el riesgo de reiteración y que los hechos se produjeron en grupo, lo que a su juicio facilitaba eludir la acción de la justicia. También sostuvo que durante la huelga los derechos fundamentales se ejercieron con normalidad.</p>\n<p>Las defensas alegaron que las pruebas eran débiles, que la identificación no era clara y que el auto no atribuía a ninguno de ellos una agresión concreta. Señalaron que los tres trabajan y viven con sus familias, y cuestionaron el atestado policial, que sitúa la detención hacia las nueve de la noche en el cruce de Bailèn con Consell de Cent, en una zona con contenedores quemados y altercados. El abogado Eduardo Cáliz, de Alerta Solidària, calificó la prisión de desproporcionada y de «castigo ejemplarizante» por protestar.</p>\n<h2>Movilizaciones de apoyo</h2>\n<p>Los tres forman parte del comité de huelga del barrio de Sant Martí, según El Salto. Colectivos de apoyo y del movimiento por la vivienda organizaron varias manifestaciones para pedir su libertad, y sus familias han descrito un fuerte impacto psicológico. El grupo de apoyo anunció que la concentración convocada para la tarde de este miércoles en la plaza Valentí Almirall se convertiría en un acto de bienvenida.</p>\n<p>La huelga general del 11 de noviembre, centrada en la vivienda y los salarios, fue la primera de alcance estatal en más de una década. CCOO cifró entonces su seguimiento en un 84 % en Cataluña y un 70 % en Madrid.</p>",
+  "src": [
+    {
+      "titulo": "Infobae (Europa Press): la Audiencia revoca la prisión de los tres huelguistas",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/02/la-audiencia-deja-en-libertad-a-los-tres-huelguistas-de-barcelona-en-prision-preventiva-por-el-11n/"
+    },
+    {
+      "titulo": "elDiario.es: la resolución y su crítica al riesgo de reiteración",
+      "url": "https://www.eldiario.es/catalunya/audiencia-barcelona-deja-libertad-tres-jovenes-prision-huelga-general_1_13709194.html"
+    },
+    {
+      "titulo": "elDiario.es: argumentos de la Fiscalía y de las defensas en la vista",
+      "url": "https://www.eldiario.es/catalunya/fiscalia-pide-mantener-prision-preventiva-tres-jovenes-huelguistas-barcelona_1_13707297.html"
+    },
+    {
+      "titulo": "Metrópoli Abierta: delitos investigados y fundamentos del auto",
+      "url": "https://metropoliabierta.elespanol.com/sucesos/20261202/audiencia-barcelona-ordena-liberar-huelguistas-encarcelados/1003742817106_0.html"
+    },
+    {
+      "titulo": "El Salto: centros penitenciarios, apoyos y concentración",
+      "url": "https://www.elsaltodiario.com/barcelona/audiencia-barcelona-ordena-liberacion-tres-huelguistas-presos"
+    },
+    {
+      "titulo": "El Demócrata: seguimiento de la huelga según CCOO",
+      "url": "https://www.democrata.es/economia/ccoo-situa-en-el-70-el-seguimiento-de-la-huelga-en-madrid-y-lo-eleva-al-84-en-cataluna/"
+    }
+  ]
+}
