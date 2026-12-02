@@ -14,9 +14,11 @@ def ad(kind, fmt="auto", label="Anuncio adaptable", layout=None):
     lay = f' data-layout="{layout}"' if layout else ""
     return f'<div class="ad {kind}" data-slot="0000000000" data-format="{fmt}"{lay}><span class="ph">{label}</span></div>'
 
-def page(path, title, desc, body, active=None, extra_head="", og_type="website", robots="index, follow, max-image-preview:large, max-snippet:-1"):
+def page(path, title, desc, body, active=None, extra_head="", og_type="website", image=None, robots="index, follow, max-image-preview:large, max-snippet:-1"):
     depth = path.count("/")
     url = f"{DOMAIN}/" if path == "index.html" else f"{DOMAIN}/{path}"
+    image = image or f"{DOMAIN}/assets/og.png"
+    img_alt = html.escape(title) if image != f"{DOMAIN}/assets/og.png" else f"{SITE}: noticias de España"
     pre = "../" * depth
     nav = "".join(
         f'<a href="{pre}{h}"{" aria-current=page" if h == active else ""}>{t}</a>' for h, t in NAV)
@@ -41,14 +43,12 @@ def page(path, title, desc, body, active=None, extra_head="", og_type="website",
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{DOMAIN}/assets/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="{SITE}: noticias de España">
+<meta property="og:image" content="{image}">
+<meta property="og:image:alt" content="{img_alt}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{html.escape(title)}">
 <meta name="twitter:description" content="{html.escape(desc)}">
-<meta name="twitter:image" content="{DOMAIN}/assets/og.png">
+<meta name="twitter:image" content="{image}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
@@ -127,12 +127,50 @@ SECTION_NAMES = {"politica.html": "Política", "protestas.html": "Protestas", "s
 PUBLISHER = {"@type": "NewsMediaOrganization", "name": SITE, "url": f"{DOMAIN}/",
              "logo": {"@type": "ImageObject", "url": f"{DOMAIN}/assets/logo.png", "width": 600, "height": 60}}
 
+# ---------- Imagen propia de cada noticia (titular sobre fondo de la marca) ----------
+def card_url(a):
+    return f'{DOMAIN}/assets/cards/{a["slug"]}.png' if a.get("_card") else f"{DOMAIN}/assets/og.png"
+
+def make_card(a):
+    try:
+        from PIL import Image, ImageDraw, ImageFont
+        B = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+        R = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+        W, H, M = 1200, 675, 72
+        INK, RED, MUTE = (20, 20, 20), (200, 0, 26), (91, 91, 88)
+        im = Image.new("RGB", (W, H), "white"); d = ImageDraw.Draw(im)
+        d.rectangle([0, 0, W, 14], fill=RED)
+        k = ImageFont.truetype(B, 30)
+        d.text((M, 62), a["kicker"].upper(), font=k, fill=RED)
+        for size in (64, 58, 52, 46, 40):
+            f = ImageFont.truetype(B, size); lines, cur = [], ""
+            for w in a["title"].split():
+                t = (cur + " " + w).strip()
+                if d.textlength(t, font=f) <= W - 2 * M: cur = t
+                else: lines.append(cur); cur = w
+            lines.append(cur)
+            if len(lines) * size * 1.18 <= 400: break
+        y = 125
+        for ln in lines:
+            d.text((M, y), ln, font=f, fill=INK); y += int(size * 1.18)
+        d.rectangle([M, H - 108, W - M, H - 104], fill=INK)
+        lf = ImageFont.truetype(B, 44)
+        d.text((M, H - 86), "El ", font=lf, fill=INK)
+        d.text((M + d.textlength("El ", font=lf), H - 86), "Muro", font=lf, fill=RED)
+        df = ImageFont.truetype(R, 26); ds = date_es(a["datetime"])
+        d.text((W - M - d.textlength(ds, font=df), H - 76), ds, font=df, fill=MUTE)
+        os.makedirs(os.path.join(OUT, "assets", "cards"), exist_ok=True)
+        im.save(os.path.join(OUT, "assets", "cards", a["slug"] + ".png"), optimize=True)
+        a["_card"] = True
+    except Exception as e:
+        print("Aviso: sin imagen para", a["slug"], e)
+
 def jsonld(a):
     url = f'{DOMAIN}/noticias/{a["slug"]}.html'
     sec = SECTION_NAMES.get(a["section"], "")
     art = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": a["title"][:110],
         "description": a["dek"], "datePublished": a["datetime"], "dateModified": a.get("updated", a["datetime"]),
-        "image": [f"{DOMAIN}/assets/og.png"], "articleSection": sec, "inLanguage": "es-ES",
+        "image": [card_url(a)], "articleSection": sec, "inLanguage": "es-ES",
         "isAccessibleForFree": True, "url": url, "mainEntityOfPage": {"@type": "WebPage", "@id": url},
         "author": {"@type": "Organization", "name": f"Redacción {SITE}", "url": f"{DOMAIN}/quienes-somos.html"},
         "publisher": PUBLISHER}
@@ -188,6 +226,7 @@ shutil.copy(os.path.join(ROOT, "src", "favicon.ico"), os.path.join(OUT, "favicon
 
 INART = ad("inart", "fluid", "Anuncio dentro del artículo", "in-article")
 for a in A:
+    make_card(a)
     facts = "".join(f'<div><dt>{f["etiqueta"]}</dt><dd>{f["valor"]}<small>{f["nota"]}</small></dd></div>' for f in a.get("facts", []))
     facts = f'<dl class="facts">{facts}</dl>' if facts else ""
     side = "".join(f"<li>{s}</li>" for s in a.get("side", []))
@@ -215,7 +254,7 @@ for a in A:
     <div><h2>Más noticias</h2><ul>{others}</ul></div>
   </aside>
 </div>"""
-    page(f'noticias/{a["slug"]}.html', f'{a["title"]} | {SITE}', a["dek"], body, a["section"], jsonld(a), og_type="article")
+    page(f'noticias/{a["slug"]}.html', f'{a["title"]} | {SITE}', a["dek"], body, a["section"], jsonld(a), og_type="article", image=card_url(a))
 
 # ---------- Portada ----------
 lead, rest = A[0], A[1:7]

@@ -75,7 +75,7 @@ Cada ejecución programada (6 al día, de 8:30 a 23:30) publica **hasta 2 notici
 
 - `section`: `politica.html`, `protestas.html`, `sucesos.html` o `internacional.html`.
 - `kicker`: «Sección · tema o lugar», por ejemplo «Sucesos · Valencia» o «Protestas · Vivienda».
-- `datetime`: hora actual de Madrid (`+01:00` en invierno, `+02:00` en verano).
+- `datetime`: hora real de Madrid en el momento de escribir la noticia. Obtenla siempre con `TZ=Europe/Madrid date +%Y-%m-%dT%H:%M:00%:z` y cópiala tal cual: nunca la redondees hacia arriba ni pongas una hora posterior al momento de publicar. Lo mismo para `updated`.
 - `slug`: único; no lo repitas nunca.
 - `facts`: 0 a 4 datos verificados (déjalo como `[]` si no hay cifras claras).
 - `figure`: déjalo vacío `""`.
