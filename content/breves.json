@@ -1,32 +1,8 @@
 [
-  {
-    "pais": "España",
-    "texto": "PP y Vox optan por la discreción antes de empezar a negociar la formación del Gobierno y confían en cerrar pronto un acuerdo.",
-    "url": "https://unitel.bo/noticias/agencias/miercoles-2-de-diciembre-de-2026-0200-gmt-GG25231124"
-  },
-  {
-    "pais": "Venezuela",
-    "texto": "La deuda pública alcanza un récord de 237.500 millones de dólares, el doble del tamaño de su economía.",
-    "url": "https://unitel.bo/noticias/agencias/miercoles-2-de-diciembre-de-2026-0200-gmt-GG25231124"
-  },
-  {
-    "pais": "Bruselas",
-    "texto": "Los ministros de Exteriores de la OTAN se reúnen para hablar del reparto de cargas y de la industria de defensa.",
-    "url": "https://unitel.bo/noticias/agencias/miercoles-2-de-diciembre-de-2026-2030-gmt-JH25225149"
-  },
-  {
-    "pais": "Murcia",
-    "texto": "El puerto de Cartagena prepara la llegada del buque Med Emre, accidentado con 7.000 toneladas de gasóleo; la región mantiene la preemergencia.",
-    "url": "https://www.infobae.com/espana/agencias/2026/12/01/temas-del-dia-de-efe-espana-del-miercoles-2-de-diciembre-de-2026/"
-  },
-  {
-    "pais": "México",
-    "texto": "La argentina Josefina Licitra gana el Premio Sor Juana Inés de la Cruz en la FIL de Guadalajara por su novela «Crac».",
-    "url": "https://www.infobae.com/america/agencias/2026/12/02/miercoles-2-de-diciembre-de-2026-0200-gmt/"
-  },
-  {
-    "pais": "Canadá",
-    "texto": "El Gobierno canadiense detectó actividad no autorizada en sus redes que parece usar herramientas de inteligencia artificial, y avisa de que algunos servicios públicos en línea podrían quedar caídos.",
-    "url": "https://www.npr.org/sections/news/"
-  }
+  {"pais": "Mauritania", "texto": "Más de un centenar de personas mueren al naufragar frente a Nuadibú un cayuco que había salido de Senegal rumbo a Canarias; 160 fueron rescatadas y decenas siguen desaparecidas.", "url": "https://www.infobae.com/espana/2026/12/01/mas-de-100-personas-mueren-en-un-cayuco-camino-a-canarias-tras-naufragar-frente-a-mauritania-decenas-siguen-desaparecidas/"},
+  {"pais": "Barcelona", "texto": "La Audiencia de Barcelona notifica la sentencia a cuatro policías nacionales acusados de causar la pérdida de un ojo a Roger Español en las cargas del 1-O, el único caso por esas cargas que llegó a juicio.", "url": "https://www.infobae.com/espana/agencias/2026/12/01/temas-del-dia-de-efe-espana-del-miercoles-2-de-diciembre-de-2026/"},
+  {"pais": "Madrid", "texto": "El comité de huelga del profesorado de la enseñanza pública convoca una concentración ante la Consejería de Educación.", "url": "https://www.infobae.com/espana/agencias/2026/12/01/temas-del-dia-de-efe-espana-del-miercoles-2-de-diciembre-de-2026/"},
+  {"pais": "Murcia", "texto": "El puerto de Cartagena prepara la entrada del buque Med Emre, accidentado con 7.000 toneladas de gasóleo, y la región mantiene la preemergencia.", "url": "https://www.infobae.com/espana/agencias/2026/12/01/temas-del-dia-de-efe-espana-del-miercoles-2-de-diciembre-de-2026/"},
+  {"pais": "España", "texto": "El Ministerio de Trabajo publica este miércoles los datos de paro y afiliación de noviembre; en octubre la Seguridad Social alcanzó 22,62 millones de afiliados.", "url": "https://www.infobae.com/espana/agencias/2026/12/01/temas-del-dia-de-efe-espana-del-miercoles-2-de-diciembre-de-2026/"},
+  {"pais": "Huesca", "texto": "Regresan al monasterio de Sijena pinturas que estaban en el Museo Nacional de Arte de Cataluña, dentro del litigio entre Aragón y Cataluña.", "url": "https://www.infobae.com/espana/agencias/2026/12/01/temas-del-dia-de-efe-espana-del-miercoles-2-de-diciembre-de-2026/"}
 ]
