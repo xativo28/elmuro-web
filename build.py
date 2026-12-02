@@ -120,7 +120,7 @@ A = []
 for fn in os.listdir(os.path.join(CONTENT, "articulos")):
     if fn.endswith(".json"):
         A.append(json.load(open(os.path.join(CONTENT, "articulos", fn), encoding="utf-8")))
-A.sort(key=lambda a: a["datetime"], reverse=True)
+A.sort(key=lambda a: max(a["datetime"], a.get("updated", "")), reverse=True)
 BRIEFS = json.load(open(os.path.join(CONTENT, "breves.json"), encoding="utf-8"))
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
 

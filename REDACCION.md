@@ -10,7 +10,7 @@ Cada ejecución programada publica **una sola noticia nueva** (o actualiza una e
 1. `git pull` para tener la última versión.
 2. Lee los títulos y fechas de `content/articulos/*.json` (sobre todo los de las últimas 48 horas) para no repetir temas.
 3. Busca en la web las noticias más importantes de las **últimas 3–6 horas**: España, internacional y América (sobre todo México y Latinoamérica). Prioriza lo que más interesa a un lector español.
-4. Elige **un** tema que no esté ya publicado.
+4. Elige **un** tema que no esté ya publicado (la portada ordena por la fecha más reciente entre `datetime` y `updated`).
    - Si un tema ya publicado tiene una novedad importante (cifras nuevas, un desenlace), actualiza ese JSON en vez de crear otro: añade la información, pon el campo `updated` con la fecha y hora actuales y suma las fuentes nuevas.
    - Si no hay nada nuevo y relevante, o no encuentras al menos dos fuentes fiables, **no publiques nada** y termina.
 5. Investiga el tema en **al menos 2–3 fuentes fiables e independientes** (agencias como EFE, Reuters, AP o AFP, medios de referencia y fuentes oficiales). Comprueba cada cifra, nombre y fecha.
