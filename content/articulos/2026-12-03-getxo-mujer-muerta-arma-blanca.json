@@ -1,0 +1,29 @@
+{
+  "slug": "getxo-mujer-muerta-arma-blanca",
+  "section": "sucesos.html",
+  "kicker": "Sucesos · Getxo",
+  "datetime": "2026-12-03T08:43:00+01:00",
+  "title": "La Ertzaintza investiga la muerte de una mujer hallada con una herida de arma blanca en un portal de Getxo",
+  "dek": "La víctima, de 46 años, fue encontrada el miércoles poco después de las diez de la noche en la entrada de un edificio de viviendas. No se ha informado de detenciones y las causas de la muerte están en investigación.",
+  "summary": "Una mujer de 46 años aparece muerta con una herida presuntamente de arma blanca en un portal de Getxo; la Ertzaintza ha abierto diligencias.",
+  "figure": "",
+  "foto": "ambulancia",
+  "foto_pie": "Una ambulancia (imagen de archivo, no corresponde a este suceso)",
+  "facts": [
+    {"etiqueta": "Edad de la víctima", "valor": "46 años", "nota": "Según el Departamento de Seguridad del Gobierno vasco"},
+    {"etiqueta": "Hora del aviso", "valor": "22.00", "nota": "Poco después de esa hora, el miércoles 2 de diciembre"},
+    {"etiqueta": "Detenidos", "valor": "Ninguno", "nota": "No se ha informado de detenciones por ahora"}
+  ],
+  "side": [
+    "Una persona alertó a la Ertzaintza tras encontrar el cuerpo en el portal de un edificio de viviendas.",
+    "Los sanitarios solo pudieron certificar la muerte; la mujer presentaba una herida presuntamente causada por un arma blanca.",
+    "La autopsia en el Instituto Vasco de Medicina Legal deberá aclarar las causas; la investigación sigue abierta."
+  ],
+  "body": "<p>La Ertzaintza ha abierto una investigación para esclarecer la muerte de una mujer de 46 años cuyo cuerpo apareció en la noche del miércoles en el portal de un edificio de viviendas de Getxo (Bizkaia). Según la información facilitada por el Departamento de Seguridad del Gobierno vasco y recogida por Europa Press y EITB, la víctima presentaba una herida presumiblemente causada por un arma blanca.</p>\n<p>Los hechos se conocieron poco después de las diez de la noche, cuando una persona que encontró el cuerpo avisó a la policía autonómica vasca. Hasta el lugar se desplazaron patrullas de la Ertzaintza y personal sanitario, que solo pudo certificar el fallecimiento de la mujer.</p>\n<!--ANUNCIO-->\n<h2>Una investigación en sus primeras horas</h2>\n<p>La Ertzaintza ha iniciado las diligencias para determinar las circunstancias de la muerte y ha informado de lo ocurrido a la autoridad judicial competente. El cuerpo fue trasladado al Instituto Vasco de Medicina Legal, donde se le practicará la autopsia, una prueba clave para confirmar la causa exacta del fallecimiento y orientar las pesquisas.</p>\n<p>Por el momento, las fuentes oficiales no han informado de ninguna detención ni han apuntado a un posible autor o a un móvil. Tampoco se ha precisado la calle ni la zona del municipio en la que se produjo el hallazgo. Los primeros indicios apuntan, según EITB, a que la muerte pudo deberse a las lesiones producidas por un arma blanca, aunque la investigación deberá confirmarlo.</p>\n<h2>Lo que falta por saber</h2>\n<p>Los investigadores deberán establecer qué ocurrió en el portal, si la víctima conocía a la persona o personas implicadas y en qué momento se produjeron las heridas. Las autoridades no han facilitado la identidad de la mujer ni datos sobre su entorno, y no han descartado ninguna hipótesis de forma pública.</p>\n<p>Este tipo de investigaciones suele mantenerse bajo reserva en sus primeras fases para no perjudicar las diligencias. El Muro actualizará la información si la Ertzaintza o el Departamento de Seguridad dan a conocer novedades sobre el caso, como posibles detenciones o los resultados de la autopsia.</p>\n<p>Getxo, municipio de cerca de 80.000 habitantes situado en la margen derecha de la ría de Bilbao, forma parte del área metropolitana de la capital vizcaína.</p>",
+  "src": [
+    {"titulo": "Infobae (Europa Press): la Ertzaintza investiga la muerte de la mujer en Getxo", "url": "https://www.infobae.com/america/agencias/2026/12/03/ertzaintza-investiga-la-muerte-de-una-mujer-de-46-anos-hallada-con-herida-de-arma-blanca-en-un-portal-de-getxo/"},
+    {"titulo": "The Objective: hora del aviso y actuación de los servicios de emergencia", "url": "https://theobjective.com/sociedad/suceso/2026-12-03/muerta-mujer-46-anos-arma-blanca-getxo/"},
+    {"titulo": "Orain (EITB): primeros indicios de la investigación", "url": "https://orain.eus/es/actualidad/sociedad/2026/12/03/la-ertzaintza-investiga-el-hallazgo-del-cuerpo-sin-vida-una-mujer-un-portal-en-getxo/"},
+    {"titulo": "Moncloa.com: la Ertzaintza abre diligencias", "url": "https://www.moncloa.com/2026/12/03/muerte-getxo-mujer-arma-blanca-3479998"}
+  ]
+}
