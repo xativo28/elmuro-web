@@ -1,0 +1,27 @@
+{
+  "slug": "fiscalia-madrid-investiga-denuncia-psoe-pp-pagos-koldo",
+  "section": "politica.html",
+  "kicker": "Política · Tribunales",
+  "datetime": "2026-12-04T14:42:00+01:00",
+  "title": "La Fiscalía de Madrid abre diligencias por la denuncia del PSOE contra el PP y Okdiario por los pagos a la defensa de Koldo García",
+  "dek": "El ministerio público estudia si hubo ofrecimientos de dinero al exasesor de Ábalos a cambio de información contra Sánchez; el PP lo niega y la editora del diario asegura que pagó por derechos de imagen.",
+  "summary": "La Fiscalía Provincial de Madrid investiga la denuncia socialista y decidirá si presenta una querella ante un juzgado.",
+  "figure": "",
+  "foto": "sede-pp",
+  "facts": [
+    {"etiqueta": "Facturas por la defensa de Koldo", "valor": "242.000 €", "nota": "IVA incluido, en dos pagos (noviembre de 2025 y enero de 2026), según Público"},
+    {"etiqueta": "Diligencias", "valor": "1308/2026", "nota": "Preprocesales, abiertas el 27 de noviembre"}
+  ],
+  "side": [
+    "La denuncia se dirige contra el PP, su abogado Alberto Durán, Eduardo Inda y la editora de Okdiario.",
+    "El PSOE apunta a obstrucción a la justicia, tráfico de influencias, cohecho, falsedad, prevaricación y malversación.",
+    "La Fiscalía todavía no ha decidido si lleva el caso a un juzgado."
+  ],
+  "body": "<p>La Fiscalía Provincial de Madrid ha abierto diligencias de investigación preprocesales a raíz de una denuncia del PSOE contra el Partido Popular, su abogado Alberto Durán, el director de Okdiario, Eduardo Inda, y la editora de ese diario. La información, adelantada por elDiario.es, ha sido confirmada por EFE y Europa Press. La fiscal encargada firmó la apertura el 27 de noviembre, dos días antes de las elecciones generales, aunque la diligencia se registró el lunes 30, según Público.</p>\n<p>Los socialistas presentaron la denuncia ante la Fiscalía General del Estado, que la remitió a la de Madrid. Ahora el ministerio público debe analizar los hechos y decidir si presenta una querella ante un juzgado o archiva el caso.</p>\n<!--ANUNCIO-->\n<h2>Qué sostiene la denuncia</h2>\n<p>El escrito se basa en el relato de Koldo García, exasesor del exministro José Luis Ábalos y condenado en el caso mascarillas. En una entrevista en la Cadena SER, García afirmó que el abogado del PP le ofreció costear su defensa y hasta un millón de euros a cambio de información contra el presidente del Gobierno, Pedro Sánchez. Según la denuncia, recogida por El Debate, en dos reuniones celebradas en mayo de 2025 en un despacho de Madrid se le habrían ofrecido 300.000 euros por una entrevista y otros 700.000 justificados como derechos de un libro.</p>\n<p>El PSOE cita como posibles delitos la obstrucción a la justicia, el tráfico de influencias, la falsedad en documento mercantil, el cohecho, la prevaricación y la malversación. Sostiene que el dinero podría haberse compensado con publicidad institucional de administraciones gobernadas por el PP y pide examinar las cuentas del partido, que declaren Durán y el representante legal de los populares y que la UCO analice las comunicaciones entre los denunciados.</p>\n<p>Según Público, constan dos facturas por la defensa de García que suman 242.000 euros con IVA: una de 181.500 euros de noviembre de 2025 y otra de 60.500 euros de enero de 2026.</p>\n<h2>La versión de los denunciados</h2>\n<p>El presidente del PP, Alberto Núñez Feijóo, ha negado que su partido hiciera esos ofrecimientos. Okdiario, por su parte, sostiene que los pagos fueron la contraprestación acordada con García por la cesión de sus derechos de imagen y de propiedad intelectual para contenidos periodísticos y audiovisuales. Los medios consultados no recogen por ahora declaraciones de Durán.</p>\n<h2>En plena negociación de Gobierno</h2>\n<p>La investigación se conoce mientras PP y Vox negocian la formación del nuevo Ejecutivo tras el 29N y en la misma semana en que la Fiscalía Anticorrupción ha pedido al juez Santiago Pedraz que tome declaración a Santos Cerdán, Leire Díez y Javier Pérez Dolset antes de decidir si se investiga a Sánchez, como reclama un informe de la UCO.</p>\n<p>Las diligencias preprocesales no suponen una imputación: son un paso previo en el que la Fiscalía reúne información para valorar si existen indicios suficientes de delito. Todos los denunciados gozan de la presunción de inocencia.</p>",
+  "src": [
+    {"titulo": "Telecinco (con EFE): apertura de diligencias, denunciados y respuesta de Feijóo", "url": "https://www.telecinco.es/noticias/espana/20261204/fiscalia-abre-investigacion-pp-okdiario-inda-pagos-koldo-denuncia-psoe_18_020897911.html"},
+    {"titulo": "El Debate (con Europa Press): delitos citados y contenido de la denuncia", "url": "https://www.eldebate.com/espana/20261204/fiscalia-abre-investigacion-denuncia-psoe-contra-pp-pagos-defensa-koldo_488694.html"},
+    {"titulo": "Público: número de diligencias, fechas, facturas y versión de Okdiario", "url": "https://www.publico.es/politica/tribunales/fiscalia-madrid-abre-investigacion-pp-inda-editora-okdiario-pagos-defensa-koldo-garcia.html"},
+    {"titulo": "Infobae (EFE): la Fiscalía investiga si el PP ofreció pagos a Koldo García", "url": "https://www.infobae.com/espana/agencias/2026/12/04/la-fiscalia-investiga-si-el-pp-ofrecio-pagos-a-koldo-garcia-tras-una-denuncia-del-psoe/"}
+  ]
+}
