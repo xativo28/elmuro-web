@@ -1,7 +1,7 @@
 # El Muro: instrucciones de redacción automática
 
 Este repositorio es la web de noticias **El Muro** (https://elmuronoticias.com).
-Netlify publica automáticamente la carpeta `site/` cada vez que se hace `git push` a `main`.
+GitHub Pages publica automáticamente la carpeta `site/` cada vez que se hace `git push` a `main` (workflow .github/workflows/pages.yml).
 
 Cada ejecución programada (6 al día, de 8:30 a 23:30) publica **hasta 2 noticias nuevas, las de mayor repercusión del momento** (o actualiza una existente si hay novedades importantes) y renueva los breves del día. Si en una sección no hay nada nuevo, relevante y confirmado, no publiques en ella: es mejor 0 o 1 noticia buena que 2 flojas.
 

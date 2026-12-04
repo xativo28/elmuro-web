@@ -382,15 +382,21 @@ page("contacto.html", f"Contacto | {SITE}", f"Escribe a la redacción de {SITE}.
 <div class="wrap"><section class="page">
 <h1>Contacto</h1>
 <p>Escríbenos para enviarnos correcciones, sugerencias o propuestas de colaboración. También puedes escribir a {F("tu correo de contacto")}.</p>
-<form name="contacto" method="POST" action="gracias.html" data-netlify="true" netlify-honeypot="empresa">
-  <input type="hidden" name="form-name" value="contacto">
-  <p style="display:none"><label>No rellenes este campo <input name="empresa"></label></p>
+<form id="contacto">
   <label for="c-nombre">Nombre<input id="c-nombre" name="nombre" autocomplete="name" required></label>
-  <label for="c-email">Correo electrónico<input id="c-email" name="email" type="email" autocomplete="email" required></label>
+  <label for="c-asunto">Asunto<input id="c-asunto" name="asunto" required></label>
   <label for="c-msg">Mensaje<textarea id="c-msg" name="mensaje" required></textarea></label>
-  <label class="chk"><input type="checkbox" name="acepto" required>He leído la <a href="privacidad.html">política de privacidad</a> y acepto que tratéis mis datos para responder a mi mensaje.</label>
-  <button type="submit">Enviar mensaje</button>
+  <button type="submit">Escribir el correo</button>
+  <p class="note">Al pulsar el botón se abrirá tu programa de correo con el mensaje preparado para enviarlo a marki1426g@gmail.com.</p>
 </form>
+<script>
+document.getElementById("contacto").addEventListener("submit", function (e) {{
+  e.preventDefault();
+  var f = e.target;
+  var body = f.mensaje.value + "\n\n" + f.nombre.value;
+  location.href = "mailto:marki1426g@gmail.com?subject=" + encodeURIComponent("[El Muro] " + f.asunto.value) + "&body=" + encodeURIComponent(body);
+}});
+</script>
 </section></div>""", None)
 
 page("gracias.html", f"Mensaje enviado | {SITE}", "Gracias por escribirnos.", robots="noindex, follow", body="""
@@ -419,7 +425,7 @@ page("privacidad.html", f"Privacidad y cookies | {SITE}", f"Política de privaci
 <h2>Responsable del tratamiento</h2>
 <p>{F("Tu nombre o razón social")}, con NIF {F("Tu NIF")} y correo {F("tu correo de contacto")}.</p>
 <h2>Qué datos tratamos y para qué</h2>
-<p>Si nos escribes desde el formulario de contacto, tratamos tu nombre, tu correo y tu mensaje únicamente para responderte. La base legal es tu consentimiento. Conservamos los mensajes el tiempo necesario para atenderlos y, como máximo, un año. El formulario se gestiona a través de nuestro proveedor de alojamiento, Netlify, que actúa como encargado del tratamiento.</p>
+<p>Si nos escribes por correo electrónico, tratamos tu nombre, tu dirección de correo y tu mensaje únicamente para responderte. La base legal es tu consentimiento. Conservamos los mensajes el tiempo necesario para atenderlos y, como máximo, un año. La web está alojada en GitHub Pages (GitHub, Inc.), que puede registrar datos técnicos de las visitas, como la dirección IP, por motivos de seguridad.</p>
 <h2>Publicidad y cookies de terceros</h2>
 <p>Este sitio usa Google AdSense para mostrar anuncios. Google y sus socios pueden usar cookies para mostrar anuncios basados en tus visitas anteriores a este y a otros sitios web, siempre que hayas dado tu consentimiento. Puedes consultar cómo usa Google los datos en <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">policies.google.com/technologies/partner-sites</a> y desactivar la publicidad personalizada en <a href="https://adssettings.google.com" rel="noopener">adssettings.google.com</a>.</p>
 <p>Al entrar por primera vez te mostramos un aviso de consentimiento en el que puedes aceptar, rechazar o configurar las cookies. Puedes cambiar tu elección en cualquier momento desde ese mismo aviso.</p>
@@ -434,6 +440,8 @@ page("404.html", f"Página no encontrada | {SITE}", "La página que buscas no ex
 # ---------- Archivos técnicos ----------
 with open(os.path.join(OUT, "ads.txt"), "w") as f:
     f.write(f"google.com, {CONFIG['adsense_client'].replace('ca-pub', 'pub')}, DIRECT, f08c47fec0942fa0\n")
+with open(os.path.join(OUT, "CNAME"), "w") as f:
+    f.write("elmuronoticias.com\n")
 with open(os.path.join(OUT, "robots.txt"), "w") as f:
     f.write(f"User-agent: *\nAllow: /\n\nSitemap: {DOMAIN}/sitemap.xml\nSitemap: {DOMAIN}/news-sitemap.xml\n")
 x = lambda t: html.escape(t, quote=False)
