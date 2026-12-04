@@ -1,32 +1,8 @@
 [
-  {
-    "pais": "España",
-    "texto": "El presidente del Senado, Pedro Rollán, prevé que la investidura de Alberto Núñez Feijóo se celebre entre el 15 y el 20 de enero.",
-    "url": "https://www.infobae.com/espana/agencias/2026/12/03/temas-del-dia-de-efe-espana-del-jueves-3-de-diciembre-de-2026-1330-horas/"
-  },
-  {
-    "pais": "España",
-    "texto": "El coordinador federal de IU, Antonio Maíllo, admite una «triple derrota» en las elecciones del 29N y pide reconstruir el proyecto federal.",
-    "url": "https://www.infobae.com/espana/agencias/2026/12/03/temas-del-dia-de-efe-espana-del-jueves-3-de-diciembre-de-2026-1330-horas/"
-  },
-  {
-    "pais": "España",
-    "texto": "La aerolínea Plus Ultra reconoce que no tiene liquidez para pagar su ERE y presentará concurso de acreedores este viernes, según EFE.",
-    "url": "https://www.infobae.com/espana/agencias/2026/12/03/temas-del-dia-de-efe-espana-del-jueves-3-de-diciembre-de-2026-1330-horas/"
-  },
-  {
-    "pais": "Cataluña",
-    "texto": "Las fuerzas de seguridad intervienen 75 kilos de drogas sintéticas a una red internacional con base en Barcelona.",
-    "url": "https://www.infobae.com/espana/agencias/2026/12/03/temas-del-dia-de-efe-espana-del-jueves-3-de-diciembre-de-2026-1330-horas/"
-  },
-  {
-    "pais": "Región de Murcia",
-    "texto": "Transportes considera segura la entrada del buque Med Emre en el puerto de Cartagena, mientras el Gobierno murciano advierte de sus riesgos ambientales.",
-    "url": "https://www.infobae.com/espana/agencias/2026/12/03/temas-del-dia-de-efe-espana-del-jueves-3-de-diciembre-de-2026-1330-horas/"
-  },
-  {
-    "pais": "Andalucía",
-    "texto": "Granada es elegida Capital Europea de la Cultura en 2031, por delante de Cáceres, Las Palmas de Gran Canaria y Oviedo.",
-    "url": "https://www.infobae.com/espana/agencias/2026/12/03/temas-del-dia-de-efe-espana-del-jueves-3-de-diciembre-de-2026-1330-horas/"
-  }
+  {"pais": "España", "texto": "Las juntas electorales inician este viernes a las 12:00 el escrutinio general del 29N, que incorpora el voto de los residentes en el extranjero (CERA).", "url": "https://www.infobae.com/espana/agencias/2026/12/03/temas-del-dia-de-efe-espana-del-viernes-4-de-diciembre-de-2026/"},
+  {"pais": "España", "texto": "La Ejecutiva del PSOE se reúne hoy para aprobar la gestora que presidirá Francina Armengol antes del Comité Federal del sábado.", "url": "https://www.infobae.com/espana/agencias/2026/12/03/temas-del-dia-de-efe-espana-del-viernes-4-de-diciembre-de-2026/"},
+  {"pais": "Melilla", "texto": "El Gobierno de Melilla denuncia presuntas irregularidades en el voto del 29N y prepara su impugnación para pedir la repetición de los comicios en la ciudad.", "url": "https://www.vozpopuli.com/espana/politica/el-gobierno-de-melilla-denuncia-un-fraude-electoral-y-exigira-repetir-sus-comicios-ante-la-junta-electoral.html"},
+  {"pais": "País Vasco", "texto": "El Parlamento Vasco vota hoy las cuatro enmiendas a la totalidad de la oposición a los presupuestos de 2027.", "url": "https://www.infobae.com/espana/agencias/2026/12/03/temas-del-dia-de-efe-espana-del-viernes-4-de-diciembre-de-2026/"},
+  {"pais": "Comunitat Valenciana", "texto": "Los alcaldes de Massanassa y Albal declaran como testigos ante la jueza que investiga la gestión de la dana de 2024.", "url": "https://www.infobae.com/espana/agencias/2026/12/03/temas-del-dia-de-efe-espana-del-viernes-4-de-diciembre-de-2026/"},
+  {"pais": "Región de Murcia", "texto": "Más de 150 profesionales participan en la llegada y el amarre del buque Med Emre, implicado en el naufragio de Ibiza, al puerto de Cartagena.", "url": "https://www.infobae.com/espana/agencias/2026/12/03/temas-del-dia-de-efe-espana-del-viernes-4-de-diciembre-de-2026/"}
 ]

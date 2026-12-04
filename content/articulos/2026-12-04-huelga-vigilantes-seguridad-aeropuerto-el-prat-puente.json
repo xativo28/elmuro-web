@@ -1,0 +1,31 @@
+{
+  "slug": "huelga-vigilantes-seguridad-aeropuerto-el-prat-puente",
+  "section": "protestas.html",
+  "kicker": "Protestas · Aeropuerto de El Prat",
+  "datetime": "2026-12-04T08:40:00+01:00",
+  "title": "Los vigilantes de los controles de seguridad de El Prat empiezan una huelga en pleno puente de diciembre",
+  "dek": "CSIF convoca paros hasta el 7 de enero en la plantilla de I-SEC por la falta de personal y la sobrecarga de horas. El Gobierno ha fijado unos servicios mínimos del 90 %.",
+  "summary": "Arranca la huelga de los vigilantes de seguridad de El Prat, convocada por CSIF hasta el 7 de enero con servicios mínimos del 90 %.",
+  "figure": "",
+  "foto": "generalitat",
+  "foto_pie": "Palau de la Generalitat, en Barcelona; el Departament de Treball media en el conflicto (imagen de archivo)",
+  "facts": [
+    {"etiqueta": "Servicios mínimos", "valor": "90 %", "nota": "Fijados por el Gobierno"},
+    {"etiqueta": "Fin previsto", "valor": "7 de enero", "nota": "Si no hay acuerdo antes"},
+    {"etiqueta": "Horas al mes", "valor": "260", "nota": "Según CSIF, frente a las 162 ordinarias"},
+    {"etiqueta": "Plantilla", "valor": "~600", "nota": "Trabajadores de I-SEC en el aeropuerto, según la empresa"}
+  ],
+  "side": [
+    "La huelga afecta a los filtros de seguridad del aeropuerto Josep Tarradellas Barcelona-El Prat.",
+    "CSIF denuncia falta de personal y abuso de horas extra; dice que el conflicto no es salarial.",
+    "I-SEC asegura que las posiciones «no están muy alejadas» y la negociación sigue con mediación de Treball."
+  ],
+  "body": "<p>Los vigilantes que atienden los filtros de seguridad del aeropuerto Josep Tarradellas Barcelona-El Prat han comenzado este viernes una huelga convocada por el sindicato CSIF contra la empresa adjudicataria del servicio, I-SEC. Los paros arrancan en vísperas del puente de la Constitución y están convocados, según el sindicato, hasta el 7 de enero, lo que incluye las fechas de más tráfico de la Navidad. CSIF advierte de que podrían prolongarse si no hay acuerdo.</p>\n<p>El Gobierno ha fijado unos servicios mínimos del 90 %, por lo que se espera un impacto limitado en el funcionamiento de los controles, según recoge EFE. El sindicato considera que ese porcentaje vacía de contenido en la práctica el derecho de huelga. Algunos medios, como Crónica Global, sitúan los paros entre el 4 y el 7 de diciembre y desde el 21 de diciembre hasta el 7 de enero.</p>\n<!--ANUNCIO-->\n<h2>Las reivindicaciones de la plantilla</h2>\n<p>CSIF atribuye el conflicto a la falta de personal y a una planificación de turnos que, a su juicio, descansa sobre el uso sistemático de horas extraordinarias para cubrir descansos, comidas y vacaciones. Según el sindicato, algunos vigilantes llegan a trabajar 28 días al mes y acumulan unas 260 horas mensuales, frente a las 162 de una jornada ordinaria. La convocatoria fue aprobada por unanimidad en el comité de centro.</p>\n<p>Entre sus demandas figuran cambios en la organización de turnos y vacaciones, dos fines de semana libres al mes para los turnos de ocho horas, respeto a la desconexión digital, aparcamiento gratuito para los trabajadores y el cumplimiento de los acuerdos alcanzados en conflictos anteriores. El sindicato subraya que sus reclamaciones no son salariales. ADN Sindical ha anunciado que los auxiliares de servicio se suman a la protesta.</p>\n<h2>La posición de la empresa</h2>\n<p>I-SEC se ha mostrado optimista sobre la posibilidad de un acuerdo y sostiene que las posiciones de ambas partes no están muy alejadas, según recoge Moncloa.com. La compañía afirma que desde que asumió el servicio la plantilla ha pasado de unos 400 a cerca de 600 trabajadores y que ya ha iniciado obras para mejorar comedores y otras instalaciones. Las negociaciones se desarrollan con la mediación de técnicos del Departament de Treball de la Generalitat. Aena, que adjudicó el servicio, no se ha pronunciado públicamente sobre la huelga en las fuentes consultadas.</p>\n<h2>Qué pueden esperar los viajeros</h2>\n<p>El paro coincide con uno de los periodos de más movimiento del año: la DGT prevé 7,5 millones de desplazamientos de largo recorrido por carretera durante el puente. Con los servicios mínimos fijados, no se han anunciado cancelaciones de vuelos, pero se recomienda a los pasajeros llegar al aeropuerto con antelación suficiente. En el verano de 2023, una convocatoria similar en El Prat se desconvocó a última hora tras un acuerdo con mediación de la Generalitat.</p>",
+  "src": [
+    {"titulo": "EFE (vía Infobae): inicio de la huelga, motivos y servicios mínimos", "url": "https://www.infobae.com/espana/agencias/2026/12/04/los-vigilantes-de-seguridad-de-el-prat-inician-una-huelga-a-las-puertas-del-puente/"},
+    {"titulo": "Crónica Global: calendario, reivindicaciones y adhesión de ADN Sindical", "url": "https://cronicaglobal.elespanol.com/business/20261203/csif-convoca-huelga-aeropuerto-barcelona-campana-navidad/1003742817355_0.html"},
+    {"titulo": "Moncloa.com: postura de I-SEC, plantilla y mediación de Treball", "url": "https://www.moncloa.com/2026/12/04/huelga-el-prat-seguridad-aeropuerto-3480501"},
+    {"titulo": "Ara: inicio de la huelga", "url": "https://es.ara.cat/economia/vigilantes-seguridad-prat-inician-huelga-puertas-puente_1_5932845.html"},
+    {"titulo": "EFE (vía Infobae): previsión de desplazamientos de la DGT", "url": "https://www.infobae.com/espana/agencias/2026/12/03/temas-del-dia-de-efe-espana-del-viernes-4-de-diciembre-de-2026/"}
+  ]
+}

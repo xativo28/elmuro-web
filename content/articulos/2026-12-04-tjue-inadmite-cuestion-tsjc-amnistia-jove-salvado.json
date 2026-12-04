@@ -1,0 +1,27 @@
+{
+  "slug": "tjue-inadmite-cuestion-tsjc-amnistia-jove-salvado",
+  "section": "politica.html",
+  "kicker": "Política · Amnistía",
+  "datetime": "2026-12-04T08:40:00+01:00",
+  "title": "La justicia europea rechaza las dudas del TSJC y despeja la amnistía de Jové y Salvadó por el 1-O",
+  "dek": "El Tribunal de Justicia de la UE declara inadmisibles las preguntas del alto tribunal catalán sobre la malversación atribuida a los dos exdirigentes de ERC. La causa vuelve ahora al TSJC, que debe decidir si les aplica la ley.",
+  "summary": "El TJUE inadmite la cuestión prejudicial del TSJC y allana la amnistía de los exdirigentes de ERC Josep Maria Jové y Lluís Salvadó.",
+  "figure": "",
+  "foto": "palacio-justicia-bcn",
+  "facts": [
+    {"etiqueta": "Acusados", "valor": "2", "nota": "Josep Maria Jové y Lluís Salvadó, exdirigentes de ERC"},
+    {"etiqueta": "Delito", "valor": "Malversación", "nota": "Por los preparativos del referéndum del 1-O de 2017"},
+    {"etiqueta": "Decisión", "valor": "Inadmisión", "nota": "El TJUE no entra a resolver las preguntas del TSJC"}
+  ],
+  "side": [
+    "El TJUE considera «manifiestamente inadmisibles» las preguntas del TSJC.",
+    "Descarta que la amnistía afecte a los intereses financieros de la UE en este caso.",
+    "El TSJC deberá decidir ahora si aplica la amnistía a Jové y Salvadó."
+  ],
+  "body": "<p>El Tribunal de Justicia de la Unión Europea (TJUE) ha rechazado la cuestión prejudicial que el Tribunal Superior de Justicia de Cataluña (TSJC) le planteó sobre la amnistía de Josep Maria Jové y Lluís Salvadó, dos antiguos dirigentes de ERC que estaban pendientes de juicio por presunta malversación de fondos públicos en la preparación del referéndum del 1 de octubre de 2017. La decisión, adelantada por el diario <em>Ara</em> y recogida el jueves por varios medios, devuelve el asunto al tribunal catalán.</p>\n<p>Los jueces de Luxemburgo no se pronuncian sobre el fondo de la ley de amnistía, sino que declaran que las preguntas del TSJC no cumplen los requisitos para ser respondidas. En la práctica, según coinciden elDiario.es, Infobae y The Objective, el auto despeja el camino para que la medida de gracia se aplique a ambos acusados, que figuran entre los últimos encausados del procés todavía sin amnistiar.</p>\n<!--ANUNCIO-->\n<h2>Qué preguntaba el tribunal catalán</h2>\n<p>La sala del TSJC encargada del caso, de la que forma parte su expresidente Jesús María Barrientos, había mantenido sus dudas incluso después de que el TJUE se pronunciara en julio sobre la amnistía en el ámbito de la responsabilidad contable. Aquel fallo, que respondía a una consulta del Tribunal de Cuentas, concluyó que el dinero público empleado en el procés no perjudicó a los intereses financieros de la Unión. El TSJC sostenía que esa respuesta no resolvía todas sus dudas, porque el caso de Jové y Salvadó es un proceso penal y no contable.</p>\n<p>Entre sus argumentos, el tribunal catalán planteaba si una eventual secesión podía reducir la renta nacional bruta de España y, con ello, su aportación al presupuesto europeo. También alegaba que la amnistía podía generar un riesgo sistémico de impunidad en materia de corrupción, apoyándose en una decisión de la Comisión Europea relativa a Rumanía.</p>\n<h2>La respuesta de Luxemburgo</h2>\n<p>El TJUE califica de hipotético el primer planteamiento: una caída de la contribución al presupuesto de la UE por una secesión sería, según el auto, consecuencia de que ese territorio dejara de estar sujeto a los Tratados. Recuerda además que la propia ley de amnistía excluye los delitos que dañen los intereses financieros de la Unión y que una acusación por malversación de fondos nacionales no basta por sí sola para vincular el caso con las cuentas europeas.</p>\n<p>En cuanto al riesgo de impunidad, los magistrados europeos señalan que la decisión sobre Rumanía no es trasladable a España, porque respondía a un mecanismo específico para ese país. El auto reprocha también al TSJC que no explicara de forma suficiente por qué necesitaba la intervención del tribunal europeo, y concluye que las preguntas son «manifiestamente inadmisibles», según recoge elDiario.es.</p>\n<h2>Próximos pasos</h2>\n<p>Con la cuestión prejudicial resuelta, el procedimiento regresa al TSJC, que deberá decidir si aplica la amnistía a Jové y Salvadó. Otros tribunales ya lo habían hecho con el resto de encausados por el procés: el Tribunal Supremo la aplicó a Oriol Junqueras, Raül Romeva, Jordi Turull y Dolors Bassa tras el aval del Tribunal Constitucional a su aplicación al delito de malversación. Hasta el momento de publicar esta información no constaban reacciones públicas de los acusados ni de los partidos a la decisión del TJUE.</p>",
+  "src": [
+    {"titulo": "elDiario.es: contenido del auto del TJUE y antecedentes en el TSJC", "url": "https://www.eldiario.es/catalunya/reves-tjue-jueces-resistian-amnistiar-jove-salvado_1_13715633.html"},
+    {"titulo": "Infobae: argumentos del TJUE y próximos pasos", "url": "https://www.infobae.com/espana/2026/12/03/el-tribunal-de-justicia-de-la-union-europea-allana-la-amnistia-para-josep-maria-jove-y-lluis-salvado-dos-de-los-principales-organizadores-del-1-o/"},
+    {"titulo": "The Objective: carácter hipotético de la cuestión planteada", "url": "https://theobjective.com/espana/tribunales/2026-12-03/justicia-europea-verde-amnistia-jove-salvado/"}
+  ]
+}
