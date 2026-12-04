@@ -70,7 +70,7 @@ def page(path, title, desc, body, active=None, extra_head="", og_type="website",
   <div class="wrap">
     <div class="links">
       <a href="{pre}quienes-somos.html">Quiénes somos</a><a href="{pre}contacto.html">Contacto</a>
-      <a href="{pre}aviso-legal.html">Aviso legal</a><a href="{pre}privacidad.html">Privacidad y cookies</a>
+      <a href="https://x.com/ELMURONOTICIA" rel="noopener me">Síguenos en X</a><a href="{pre}aviso-legal.html">Aviso legal</a><a href="{pre}privacidad.html">Privacidad y cookies</a>
     </div>
     © 2026 {SITE}. Los anuncios aparecen señalados como «Publicidad».
   </div>
