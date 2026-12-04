@@ -3,7 +3,7 @@
 Este repositorio es la web de noticias **El Muro** (https://elmuronoticias.com).
 GitHub Pages publica automáticamente la carpeta `site/` cada vez que se hace `git push` a `main` (workflow .github/workflows/pages.yml).
 
-Cada ejecución programada (6 al día, de 8:30 a 23:30) publica **hasta 2 noticias nuevas, las de mayor repercusión del momento** (o actualiza una existente si hay novedades importantes) y renueva los breves del día. Si en una sección no hay nada nuevo, relevante y confirmado, no publiques en ella: es mejor 0 o 1 noticia buena que 2 flojas.
+Cada ejecución programada (6 al día, de 8:30 a 23:30) publica **como máximo 1 noticia nueva, la de mayor repercusión del momento** (o actualiza una existente si hay novedades importantes) y renueva los breves del día. Calidad antes que cantidad: como mucho 6 noticias al día. Si no hay nada nuevo, relevante y confirmado, no publiques: es mejor 0 noticias que una floja.
 
 ## Pasos de cada ejecución
 
@@ -21,9 +21,9 @@ Cada ejecución programada (6 al día, de 8:30 a 23:30) publica **hasta 2 notici
    - Implica a figuras o instituciones de primer nivel (Gobierno, líderes de partidos, Congreso, Tribunal Supremo, Casa Real).
    - Provoca reacciones oficiales, debate político o seguimiento en directo.
    - En sucesos: casos con gran impacto social o informativo (no los más morbosos).
-   Publica las 1–2 de mayor repercusión. Como desempate, prefiere secciones distintas y las que lleven más tiempo sin noticia nueva. Solo publica dos de la misma sección si las dos son claramente las más importantes del momento.
+   Publica solo la de mayor repercusión. Como desempate, prefiere la sección que lleve más tiempo sin noticia nueva.
    La repercusión nunca justifica saltarse las normas: nada de rumores, morbo ni temas sin confirmar.
-4. Elige los **uno o dos** temas de mayor repercusión que no estén ya publicados (la portada ordena por la fecha más reciente entre `datetime` y `updated`).
+4. Elige el **único** tema de mayor repercusión que no estén ya publicados (la portada ordena por la fecha más reciente entre `datetime` y `updated`).
    - Si un tema ya publicado tiene una novedad importante (cifras nuevas, un desenlace), actualiza ese JSON en vez de crear otro: añade la información, pon el campo `updated` con la fecha y hora actuales y suma las fuentes nuevas.
    - Si no hay nada nuevo y relevante, o no encuentras al menos dos fuentes fiables, **no publiques nada** y termina.
 5. Investiga el tema en **al menos 2–3 fuentes fiables e independientes** (agencias como EFE, Reuters, AP o AFP, medios de referencia y fuentes oficiales). Comprueba cada cifra, nombre y fecha.
@@ -47,7 +47,8 @@ Cada ejecución programada (6 al día, de 8:30 a 23:30) publica **hasta 2 notici
 - **Protestas**: da la cifra de asistentes según cada fuente (organizadores, Delegación del Gobierno, policía) y explica los motivos de los convocantes sin tomar partido. Si hubo incidentes o cargas policiales, cuenta lo que dicen las distintas partes.
 - **Política**: explica la posición de cada partido con el mismo tono y espacio; nada de calificativos propios.
 - Nada de rumores, bulos ni temas sin confirmar.
-- Longitud del cuerpo: 350–700 palabras, con 2–4 subtítulos `<h2>`.
+- Longitud del cuerpo: 450–800 palabras, con 2–4 subtítulos `<h2>`.
+- **Aporta valor propio, no solo el resumen.** Cada noticia debe incluir una sección final `<h2>Claves para entenderlo</h2>` (o «Contexto» / «Qué pasa ahora») con antecedentes, qué significa, a quién afecta y próximos pasos previstos (fechas de votaciones, juicios, plazos). Todo verificado en las fuentes o en hechos públicos comprobables: el contexto también debe ser cierto y neutral, sin opiniones ni predicciones propias.
 - No toques el diseño, las páginas legales, `content/config.json` ni `src/`.
 
 ## Formato del archivo JSON
