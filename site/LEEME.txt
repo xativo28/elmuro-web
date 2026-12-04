@@ -23,9 +23,9 @@ EL MURO: CÓMO PUBLICAR LA WEB Y ACTIVAR ADSENSE
 
 4. SOLICITA ADSENSE
    - Entra en https://adsense.google.com, añade tu dominio y copia tu ID de editor
-     (ca-pub-7122953741342753).
+     (ca-pub-XXXXXXXXXXXXXXXX).
    - assets/site.js, línea 7: pon tu ID en ADSENSE_CLIENT.
-   - ads.txt: cambia pub-7122953741342753 por tu número (sin "ca-").
+   - ads.txt: cambia pub-XXXXXXXXXXXXXXXX por tu número (sin "ca-").
    - En AdSense, crea bloques de anuncios ("Anuncios" > "Por bloque de anuncios") y
      cambia cada data-slot="0000000000" de los .html por el ID de cada bloque.
      Alternativa más sencilla: activa los "Anuncios automáticos" en AdSense; con tu
