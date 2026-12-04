@@ -27,6 +27,7 @@ def page(path, title, desc, body, active=None, extra_head="", og_type="website",
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-adsense-account" content="{CONFIG['adsense_client']}">
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc)}">
 <meta name="robots" content="{robots}">

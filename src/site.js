@@ -17,6 +17,8 @@ var ADSENSE_CLIENT = 'ca-pub-XXXXXXXXXXXXXXXX';
     document.head.appendChild(s);
     window.adsbygoogle = window.adsbygoogle || [];
     for (const box of document.querySelectorAll('.ad')) {
+      /* Sin ID de bloque real: se usan los anuncios automáticos y se oculta el hueco */
+      if (!/^\d{10}$/.test(box.dataset.slot || '') || /^0+$/.test(box.dataset.slot)) { box.style.display = 'none'; continue; }
       const ins = document.createElement('ins');
       ins.className = 'adsbygoogle';
       ins.style.display = 'block';
