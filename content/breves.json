@@ -5,6 +5,11 @@
     "url": "https://www.libertaddigital.com/espana/politica/2026-12-05/pp-y-vox-alcanzan-su-primer-punto-de-encuentro-un-gobierno-estable-con-presupuestos-para-cuatro-anos-7502054/"
   },
   {
+    "pais": "España",
+    "texto": "Abascal sostiene que, sin la actuación de Vox contra la ley de nietos, Sánchez habría ganado el 29N, tras conocerse el recuento del voto exterior, según EFE.",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/05/abascal-asegura-que-sanchez-habria-ganado-si-vox-no-hubiera-detenido-la-ley-de-nietos/"
+  },
+  {
     "pais": "Madrid",
     "texto": "La línea C-5 de Cercanías está cortada entre Villaverde Alto y Atocha durante el puente; la EMT ofrece autobuses alternativos para los viajeros con billete.",
     "url": "https://www.madridactual.es/noticias-regionales/hoy-es-noticia-en-madrid-corte-en-la-c-5-de-cercanias-5-12-20261205-8132367.html"
@@ -20,13 +25,8 @@
     "url": "https://www.infobae.com/espana/agencias/2026/12/04/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026/"
   },
   {
-    "pais": "Cataluña",
-    "texto": "Podem Catalunya se reúne este sábado en Barcelona para analizar los resultados de las generales y preparar las municipales de 2027.",
-    "url": "https://www.infobae.com/espana/agencias/2026/12/04/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026/"
-  },
-  {
-    "pais": "España",
-    "texto": "Aena prevé un 22 % más de viajeros aéreos que en el puente de 2025, mientras la niebla y las heladas marcan el tiempo en el interior y una pequeña dana deja lluvias en el norte y Baleares.",
-    "url": "https://www.infobae.com/espana/agencias/2026/12/04/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026/"
+    "pais": "Bizkaia",
+    "texto": "Los vigilantes de Metro Bilbao, convocados por CCOO y USO, pararán este domingo de 14.00 a 16.00 en protesta por las agresiones sufridas, la primera de cinco jornadas.",
+    "url": "https://bilbaohiria.com/bizkaia/huelga-metro-bilbao-6-diciembre-vigilantes-agresion-erandio"
   }
 ]
