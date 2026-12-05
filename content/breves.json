@@ -1,8 +1,13 @@
 [
   {
     "pais": "España",
-    "texto": "El Comité Federal del PSOE se reúne este sábado a las 11.00 en Ferraz para aprobar la gestora de 22 miembros que presidirá Francina Armengol hasta el congreso extraordinario.",
-    "url": "https://www.infobae.com/espana/agencias/2026/12/04/hoy-sera-noticia-sabado-5-de-diciembre/"
+    "texto": "PP y Vox coinciden en buscar un Gobierno de cuatro años con Presupuestos anuales; Vox aún no ha decidido si entrará en el Consejo de Ministros, según declaró Jorge Buxadé.",
+    "url": "https://www.libertaddigital.com/espana/politica/2026-12-05/pp-y-vox-alcanzan-su-primer-punto-de-encuentro-un-gobierno-estable-con-presupuestos-para-cuatro-anos-7502054/"
+  },
+  {
+    "pais": "Madrid",
+    "texto": "La línea C-5 de Cercanías está cortada entre Villaverde Alto y Atocha durante el puente; la EMT ofrece autobuses alternativos para los viajeros con billete.",
+    "url": "https://www.madridactual.es/noticias-regionales/hoy-es-noticia-en-madrid-corte-en-la-c-5-de-cercanias-5-12-20261205-8132367.html"
   },
   {
     "pais": "España",
@@ -10,23 +15,18 @@
     "url": "https://www.infobae.com/espana/agencias/2026/12/04/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026/"
   },
   {
-    "pais": "España",
-    "texto": "La DGT prevé 7,5 millones de desplazamientos de largo recorrido hasta la medianoche del martes y Aena calcula un 22 % más de viajeros aéreos en el puente.",
-    "url": "https://www.infobae.com/espana/agencias/2026/12/04/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026/"
-  },
-  {
     "pais": "Murcia",
-    "texto": "El petrolero Med Emre, con 7.000 toneladas de gasóleo, se somete en Cartagena a inspecciones previas a la extracción del combustible.",
+    "texto": "El petrolero Med Emre, con 7.000 toneladas de gasóleo, se somete en Cartagena a inspecciones y trabajos previos a la extracción del combustible.",
     "url": "https://www.infobae.com/espana/agencias/2026/12/04/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026/"
   },
   {
-    "pais": "Euskadi",
-    "texto": "Euskal Herriko Kontseilu Sozialista convoca este sábado una manifestación en Durango (Bizkaia).",
+    "pais": "Cataluña",
+    "texto": "Podem Catalunya se reúne este sábado en Barcelona para analizar los resultados de las generales y preparar las municipales de 2027.",
     "url": "https://www.infobae.com/espana/agencias/2026/12/04/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026/"
   },
   {
     "pais": "España",
-    "texto": "Una pequeña dana dejará lluvias en el Mediterráneo y Baleares durante el puente, localmente fuertes el domingo, con frío y heladas en el interior.",
-    "url": "https://www.infobae.com/espana/agencias/2026/12/04/hoy-sera-noticia-sabado-5-de-diciembre/"
+    "texto": "Aena prevé un 22 % más de viajeros aéreos que en el puente de 2025, mientras la niebla y las heladas marcan el tiempo en el interior y una pequeña dana deja lluvias en el norte y Baleares.",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/04/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026/"
   }
 ]
