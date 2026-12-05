@@ -1,8 +1,32 @@
 [
-  {"pais": "Canarias", "texto": "Un séptimo cayuco eleva a 633 las personas migrantes llegadas este viernes a las islas Canarias, según los servicios de emergencia.", "url": "https://www.infobae.com/espana/agencias/2026/12/04/un-septimo-cayuco-eleva-a-633-las-personas-migrantes-llegadas-a-canarias-este-viernes/"},
-  {"pais": "España", "texto": "Vox volverá este domingo al acto del Día de la Constitución en el Congreso tras cuatro años de ausencia; el PP lo ve como un gesto que facilita la negociación.", "url": "https://www.elespanol.com/espana/politica/20261204/ultima-hora-politica-directo-exfiscal-general-dolores-delgado-carga-uco-emitir-juicios-valor-terrible-informe-sanchez/1003744483426_10.html"},
-  {"pais": "España", "texto": "El Comité Federal del PSOE votará este sábado la gestora de 22 miembros que presidirá Francina Armengol.", "url": "https://orain.eus/es/politica/2026/12/04/el-psoe-aprobara-el-sabado-la-gestora-armengol-mikel-torres-representando-al-pse-esther-iso-al-psn/"},
-  {"pais": "Madrid", "texto": "La Policía Nacional detiene a 56 personas de una red dedicada a los llamados robos con abrazo.", "url": "https://www.madridactual.es/noticias-regionales/sucesos/policia-desarticula-red-detiene-56-personas-robos-abrazo-20261204-8132238.html"},
-  {"pais": "Galicia", "texto": "Prisión provisional sin fianza para el detenido por el crimen machista del barrio vigués de Navia. Teléfono contra la violencia de género: 016.", "url": "https://www.infobae.com/espana/agencias/2026/12/04/prision-provisional-para-el-detenido-por-el-crimen-machista-de-navia-tras-asfixiar-supuestamente-a-su-expareja/"},
-  {"pais": "España", "texto": "La DGT prevé 7,5 millones de desplazamientos de largo recorrido en el puente de la Constitución, un 6 % más que en 2025.", "url": "https://www.infobae.com/espana/agencias/2026/12/04/temas-del-dia-de-efe-espana-del-viernes-4-de-diciembre-de-2026-1340-horas/"}
+  {
+    "pais": "España",
+    "texto": "El Comité Federal del PSOE se reúne este sábado a las 11.00 en Ferraz para aprobar la gestora de 22 miembros que presidirá Francina Armengol hasta el congreso extraordinario.",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/04/hoy-sera-noticia-sabado-5-de-diciembre/"
+  },
+  {
+    "pais": "España",
+    "texto": "El CGPJ ha elaborado una guía para proteger a las víctimas de violencia machista en el medio rural, con medidas como el anonimato de testigos y salas de espera separadas. Teléfono contra la violencia de género: 016.",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/04/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026/"
+  },
+  {
+    "pais": "España",
+    "texto": "La DGT prevé 7,5 millones de desplazamientos de largo recorrido hasta la medianoche del martes y Aena calcula un 22 % más de viajeros aéreos en el puente.",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/04/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026/"
+  },
+  {
+    "pais": "Murcia",
+    "texto": "El petrolero Med Emre, con 7.000 toneladas de gasóleo, se somete en Cartagena a inspecciones previas a la extracción del combustible.",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/04/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026/"
+  },
+  {
+    "pais": "Euskadi",
+    "texto": "Euskal Herriko Kontseilu Sozialista convoca este sábado una manifestación en Durango (Bizkaia).",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/04/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026/"
+  },
+  {
+    "pais": "España",
+    "texto": "Una pequeña dana dejará lluvias en el Mediterráneo y Baleares durante el puente, localmente fuertes el domingo, con frío y heladas en el interior.",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/04/hoy-sera-noticia-sabado-5-de-diciembre/"
+  }
 ]
