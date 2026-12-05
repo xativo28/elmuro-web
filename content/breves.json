@@ -1,5 +1,20 @@
 [
   {
+    "pais": "Cataluña",
+    "texto": "Los Mossos d'Esquadra han detenido a un hombre de 47 años por su presunta relación con la muerte de una mujer hallada sin vida en un domicilio de L'Hospitalet de Llobregat; la investigación está bajo secreto, según EFE.",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/05/detenido-un-hombre-acusado-de-la-muerte-de-una-mujer-en-lhospitalet-barcelona/"
+  },
+  {
+    "pais": "España",
+    "texto": "Vox volverá este domingo al acto del Congreso por el 48.º aniversario de la Constitución, al que no acudirán ERC, PNV, Junts, Bildu ni BNG, según Europa Press.",
+    "url": "https://www.pressdigital.es/articulo/politica/2026-12-05/6122248-vox-vuelve-homenaje-constitucional-segun-europa-press"
+  },
+  {
+    "pais": "Cataluña",
+    "texto": "Los controles de El Prat recuperaron la normalidad a mediodía en el segundo día de huelga de los vigilantes, que volverán a parar el martes, según EFE.",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/05/el-aeropuerto-de-el-prat-recupera-la-normalidad-en-los-controles-de-seguridad-tras-colas/"
+  },
+  {
     "pais": "España",
     "texto": "María Jesús Montero pidió investigar quién filtró el informe de la UCO que menciona a Pedro Sánchez, al que atribuyó la intención de sembrar dudas sobre «personas inocentes», según EFE.",
     "url": "https://www.infobae.com/espana/agencias/2026/12/05/montero-critica-la-filtracion-del-informe-de-la-uco-para-sembrar-dudas-sobre-inocentes/"
@@ -10,23 +25,8 @@
     "url": "https://www.infobae.com/espana/agencias/2026/12/05/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026-1330-horas/"
   },
   {
-    "pais": "Baleares",
-    "texto": "Salvamento Marítimo rescató a 13 personas de una patera a unas cinco millas al oeste de Cabrera, y otras siete fueron interceptadas en la costa sur de Mallorca, según EFE.",
-    "url": "https://www.infobae.com/espana/agencias/2026/12/05/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026-1330-horas/"
-  },
-  {
-    "pais": "Murcia",
-    "texto": "Se han reanudado en Cartagena las tareas previas a la extracción del gasoil del barco accidentado cerca de Ibiza, según EFE.",
-    "url": "https://www.infobae.com/espana/agencias/2026/12/05/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026-1330-horas/"
-  },
-  {
     "pais": "España",
     "texto": "El Gobierno ha abierto a consulta una propuesta para rebajar de media un 5,6 % los cargos del sistema eléctrico en 2027, según EFE.",
     "url": "https://www.infobae.com/espana/agencias/2026/12/05/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026-1330-horas/"
-  },
-  {
-    "pais": "Sevilla",
-    "texto": "La Policía Nacional ha detenido en Coria del Río al presunto autor de la muerte de un hombre apuñalado el 30 de noviembre en San Juan de Aznalfarache.",
-    "url": "https://theobjective.com/sociedad/suceso/2026-12-05/detenido-presunto-autor-homicidio-sevilla/"
   }
 ]
