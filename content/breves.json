@@ -1,32 +1,32 @@
 [
   {
-    "pais": "España",
-    "texto": "La Policía Nacional ha detenido a 56 presuntos miembros de una organización que robaba a personas mayores o con discapacidad con el método del «abrazo cariñoso»; 25 han ingresado en prisión, según The Objective.",
-    "url": "https://theobjective.com/sociedad/suceso/2026-12-04/56-detenidos-robar-ancianos"
-  },
-  {
     "pais": "Cataluña",
-    "texto": "La autopsia deberá aclarar las circunstancias de la muerte de una mujer hallada en un piso del barrio del Gornal, en L'Hospitalet, por la que los Mossos mantienen detenido a un hombre de 47 años; el caso está bajo secreto, según El Caso.",
-    "url": "https://elcaso.elnacional.cat/es/noticias/investigan-muerte-mujer-aparecido-frigorifico-piso-hospitalet-detenido_1736376102.html"
+    "texto": "Los Mossos d'Esquadra investigan como posible crimen machista la muerte de una mujer hallada el sábado en una vivienda del barrio del Gornal, en L'Hospitalet, por la que hay un hombre de 47 años detenido; la causa está bajo secreto. Teléfono 016.",
+    "url": "https://www.telecinco.es/noticias/sucesos/20261206/asesinato-mujer-hospitalet-llobregat-barcelona-vecinos-discusiones-pareja_18_020905343.html"
   },
   {
-    "pais": "Murcia",
-    "texto": "Los trabajos para estabilizar el petrolero Med Emre en Escombreras (Cartagena) se prolongarán previsiblemente hasta el miércoles o el jueves, antes de trasvasar sus 7.000 toneladas de combustible, según EFE.",
-    "url": "https://www.infobae.com/espana/agencias/2026/12/05/hoy-sera-noticia-domingo-6-de-diciembre/"
+    "pais": "España",
+    "texto": "El líder de Revuelta, la antigua rama juvenil vinculada a Vox, ha quedado en libertad tras ser detenido en Barajas por orden de un juzgado de Burgos; no han trascendido los delitos y deberá comparecer ante ese juzgado, según elDiario.es.",
+    "url": "https://www.eldiario.es/castilla-y-leon/politica/detenido-aeropuerto-barajas-lider-revuelta-antigua-rama-juvenil-cercana-vox_1_13719532.html"
+  },
+  {
+    "pais": "Aragón y Cataluña",
+    "texto": "La Policía Nacional ha detenido a 14 personas en Barcelona y Zaragoza por la presunta explotación laboral de 25 trabajadores, muchos sin permiso de residencia, en empresas de paquetería, según Infomigrante.",
+    "url": "https://infomigrante.es/2026/12/06/explotacion-laboral-trabajadores-extranjeros-detenidos-reparto/"
   },
   {
     "pais": "País Vasco",
-    "texto": "Los vigilantes de seguridad de Metro Bilbao inician este domingo a las 14:00 paros parciales para reclamar mejoras salariales y protección frente a agresiones, según la agenda de EFE.",
+    "texto": "Los vigilantes de seguridad de Metro Bilbao inician este domingo paros parciales para reclamar mejoras salariales y más protección frente a las agresiones, según la agenda de EFE.",
     "url": "https://www.infobae.com/espana/agencias/2026/12/05/temas-del-dia-de-efe-espana-del-domingo-6-de-diciembre-de-2026/"
   },
   {
     "pais": "Castilla-La Mancha",
-    "texto": "Se ha licitado la venta de unos 400.000 metros cúbicos de madera quemada en el incendio de la Sierra Norte de Guadalajara, que arrasó 34.000 hectáreas; los trabajos empezarían en enero, según EFE.",
-    "url": "https://www.infobae.com/espana/agencias/2026/12/05/temas-del-dia-de-efe-espana-del-domingo-6-de-diciembre-de-2026/"
+    "texto": "Ecologistas en Acción se manifiesta este domingo en Albacete bajo el lema «Defender lo común, defender el agua», coincidiendo con su X Congreso Confederal.",
+    "url": "https://www.ecologistasenaccion.org/evento/albacete-manifestacion-defender-lo-comun-defender-el-agua/"
   },
   {
     "pais": "España",
-    "texto": "Se esperan lluvias abundantes y localmente fuertes este domingo en el sur de Valencia, el norte de Alicante, Murcia, Málaga y el entorno del Estrecho, según la previsión recogida por EFE.",
+    "texto": "Se esperan lluvias abundantes y localmente fuertes este domingo en el sur de Valencia, el norte de Alicante, Murcia, Málaga y el entorno del Estrecho por el paso de una dana, según la previsión recogida por EFE.",
     "url": "https://www.infobae.com/espana/agencias/2026/12/06/este-domingo-precipitaciones-abundantes-en-valencia-alicante-malaga-y-el-estrecho/"
   }
 ]
