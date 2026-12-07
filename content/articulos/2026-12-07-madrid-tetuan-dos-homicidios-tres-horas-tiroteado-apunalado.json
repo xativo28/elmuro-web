@@ -1,0 +1,54 @@
+{
+  "slug": "madrid-tetuan-dos-homicidios-tres-horas-tiroteado-apunalado",
+  "section": "sucesos.html",
+  "kicker": "Sucesos · Madrid",
+  "datetime": "2026-12-07T11:41:00+01:00",
+  "title": "Dos hombres mueren en Tetuán en menos de tres horas, uno por disparos y otro apuñalado, en crímenes que la policía no relaciona",
+  "dek": "Un hombre de 65 años murió en su casa tras recibir dos disparos y, unas tres horas después, un joven de 25 años falleció en la calle por una herida de arma blanca. El Grupo V de Homicidios investiga ambos casos y no hay detenidos.",
+  "summary": "Madrugada con dos homicidios en el distrito madrileño de Tetuán, separados por kilómetro y medio y sin relación aparente; no hay detenidos.",
+  "figure": "",
+  "foto": "policia-nacional",
+  "foto_pie": "Un vehículo de la Policía Nacional (imagen de archivo, no corresponde a estos hechos)",
+  "facts": [
+    {
+      "etiqueta": "Primer aviso",
+      "valor": "3.30 h",
+      "nota": "Calle General Cabrera: hombre de 65 años con dos heridas de bala"
+    },
+    {
+      "etiqueta": "Segundo aviso",
+      "valor": "6.00 h",
+      "nota": "Calle San Felipe: joven de 25 años con una herida de arma blanca"
+    },
+    {
+      "etiqueta": "Distancia",
+      "valor": "1,5 km",
+      "nota": "Entre ambos lugares, según Telemadrid"
+    },
+    {
+      "etiqueta": "Detenidos",
+      "valor": "0",
+      "nota": "Tampoco se ha localizado el arma de fuego"
+    }
+  ],
+  "side": [
+    "Los dos crímenes ocurrieron en la madrugada del lunes en el distrito de Tetuán.",
+    "Según las fuentes policiales citadas por los medios, no guardan relación entre sí.",
+    "El Grupo V de Homicidios de la Jefatura de Madrid y la Policía Científica investigan."
+  ],
+  "body": "<p>El distrito madrileño de Tetuán registró en la madrugada de este lunes dos muertes violentas en menos de tres horas. Un hombre de 65 años falleció en su domicilio tras recibir dos disparos y, poco después, un joven de 25 años murió en la calle por una herida de arma blanca. Según la información recogida por Telemadrid y por la agencia EFE, la policía no ha encontrado por ahora relación entre los dos casos, que investiga el Grupo V de Homicidios de la Jefatura Superior de Policía de Madrid. No hay detenidos.</p>\n<p>Los dos lugares están separados por aproximadamente kilómetro y medio. Ninguna fuente oficial ha difundido todavía hipótesis sobre el móvil de los crímenes.</p>\n<!--ANUNCIO-->\n<h2>Disparos en una vivienda de General Cabrera</h2>\n<p>El primer aviso llegó hacia las 3.30 horas desde una vivienda del número 27 de la calle General Cabrera. Cuando los agentes llegaron, el hombre estaba en parada cardiorrespiratoria con dos heridas de bala en el abdomen y el tórax. Los policías comenzaron las maniobras de reanimación, que continuó durante unos 30 minutos una UVI móvil del SUMMA 112 sin lograr salvarle la vida, según EFE.</p>\n<p>Los investigadores, junto con agentes de Policía Científica, recogieron pruebas en el domicilio. El arma no ha sido localizada y, de acuerdo con las informaciones publicadas, no ha trascendido ninguna línea de investigación.</p>\n<h2>Una herida de arma blanca en San Felipe</h2>\n<p>Unas tres horas más tarde, hacia las 6.00, la policía fue alertada de la presencia de un joven herido a la altura del número 4 de la calle de San Felipe, también en Tetuán. Presentaba una herida de arma blanca en el cuello. Agentes del Grupo de Atención Ciudadana iniciaron la reanimación, y los sanitarios del SAMUR-Protección Civil la prolongaron durante más de media hora antes de certificar su fallecimiento, según Telemadrid.</p>\n<p>El Grupo V de Homicidios se hizo cargo también de este caso. Hasta el momento no se ha practicado ninguna detención ni se ha informado de la identidad de posibles sospechosos.</p>\n<h2>Claves para entenderlo</h2>\n<p><strong>Quién investiga.</strong> Los homicidios en la capital los asume el Grupo de Homicidios de la Policía Nacional, que trabaja con la Policía Científica en la recogida de pruebas. Las diligencias se remiten a un juzgado de instrucción de Madrid, que es el que dirige la causa y puede declarar el secreto de las actuaciones.</p>\n<p><strong>Qué se sabe y qué no.</strong> Están confirmadas la hora, el lugar y la edad de las víctimas, así como la ausencia de detenidos. No se conocen ni el móvil ni la autoría, y la policía no ha dado detalles sobre la identidad de los fallecidos.</p>\n<p><strong>Contexto.</strong> Los dos crímenes se suman a otros casos violentos recientes en la Comunidad de Madrid que siguen bajo investigación, como el joven de 20 años muerto a tiros junto a un colegio en Torrelodones, según Madrid Actual.</p>\n<p><strong>Qué pasa ahora.</strong> Los investigadores analizarán las pruebas recogidas, los testimonios de vecinos y las posibles grabaciones de cámaras de la zona. La autopsia de ambas víctimas, en el Instituto Anatómico Forense, debe precisar las causas de la muerte.</p>",
+  "src": [
+    {
+      "titulo": "Telemadrid: dos hombres asesinados en Tetuán en menos de tres horas",
+      "url": "https://www.telemadrid.es/noticias/madrid/hombres-asesinatos-tetuan-3-horas_1_2861784.html"
+    },
+    {
+      "titulo": "Infobae (EFE): detalles de ambos sucesos y de la investigación",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/07/dos-asesinatos-en-madrid-a-escasos-dos-kilometros-un-tiroteado-y-un-joven-apunalado/"
+    },
+    {
+      "titulo": "Madrid Actual: dos homicidios sin relación en Tetuán y otros sucesos de la región",
+      "url": "https://www.madridactual.es/noticias-regionales/hoy-es-noticia-en-madrid-rescate-en-penalara-7-12-26-20261207-8132484.html"
+    }
+  ]
+}
