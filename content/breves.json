@@ -1,5 +1,15 @@
 [
   {
+    "pais": "España",
+    "texto": "La DGT preveía 7,5 millones de desplazamientos de largo recorrido durante el puente de la Constitución y la Inmaculada, que termina esta medianoche con el regreso a las grandes ciudades, según Interior.",
+    "url": "https://www.dgt.es/comunicacion/notas-de-prensa/20261203-operacion-especial-trafico-constitucion-inmaculada/"
+  },
+  {
+    "pais": "España",
+    "texto": "Vox sostiene que lo fundamental ahora es pactar un programa con el PP, con la prioridad nacional y las rebajas fiscales entre sus exigencias, y considera «secundario» entrar en el Gobierno, según Press Digital.",
+    "url": "https://www.pressdigital.es/articulo/politica/2026-12-08/6124293-vox-sostiene-ahora-fundamental-pactar-programa-pp-secundario-entra-gobierno"
+  },
+  {
     "pais": "Galicia",
     "texto": "Sito Miñanco se ha acogido este martes a su derecho a no declarar ante la jueza de guardia de Cambados, que debe decidir si envía a prisión a los 14 detenidos en la operación antidroga de la ría de Arousa, según Estrella Digital.",
     "url": "https://www.estrelladigital.es/espana/tribunales/sito-minanco-no-declara-jueza-guardia-cambados-derecho-no-declarar/20261208112000454803.html"
@@ -10,23 +20,13 @@
     "url": "https://www.elespanol.com/espana/politica/20261208/ultima-hora-politica-directo-gobierno-promete-traspaso-poder-ejemplar-pp-vox-ponen-foco-sistema-electoral/1003744486725_10.html"
   },
   {
-    "pais": "Andalucía",
-    "texto": "Un guardia civil permanece hospitalizado tras ser herido en el cuello en El Repilado (Jabugo, Huelva) durante el fin de semana; el presunto agresor está en prisión provisional, según la asociación AUGC citada por Huelva Hoy.",
-    "url": "https://www.huelvahoy.com/sucesos/guardia-civil-acaba-hospital-ser-apunalado-cuello-sierra/20261207205307408849.html"
-  },
-  {
-    "pais": "Castilla y León",
-    "texto": "Un hombre de 50 años ha muerto y una mujer de 75 ha resultado herida en el incendio de una vivienda en la calle Martín Sarmiento de León, según el 112 de Castilla y León citado por EFE.",
-    "url": "https://www.infobae.com/espana/agencias/2026/12/08/muere-un-hombre-y-una-mujer-resulta-herida-en-el-incendio-de-una-vivienda-en-leon/"
-  },
-  {
     "pais": "Cataluña",
     "texto": "Los vigilantes de los controles de seguridad del aeropuerto de El Prat mantienen este martes, día de regreso del puente, una nueva jornada de huelga dentro del calendario de paros convocado hasta el 7 de enero, según EFE.",
     "url": "https://www.infobae.com/espana/agencias/2026/12/07/temas-del-dia-de-efe-espana-del-martes-8-de-diciembre-de-2026/"
   },
   {
-    "pais": "España",
-    "texto": "La ministra de Defensa en funciones, Margarita Robles, tiene previsto visitar este martes la Brigada Almogávares VI en Paracuellos del Jarama con motivo de la festividad de la Inmaculada, según la agenda de EFE.",
-    "url": "https://www.infobae.com/espana/agencias/2026/12/07/temas-del-dia-de-efe-espana-del-martes-8-de-diciembre-de-2026/"
+    "pais": "Castilla y León",
+    "texto": "Un hombre de 50 años ha muerto y una mujer de 75 ha resultado herida en el incendio de una vivienda en la calle Martín Sarmiento de León, según el 112 de Castilla y León citado por EFE.",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/08/muere-un-hombre-y-una-mujer-resulta-herida-en-el-incendio-de-una-vivienda-en-leon/"
   }
 ]
