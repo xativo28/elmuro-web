@@ -1,13 +1,8 @@
 [
   {
-    "pais": "Galicia",
-    "texto": "La jueza de Cambados enviará a prisión provisional a Sito Miñanco, detenido el domingo en la operación contra un alijo de más de 5.000 kilos de cocaína, según fuentes jurídicas citadas por Estrella Digital; el auto aún no se había notificado.",
-    "url": "https://www.estrelladigital.es/espana/tribunales/sito-minanco-prision-provisional-jueza-cambados-auto/20261208144656454812.html"
-  },
-  {
     "pais": "España",
-    "texto": "La DGT preveía 7,5 millones de desplazamientos de largo recorrido durante el puente de la Constitución y la Inmaculada, que termina esta medianoche con el regreso a las grandes ciudades, según Interior.",
-    "url": "https://www.dgt.es/comunicacion/notas-de-prensa/20261203-operacion-especial-trafico-constitucion-inmaculada/"
+    "texto": "La operación retorno del puente de la Constitución y la Inmaculada deja esta tarde retenciones en las entradas a Madrid por la A-1, la A-2, la A-4 y la A-6, y hacia Barcelona por la A-2 y la AP-2, según EFE.",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/08/complicaciones-en-las-carreteras-hacia-madrid-y-barcelona-en-el-regreso-del-puente/"
   },
   {
     "pais": "España",
@@ -28,5 +23,10 @@
     "pais": "Castilla y León",
     "texto": "Un hombre de 50 años ha muerto y una mujer de 75 ha resultado herida en el incendio de una vivienda en la calle Martín Sarmiento de León, según el 112 de Castilla y León citado por EFE.",
     "url": "https://www.infobae.com/espana/agencias/2026/12/08/muere-un-hombre-y-una-mujer-resulta-herida-en-el-incendio-de-una-vivienda-en-leon/"
+  },
+  {
+    "pais": "Madrid",
+    "texto": "CSIF mantiene paros parciales en la enseñanza pública no universitaria madrileña los días 10, 11, 16 y 18 de diciembre, mientras sigue vigente la huelga indefinida de CCOO, UGT, STEM y CGT iniciada el 14 de octubre, según Madrid Actual.",
+    "url": "https://www.madridactual.es/noticias-regionales/huelgas-en-madrid-en-diciembre-sin-paros-de-transporte-con-medicos-y-docentes-20261202-8131798.html"
   }
 ]
