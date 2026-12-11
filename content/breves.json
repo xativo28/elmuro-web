@@ -1,8 +1,23 @@
 [
   {
-    "pais": "Ceuta",
-    "texto": "La Policía ha identificado a varios altos cargos políticos y policiales marroquíes en la zona fronteriza durante la entrada masiva de personas en Ceuta, según 20minutos y la Cadena SER.",
-    "url": "https://www.20minutos.es/ceuta/policia-identifica-siete-altos-cargos-politicos-policiales-marroquies-frontera-ceuta-durante-entrada-masiva_7072288_0.html"
+    "pais": "Madrid",
+    "texto": "El Juzgado de Instrucción número 8 de Madrid pide al Gobierno regional información sobre la compra de un ático en Chamberí por 6,3 millones por parte de una empresa pública; Ayuso ve «increíble» que se siga hablando del asunto y lo atribuye al PSOE, según EFE.",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/11/ayuso-tacha-de-increible-que-se-siga-hablando-del-atico-por-obra-y-gracia-del-psoe/"
+  },
+  {
+    "pais": "Madrid",
+    "texto": "El Hospital La Paz realiza con éxito un trasplante de los dos pulmones a una bebé, la receptora más joven del mundo en este tipo de intervención, según EFE.",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/11/la-paz-trasplanta-con-exito-dos-pulmones-a-una-bebe-la-receptora-mas-joven-del-mundo/"
+  },
+  {
+    "pais": "España",
+    "texto": "La filóloga Inés Fernández-Ordóñez, elegida directora de la Real Academia Española, será la primera mujer al frente de la institución en sus más de tres siglos de historia, según EFE.",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/10/ines-fernandez-ordonez-primera-mujer-que-dirigira-la-rae-en-tres-siglos-de-historia/"
+  },
+  {
+    "pais": "España",
+    "texto": "El Estado paga 3.643 millones de euros al Mecanismo Europeo de Estabilidad, el penúltimo plazo del rescate bancario de 2012; el último vence en diciembre de 2027, según EFE.",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/11/espana-abona-el-penultimo-pago-del-rescate-de-41000-millones-a-la-banca-de-2012/"
   },
   {
     "pais": "España",
@@ -11,22 +26,7 @@
   },
   {
     "pais": "España",
-    "texto": "La Junta Electoral Central abre un segundo expediente a la presentadora de TVE Silvia Intxaurrondo por sus críticas a Feijóo el último día de la campaña electoral, según El Confidencial.",
-    "url": "https://www.elconfidencial.com/espana/2026-12-11/jec-segundo-expediente-intxaurrondo-cargar-feijoo-campana_4482405/"
-  },
-  {
-    "pais": "Extremadura",
-    "texto": "La jueza Beatriz Biedma ha denunciado ante la Policía las amenazas de muerte que ha recibido por correo electrónico, según Onda Cero.",
-    "url": "https://amp.ondacero.es/emisoras/extremadura/noticias/jueza-beatriz-biedma-presenta-denuncia-policia-recibir-amenazas-muerte-correo-electronico_202612116b1b58b2ecb81f0eaee8c97f.html"
-  },
-  {
-    "pais": "España",
     "texto": "El portavoz de Economía de Vox, José María Figaredo, afirma que el pacto de gobierno con el PP «no está ni siquiera cerca de estar redactado», aunque prevé algún acuerdo antes del 23 de diciembre, según EFE.",
     "url": "https://www.infobae.com/espana/agencias/2026/12/11/vox-dice-que-el-pacto-de-gobierno-con-el-pp-no-esta-ni-siquiera-cerca-de-estar-redactado/"
-  },
-  {
-    "pais": "Comunidad de Madrid",
-    "texto": "El comité de huelga de la educación pública no universitaria madrileña celebra este viernes una asamblea general para decidir los próximos pasos del conflicto docente, según la agenda de EFE.",
-    "url": "https://www.infobae.com/espana/agencias/2026/12/10/temas-del-dia-de-efe-espana-del-viernes-11-de-diciembre-de-2026/"
   }
 ]
