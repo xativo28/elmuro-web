@@ -1,0 +1,53 @@
+{
+  "slug": "madrid-rio-tres-detenidos-prision-homicidio-joven-mara-18",
+  "section": "sucesos.html",
+  "kicker": "Sucesos · Madrid",
+  "datetime": "2026-12-11T11:37:00+01:00",
+  "title": "Prisión para tres detenidos por el homicidio de un joven en Madrid Río, presuntos miembros de la banda Mara 18",
+  "dek": "La Policía Nacional cierra una investigación de diez meses sobre la muerte de un joven de 21 años hallado en enero junto al parque. Los tres arrestados, de su círculo de amigos, están acusados de homicidio y pertenencia a organización criminal.",
+  "summary": "Tres hombres, amigos de la víctima, están en prisión por la muerte de un joven en Madrid Río en enero.",
+  "figure": "",
+  "foto": "policia-nacional",
+  "foto_pie": "Un vehículo de la Policía Nacional (imagen de archivo, no corresponde a esta investigación)",
+  "facts": [
+    {
+      "etiqueta": "Detenidos",
+      "valor": "3",
+      "nota": "Amigos de la víctima, según la Policía"
+    },
+    {
+      "etiqueta": "Hallazgo del cuerpo",
+      "valor": "26 ene.",
+      "nota": "Junto a Madrid Río, en Arganzuela"
+    },
+    {
+      "etiqueta": "Detenciones",
+      "valor": "12 nov.",
+      "nota": "En domicilios de Madrid y Leganés"
+    }
+  ],
+  "side": [
+    "La víctima, de 21 años, apareció sin vida junto al parque Madrid Río, a la altura del antiguo estadio Vicente Calderón.",
+    "Los investigadores sitúan a los presuntos autores en el entorno de amistades del joven y los vinculan con Mara 18.",
+    "El juez envió a prisión a los tres; la Policía no ha detallado el móvil ni el papel de cada uno."
+  ],
+  "body": "<p>La Policía Nacional ha detenido a tres hombres de unos 25 años como presuntos autores de la muerte de un joven de 21 años cuyo cuerpo apareció el pasado 26 de enero junto al parque Madrid Río, en el distrito de Arganzuela. Los tres están acusados de homicidio y de pertenencia a organización criminal, y un juez ha decretado su ingreso en prisión, según informó este jueves la Jefatura Superior de Policía de Madrid.</p>\n<p>Las detenciones se produjeron el 12 de noviembre en tres domicilios, dos en la capital y uno en Leganés, pero la Policía no las hizo públicas hasta casi un mes después. Según los investigadores, los arrestados formaban parte del círculo de amigos de la víctima y están vinculados con Mara 18, a la que la Policía describe como un grupo juvenil de carácter violento.</p>\n<!--ANUNCIO-->\n<h2>Una investigación de diez meses</h2>\n<p>El cuerpo lo encontró hacia las 8:45 de aquel lunes de enero un vecino que paseaba a su perro por la zona del antiguo estadio Vicente Calderón. El joven presentaba heridas de arma blanca, según la información policial recogida por EFE, Telemadrid y El Diario de Madrid.</p>\n<p>Tras las primeras diligencias en el lugar, los agentes centraron sus pesquisas en el entorno cercano de la víctima y en su posible relación con ese grupo. La investigación concluyó, según la Policía, que los presuntos autores estaban entre sus propias amistades. Una vez identificados, los agentes montaron un dispositivo de vigilancia y seguimiento hasta localizarlos y detenerlos.</p>\n<p>Los tres fueron puestos a disposición judicial y el juzgado acordó su ingreso en prisión. Ni la Policía ni el juzgado han detallado por ahora qué pudo desencadenar la agresión ni qué papel se atribuye a cada uno de los detenidos, que mantienen la presunción de inocencia mientras no haya sentencia firme.</p>\n<h2>Claves para entenderlo</h2>\n<ul>\n<li><strong>Los delitos:</strong> a los detenidos se les atribuyen un homicidio y la pertenencia a organización criminal. Este segundo delito se imputa cuando los investigadores consideran que existe una estructura estable que actúa de forma concertada; deberá acreditarse en el proceso judicial.</li>\n<li><strong>Por qué ahora:</strong> las detenciones de noviembre se mantuvieron sin difundir hasta este jueves, cuando la Jefatura Superior de Policía de Madrid dio a conocer el resultado de la investigación.</li>\n<li><strong>Las bandas juveniles en Madrid:</strong> la Policía viene señalando en los últimos años a varios grupos juveniles violentos como responsables de agresiones con armas blancas en la región. En este caso, los propios investigadores subrayan que víctima y detenidos se conocían.</li>\n<li><strong>Qué pasa ahora:</strong> la causa sigue abierta en el juzgado de instrucción, que deberá completar las diligencias antes de decidir si los tres son procesados y llevados a juicio. La prisión provisional es una medida cautelar y no supone una condena.</li>\n</ul>",
+  "src": [
+    {
+      "titulo": "EFE (Infobae): detenidos tres miembros de Mara 18 por la muerte de un joven en Madrid Río",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/10/detenidos-3-miembros-de-mara-18-por-la-muerte-a-punaladas-de-un-joven-en-madrid-rio/"
+    },
+    {
+      "titulo": "Telemadrid: cronología de la investigación de la Policía Nacional",
+      "url": "https://www.telemadrid.es/noticias/madrid/detenidos-3-miembros-mara-18_1_2866355.html"
+    },
+    {
+      "titulo": "El Diario de Madrid: detenciones en Madrid y Leganés y situación judicial",
+      "url": "https://www.eldiariodemadrid.es/sociedad/sucesos-en-madrid/detenidos-tres-homicidio-joven-madrid-rio-mara-18/20261210123000149228.html"
+    },
+    {
+      "titulo": "Leganés Activo: aspectos de la investigación sin aclarar",
+      "url": "https://leganesactivo.com/2026/12/10/detenido-leganes-banda-mara18-acusado-matar-joven-madrid-rio/"
+    }
+  ]
+}
