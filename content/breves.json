@@ -1,5 +1,10 @@
 [
   {
+    "pais": "Gibraltar",
+    "texto": "Fabian Picardo dejará el 17 de diciembre el cargo de ministro principal de Gibraltar tras 15 años; la ministra Gemma Arias-Vásquez, elegida líder del GSLP, está llamada a sucederle, según Infobae.",
+    "url": "https://www.infobae.com/espana/2026/12/11/fabian-picardo-se-despide-como-ministro-principal-de-gibraltar-recreando-el-baile-de-hugh-grant-en-love-actually/"
+  },
+  {
     "pais": "Madrid",
     "texto": "El Juzgado de Instrucción número 8 de Madrid pide al Gobierno regional información sobre la compra de un ático en Chamberí por 6,3 millones por parte de una empresa pública; Ayuso ve «increíble» que se siga hablando del asunto y lo atribuye al PSOE, según EFE.",
     "url": "https://www.infobae.com/espana/agencias/2026/12/11/ayuso-tacha-de-increible-que-se-siga-hablando-del-atico-por-obra-y-gracia-del-psoe/"
@@ -8,11 +13,6 @@
     "pais": "Madrid",
     "texto": "El Hospital La Paz realiza con éxito un trasplante de los dos pulmones a una bebé, la receptora más joven del mundo en este tipo de intervención, según EFE.",
     "url": "https://www.infobae.com/espana/agencias/2026/12/11/la-paz-trasplanta-con-exito-dos-pulmones-a-una-bebe-la-receptora-mas-joven-del-mundo/"
-  },
-  {
-    "pais": "España",
-    "texto": "La filóloga Inés Fernández-Ordóñez, elegida directora de la Real Academia Española, será la primera mujer al frente de la institución en sus más de tres siglos de historia, según EFE.",
-    "url": "https://www.infobae.com/espana/agencias/2026/12/10/ines-fernandez-ordonez-primera-mujer-que-dirigira-la-rae-en-tres-siglos-de-historia/"
   },
   {
     "pais": "España",
@@ -26,7 +26,7 @@
   },
   {
     "pais": "España",
-    "texto": "El portavoz de Economía de Vox, José María Figaredo, afirma que el pacto de gobierno con el PP «no está ni siquiera cerca de estar redactado», aunque prevé algún acuerdo antes del 23 de diciembre, según EFE.",
-    "url": "https://www.infobae.com/espana/agencias/2026/12/11/vox-dice-que-el-pacto-de-gobierno-con-el-pp-no-esta-ni-siquiera-cerca-de-estar-redactado/"
+    "texto": "Faltan unos 600.000 jóvenes titulados universitarios para reemplazar a quienes se jubilan, según Fedea, y BBVA Research calcula cerca de 4,7 millones de jubilaciones hasta 2040, según Infobae.",
+    "url": "https://www.infobae.com/espana/2026/12/11/espana-se-queda-sin-relevo-faltan-600000-jovenes-titulados-para-reemplazar-a-quienes-se-jubilan-segun-fedea-y-bbva-research/"
   }
 ]
