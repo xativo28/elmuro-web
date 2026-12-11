@@ -1,8 +1,23 @@
 [
   {
+    "pais": "Ceuta",
+    "texto": "La Policía ha identificado a varios altos cargos políticos y policiales marroquíes en la zona fronteriza durante la entrada masiva de personas en Ceuta, según 20minutos y la Cadena SER.",
+    "url": "https://www.20minutos.es/ceuta/policia-identifica-siete-altos-cargos-politicos-policiales-marroquies-frontera-ceuta-durante-entrada-masiva_7072288_0.html"
+  },
+  {
     "pais": "España",
-    "texto": "La Junta Electoral Central empieza este viernes a examinar los recursos de Vox contra el escrutinio del voto exterior y dejará el resto para la próxima semana; la constitución de las Cortes sigue fijada para el 23 de diciembre, según Infobae.",
-    "url": "https://www.infobae.com/espana/2026/12/11/vox-no-logra-alterar-el-calendario-con-su-ofensiva-contra-el-voto-exterior-la-junta-electoral-central-descarta-que-se-tenga-que-aplazar-la-constitucion-de-las-cortes/"
+    "texto": "La Diputación Permanente del Congreso votará el 22 de diciembre, un día antes de constituirse las nuevas Cortes, los últimos decretos del Gobierno en funciones, entre ellos la ampliación de permisos de nacimiento y la prórroga de las ayudas al transporte, según EFE.",
+    "url": "https://www.heraldo.es/noticias/nacional/2026/12/11/diputacion-permanente-votara-ultimos-decretos-gobierno-22-diciembre-2076324.html"
+  },
+  {
+    "pais": "España",
+    "texto": "La Junta Electoral Central abre un segundo expediente a la presentadora de TVE Silvia Intxaurrondo por sus críticas a Feijóo el último día de la campaña electoral, según El Confidencial.",
+    "url": "https://www.elconfidencial.com/espana/2026-12-11/jec-segundo-expediente-intxaurrondo-cargar-feijoo-campana_4482405/"
+  },
+  {
+    "pais": "Extremadura",
+    "texto": "La jueza Beatriz Biedma ha denunciado ante la Policía las amenazas de muerte que ha recibido por correo electrónico, según Onda Cero.",
+    "url": "https://amp.ondacero.es/emisoras/extremadura/noticias/jueza-beatriz-biedma-presenta-denuncia-policia-recibir-amenazas-muerte-correo-electronico_202612116b1b58b2ecb81f0eaee8c97f.html"
   },
   {
     "pais": "España",
@@ -10,23 +25,8 @@
     "url": "https://www.infobae.com/espana/agencias/2026/12/11/vox-dice-que-el-pacto-de-gobierno-con-el-pp-no-esta-ni-siquiera-cerca-de-estar-redactado/"
   },
   {
-    "pais": "Cataluña",
-    "texto": "Carles Puigdemont regresa este sábado a Cataluña tras nueve años en Bélgica y será recibido en el Parlament por el presidente de la Cámara, Josep Rull, con protección de los Mossos d'Esquadra.",
-    "url": "https://www.moncloa.com/2026/12/08/puigdemont-regreso-cataluna-12-diciembre-3-3483250"
-  },
-  {
     "pais": "Comunidad de Madrid",
     "texto": "El comité de huelga de la educación pública no universitaria madrileña celebra este viernes una asamblea general para decidir los próximos pasos del conflicto docente, según la agenda de EFE.",
     "url": "https://www.infobae.com/espana/agencias/2026/12/10/temas-del-dia-de-efe-espana-del-viernes-11-de-diciembre-de-2026/"
-  },
-  {
-    "pais": "España",
-    "texto": "Con 52 mujeres asesinadas hasta el 9 de diciembre, 2026 es ya el segundo año con más crímenes machistas desde 2020, solo por detrás de 2023, según los datos de Igualdad recogidos por EFE. Teléfono de ayuda: 016.",
-    "url": "https://infobae.com/america/agencias/2026/12/09/2026-es-ya-el-segundo-ano-con-mas-asesinatos-machistas-desde-2020-solo-por-detras-de-2023"
-  },
-  {
-    "pais": "España",
-    "texto": "Feijóo felicita al nuevo primer ministro israelí, Gadi Eisenkot, y promete abrir una nueva etapa en las relaciones con Israel si gobierna, según EFE.",
-    "url": "https://www.infobae.com/espana/agencias/2026/12/11/feijoo-felicita-a-eisenkot-y-promete-una-nueva-etapa-en-las-relaciones-con-israel/"
   }
 ]
