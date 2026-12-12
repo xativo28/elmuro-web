@@ -1,32 +1,32 @@
 [
   {
+    "pais": "Cataluña",
+    "texto": "El expresidente de la Generalitat y exalcalde de Barcelona Pasqual Maragall, de 85 años, se encuentra en estado grave en su casa, acompañado de su familia, que ha pedido respeto a su intimidad, según RTVE y La Vanguardia.",
+    "url": "https://www.rtve.es/noticias/20261212/pasqual-margall-estado-grave/17354953.shtml"
+  },
+  {
+    "pais": "Andalucía",
+    "texto": "La Guardia Civil ha intervenido casi 14.000 kilos de hachís y dos armas de fuego en tres operaciones en la costa de Huelva (Ayamonte, Punta Umbría y Matalascañas), con 11 detenidos, según Infobae.",
+    "url": "https://www.infobae.com/espana/2026/12/12/casi-14000-kilos-de-hachis-intervenidas-en-huelva-en-tres-operaciones-un-helicoptero-detecta-un-cargamento-e-incautan-armas-de-fuego/"
+  },
+  {
+    "pais": "España",
+    "texto": "El coordinador federal de IU, Antonio Maíllo, defiende ante la Coordinadora Federal la unidad en torno a Frente Amplio tras el resultado del 29-N y frente al futuro Gobierno de PP y Vox, según EFE.",
+    "url": "https://efe.com/espana/2026-12-12/izquierda-unida-coordinadora-federal-resultado-elecciones/"
+  },
+  {
+    "pais": "Madrid",
+    "texto": "Dos manifestaciones obligan a cortar el tráfico este sábado entre las 17.30 y las 21.00 en ejes del centro como Gran Vía, Alcalá o Serrano, en plena afluencia navideña, según Telemadrid.",
+    "url": "https://www.telemadrid.es/noticias/madrid/manifestaciones-complican-centro-madrid-sabado_1_2870952.html"
+  },
+  {
     "pais": "España",
     "texto": "Pedro Sánchez y Alberto Núñez Feijóo se reunirán el lunes 14 de diciembre en La Moncloa para empezar a trabajar en el traspaso de poderes tras las elecciones del 29 de noviembre, según Público.",
     "url": "https://www.publico.es/politica/gobierno/sanchez-feijoo-reuniran-proximo-lunes-moncloa-abordar-traspaso-poderes.html"
   },
   {
-    "pais": "España",
-    "texto": "El vicepresidente en funciones Carlos Cuerpo representará a España en la cumbre del G20 que se celebra en Miami los días 14 y 15 de diciembre, según EFE.",
-    "url": "https://www.infobae.com/espana/agencias/2026/12/12/carlos-cuerpo-representara-a-espana-en-la-cumbre-del-g20-en-miami-los-dias-14-y-15/"
-  },
-  {
-    "pais": "Madrid",
-    "texto": "Dos manifestaciones obligan este sábado a cortar el tráfico en el centro de Madrid entre las 17.30 y las 21.00, y el domingo habrá otra marcha en defensa de los servicios públicos entre Atocha y Plaza de España, según Telemadrid.",
-    "url": "https://www.telemadrid.es/noticias/madrid/manifestaciones-complican-centro-madrid-sabado_1_2870952.html"
-  },
-  {
-    "pais": "Ceuta",
-    "texto": "Los bomberos han rescatado a un migrante que viajaba atrapado en los bajos de un camión en Ceuta, según recoge Infobae.",
-    "url": "https://www.infobae.com/espana/agencias/2026/12/12/los-bomberos-rescatan-a-un-migrante-atrapado-en-los-bajos-de-un-camion-en-ceuta/"
-  },
-  {
     "pais": "Murcia",
-    "texto": "El mercante Med Emre, que naufragó cerca de Ibiza y fue trasladado a Cartagena, se aproxima al muelle para extraer las 7.000 toneladas de gasóleo que transporta, según EFE.",
+    "texto": "El mercante Med Emre, que naufragó cerca de Ibiza, se aproxima al muelle de Cartagena para extraer las 7.000 toneladas de gasóleo que transporta, según EFE.",
     "url": "https://www.infobae.com/espana/agencias/2026/12/12/temas-del-dia-de-efe-espana-del-sabado-12-de-diciembre-de-2026-1330h/"
-  },
-  {
-    "pais": "España",
-    "texto": "Asociaciones de víctimas del franquismo lamentan «volver a la casilla de salida» ante la derogación de la ley de memoria democrática que plantean PP y Vox, según El País.",
-    "url": "https://elpais.com/espana/elecciones-generales/2026-12-12/victimas-del-franquismo-lamentan-volver-a-la-casilla-de-salida-con-el-pp-y-vox.html"
   }
 ]
