@@ -1,32 +1,32 @@
 [
   {
     "pais": "Cataluña",
-    "texto": "El expresidente de la Generalitat y exalcalde de Barcelona Pasqual Maragall, de 85 años, se encuentra en estado grave en su casa, acompañado de su familia, que ha pedido respeto a su intimidad, según RTVE y La Vanguardia.",
+    "texto": "Carles Puigdemont ha cerrado la jornada de su regreso en su localidad natal, Amer (Girona), donde ha agradecido a los vecinos su apoyo durante los nueve años que ha pasado en Bélgica, según RTVE.",
+    "url": "https://www.rtve.es/noticias/20261212/ultima-hora-politica-puigdemont-espana-directo-cronica/17354245.shtml"
+  },
+  {
+    "pais": "Cataluña",
+    "texto": "El expresidente de la Generalitat y exalcalde de Barcelona Pasqual Maragall, de 85 años, se encuentra en estado grave en su casa, acompañado de su familia, que ha pedido respeto a su intimidad, según RTVE.",
     "url": "https://www.rtve.es/noticias/20261212/pasqual-margall-estado-grave/17354953.shtml"
   },
   {
-    "pais": "Andalucía",
-    "texto": "La Guardia Civil ha intervenido casi 14.000 kilos de hachís y dos armas de fuego en tres operaciones en la costa de Huelva (Ayamonte, Punta Umbría y Matalascañas), con 11 detenidos, según Infobae.",
-    "url": "https://www.infobae.com/espana/2026/12/12/casi-14000-kilos-de-hachis-intervenidas-en-huelva-en-tres-operaciones-un-helicoptero-detecta-un-cargamento-e-incautan-armas-de-fuego/"
-  },
-  {
     "pais": "España",
-    "texto": "El coordinador federal de IU, Antonio Maíllo, defiende ante la Coordinadora Federal la unidad en torno a Frente Amplio tras el resultado del 29-N y frente al futuro Gobierno de PP y Vox, según EFE.",
-    "url": "https://efe.com/espana/2026-12-12/izquierda-unida-coordinadora-federal-resultado-elecciones/"
+    "texto": "La Junta Electoral Central ha rechazado los recursos de Vox contra el escrutinio del voto exterior en 35 provincias, según RTVE y Europa Press.",
+    "url": "https://www.rtve.es/noticias/20261212/junta-electoral-central-rechaza-35-recursos-vox-escrutinio-voto-exterior/17354968.shtml"
   },
   {
-    "pais": "Madrid",
-    "texto": "Dos manifestaciones obligan a cortar el tráfico este sábado entre las 17.30 y las 21.00 en ejes del centro como Gran Vía, Alcalá o Serrano, en plena afluencia navideña, según Telemadrid.",
-    "url": "https://www.telemadrid.es/noticias/madrid/manifestaciones-complican-centro-madrid-sabado_1_2870952.html"
+    "pais": "Castilla y León",
+    "texto": "La Policía Nacional ha detenido en Valladolid a un hombre por presunta tentativa de homicidio tras agredir a su exmujer en la calle Veinte Metros, según Europa Press. Teléfono contra la violencia de género: 016.",
+    "url": "https://www.europapress.es/castilla-y-leon/noticia-detenido-tentativa-homicidio-agredir-exmujer-calle-veinte-metros-valladolid-20261212185830.html"
   },
   {
-    "pais": "España",
-    "texto": "Pedro Sánchez y Alberto Núñez Feijóo se reunirán el lunes 14 de diciembre en La Moncloa para empezar a trabajar en el traspaso de poderes tras las elecciones del 29 de noviembre, según Público.",
-    "url": "https://www.publico.es/politica/gobierno/sanchez-feijoo-reuniran-proximo-lunes-moncloa-abordar-traspaso-poderes.html"
+    "pais": "Galicia",
+    "texto": "Los equipos de búsqueda han localizado en el interior de la aeronave los cuerpos de los tripulantes de la avioneta que cayó al mar en Oia (Pontevedra), según Europa Press.",
+    "url": "https://www.europapress.es/galicia/noticia-am2-localizan-cuerpos-tripulantes-avioneta-cayo-mar-oia-interior-20261212191257.html"
   },
   {
-    "pais": "Murcia",
-    "texto": "El mercante Med Emre, que naufragó cerca de Ibiza, se aproxima al muelle de Cartagena para extraer las 7.000 toneladas de gasóleo que transporta, según EFE.",
-    "url": "https://www.infobae.com/espana/agencias/2026/12/12/temas-del-dia-de-efe-espana-del-sabado-12-de-diciembre-de-2026-1330h/"
+    "pais": "Cantabria",
+    "texto": "Un tren con unos 230 viajeros que quedó parado por una avería entre Boo y Mortera ha sido remolcado hasta Mogro dos horas después, según Europa Press.",
+    "url": "https://www.europapress.es/cantabria/noticia-tren-remolca-mogro-quedo-parado-cerca-mompia-230-viajeros-dos-horas-despues-averia-20261212192723.html"
   }
 ]
