@@ -1,0 +1,53 @@
+{
+  "slug": "sevilla-macarena-detenido-muerte-joven-punalada-discusion-musica-coche",
+  "section": "sucesos.html",
+  "kicker": "Sucesos · Sevilla",
+  "datetime": "2026-12-13T17:36:00+01:00",
+  "title": "Detenido un hombre por la muerte de un joven de 25 años apuñalado tras una discusión por la música de un coche en la Macarena",
+  "dek": "Los hechos ocurrieron hacia las tres de la madrugada de este domingo en la zona de La Carrasca, en Sevilla. La Policía Nacional detuvo a un vecino de 43 años como presunto autor y ha asumido la investigación.",
+  "summary": "Un joven de 25 años muere de una puñalada en la Macarena de Sevilla tras una discusión por el volumen de la música de un coche; hay un detenido.",
+  "figure": "",
+  "foto": "policia-nacional",
+  "foto_pie": "Un vehículo de la Policía Nacional (imagen de archivo, no corresponde a este suceso)",
+  "facts": [
+    {
+      "etiqueta": "Hora del aviso",
+      "valor": "03:05",
+      "nota": "Llamada al 112 de Andalucía"
+    },
+    {
+      "etiqueta": "Víctima",
+      "valor": "25 años",
+      "nota": "Falleció en el lugar pese a la asistencia sanitaria"
+    },
+    {
+      "etiqueta": "Detenido",
+      "valor": "1",
+      "nota": "Vecino de 43 años, según varios medios"
+    }
+  ],
+  "side": [
+    "La discusión empezó, según las primeras informaciones, por el volumen de la música de un coche aparcado.",
+    "Los sanitarios del 061 no pudieron salvar la vida del joven.",
+    "La Policía Nacional investiga los hechos; el detenido mantiene la presunción de inocencia."
+  ],
+  "body": "<p>Un joven de 25 años ha muerto en la madrugada de este domingo en el barrio de la Macarena, en Sevilla, tras recibir una puñalada durante una discusión que, según las primeras informaciones, empezó por el volumen de la música de un coche aparcado. La Policía Nacional ha detenido a un hombre como presunto autor de los hechos, según fuentes policiales citadas por Europa Press y EFE.</p>\n<p>El servicio de emergencias 112 de Andalucía recibió el aviso hacia las 03:05 horas. La llamada alertaba de una agresión con arma blanca en la calle Doctor Morote Calafat, en la zona de La Carrasca, y hasta allí se movilizaron la Policía Local, la Policía Nacional y los servicios sanitarios. Los equipos del 061 atendieron a la víctima, pero no pudieron hacer nada por salvar su vida.</p>\n<!--ANUNCIO-->\n<h2>Qué se sabe de lo ocurrido</h2>\n<p>Según la reconstrucción publicada por Diario de Sevilla y recogida por Europa Press, Sevilla Actualidad y otros medios, un vecino bajó a la calle para quejarse del volumen de la música que salía de un coche estacionado junto al que se encontraba un grupo de jóvenes. La discusión derivó en una pelea en la que el joven recibió una única herida con un objeto punzante en el costado que, según las primeras observaciones, le alcanzó el corazón.</p>\n<p>El presunto agresor, un hombre de 43 años según Sevilla Actualidad y El Caso, fue detenido poco después. Los medios coinciden en que vivía en la misma zona, aunque difieren en los detalles del arresto: algunos sitúan la detención en su domicilio y otros señalan que fue interceptado cuando regresaba a su casa. La Policía Nacional se ha hecho cargo de la investigación. Las autoridades no han difundido la identidad de la víctima ni la del detenido.</p>\n<h2>Investigación en marcha</h2>\n<p>El cuerpo del joven fue trasladado al Instituto de Medicina Legal, donde la autopsia debe determinar con precisión las causas de la muerte, según Sevilla Actualidad. Los agentes han tomado declaración a los amigos que acompañaban a la víctima, según El Caso. Hasta el momento no se ha informado de si se ha intervenido el arma ni de la fecha en que el detenido pasará a disposición judicial.</p>\n<p>Vecinos de la zona han denunciado en ocasiones anteriores problemas de convivencia relacionados con reuniones nocturnas en la calle y coches con música a alto volumen, según recoge Sevilla Actualidad.</p>\n<h2>Claves para entenderlo</h2>\n<p>El detenido mantiene la presunción de inocencia. La Constitución fija en un máximo de 72 horas el tiempo que una persona puede permanecer detenida antes de quedar en libertad o pasar a disposición judicial; será un juzgado de instrucción de Sevilla el que decida sobre su situación personal y sobre la calificación provisional de los hechos, que puede ser la de homicidio o la de asesinato según lo que determine la investigación.</p>\n<p>En España, los delitos de homicidio y asesinato consumados se juzgan, por regla general, ante un tribunal del jurado, según la Ley Orgánica del Tribunal del Jurado. Las molestias por ruido en la vía pública se regulan en las ordenanzas municipales, y tanto la Policía Local como el 092 o el 112 pueden atender las quejas vecinales por este motivo.</p>",
+  "src": [
+    {
+      "titulo": "El Progreso (EFE y Europa Press): aviso al 112, detención y fuentes policiales",
+      "url": "https://www.elprogreso.es/espana/muere-joven-apunalado-sevilla-discusion-musica-coche/202612131323422020433.html"
+    },
+    {
+      "titulo": "elDiario.es (Europa Press): confirmación de la Policía Nacional y edad de la víctima",
+      "url": "https://www.eldiario.es/sevilla/hombre-mata-punalada-discutir-volumen-musica-barrio-macarena-sevilla_1_13732783.html"
+    },
+    {
+      "titulo": "Sevilla Actualidad: hora del aviso, lugar, edad del detenido y autopsia",
+      "url": "https://www.sevillaactualidad.com/sevilla/602780-muere-apunalado-un-joven-tras-una-discusion-por-la-musica-de-un-coche-en-la-macarena/"
+    },
+    {
+      "titulo": "El Caso: relato de testigos y actuación policial",
+      "url": "https://elcaso.elnacional.cat/es/noticias/mata-joven-25-anos-sevilla-musica-coche-alta_1739580102.html"
+    }
+  ]
+}
