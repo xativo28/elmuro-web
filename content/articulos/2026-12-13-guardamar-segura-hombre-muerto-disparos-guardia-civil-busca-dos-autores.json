@@ -1,0 +1,30 @@
+{
+  "slug": "guardamar-segura-hombre-muerto-disparos-guardia-civil-busca-dos-autores",
+  "section": "sucesos.html",
+  "kicker": "Sucesos · Alicante",
+  "datetime": "2026-12-13T08:36:00+01:00",
+  "title": "La Guardia Civil busca a dos hombres tras la muerte a tiros de un vecino de una urbanización de Guardamar del Segura",
+  "dek": "La víctima recibió dos disparos el sábado por la tarde en un complejo residencial de la localidad alicantina. Los presuntos autores huyeron en un coche que abandonaron a varios kilómetros, y los investigadores no descartan un ajuste de cuentas.",
+  "summary": "Un hombre muere de dos disparos en un residencial de Guardamar; los dos presuntos autores siguen sin ser localizados.",
+  "figure": "",
+  "foto": "guardia-civil",
+  "foto_pie": "Un vehículo de la Guardia Civil (imagen de archivo, no corresponde a este suceso)",
+  "facts": [
+    {"etiqueta": "Hora del aviso", "valor": "18.00", "nota": "Una vecina del complejo alertó del tiroteo"},
+    {"etiqueta": "Impactos", "valor": "2", "nota": "Causaron la muerte de la víctima en el lugar"},
+    {"etiqueta": "Presuntos autores", "valor": "2", "nota": "Huyeron y no han sido identificados"},
+    {"etiqueta": "Coche abandonado", "valor": "4 km", "nota": "Aproximadamente, en la zona de El Raso"}
+  ],
+  "side": [
+    "La Guardia Civil de Alicante investiga el crimen como un posible ajuste de cuentas.",
+    "Los agentes hallaron un arma de fuego que, según los indicios, se habría usado en el ataque.",
+    "La autopsia se practicará en el Instituto de Medicina Legal de Alicante."
+  ],
+  "body": "<p>La Guardia Civil de Alicante investiga la muerte de un hombre que recibió dos disparos en la tarde de este sábado en una urbanización residencial de Guardamar del Segura, en la comarca de la Vega Baja. Según fuentes próximas al caso citadas por la agencia EFE, el ataque fue obra de dos personas que huyeron tras los disparos y que, por el momento, no han sido identificadas ni localizadas.</p>\n<p>El suceso se conoció hacia las 18.00 horas por el aviso de una vecina del propio complejo. Las primeras pesquisas apuntan a un posible ajuste de cuentas, una hipótesis que los investigadores mantienen abierta a la espera del resultado de la autopsia y del análisis de las pruebas recogidas en el lugar.</p>\n<!--ANUNCIO-->\n<h2>Cómo ocurrió</h2>\n<p>De acuerdo con el diario Información, los hechos se produjeron a la salida del gimnasio de la urbanización, situada al sur del casco urbano. Varios testigos relataron a ese periódico que los atacantes esperaban a la víctima. Los dos impactos que recibió le causaron la muerte en el acto, por lo que no llegó a desplazarse una ambulancia, aunque patrullas de la Guardia Civil y de la Policía Local acudieron a los pocos minutos.</p>\n<p>El mismo medio informa de que en la escena se recogieron numerosos casquillos, lo que indica que se efectuaron más disparos de los que alcanzaron al hombre. Los agentes encontraron además un arma de fuego que, según los indicios, se habría empleado en el crimen.</p>\n<h2>La huida</h2>\n<p>Tras el tiroteo, los dos sospechosos escaparon en un turismo. La Guardia Civil localizó poco después el vehículo, vacío y abandonado, a unos cuatro kilómetros del lugar, en la zona de El Raso, desde donde los presuntos autores habrían seguido a pie. Los agentes mantienen la búsqueda en los alrededores.</p>\n<p>Algunos vecinos grabaron la huida y esas imágenes ya están en poder de los investigadores, según Información. Testigos aseguran también que el mismo coche se había visto aparcado frente a la urbanización en días anteriores. La autoridad judicial ordenó el levantamiento del cadáver, que se produjo cerca de las 22.00 horas, y su traslado al Instituto de Medicina Legal de Alicante, donde se le practicará la autopsia.</p>\n<h2>Claves para entenderlo</h2>\n<ul>\n<li><strong>Quién investiga:</strong> la Guardia Civil, competente en Guardamar del Segura, dirige las pesquisas bajo la supervisión del juzgado de guardia. Por ahora no hay detenidos ni se ha comunicado oficialmente la identidad de los presuntos autores.</li>\n<li><strong>Qué falta por saber:</strong> el móvil no está confirmado. La hipótesis del ajuste de cuentas procede de las primeras indagaciones y deberá contrastarse con la autopsia, el estudio balístico del arma hallada, el examen del coche abandonado y las grabaciones de los vecinos.</li>\n<li><strong>Antecedentes en la zona:</strong> en abril, un joven de 25 años murió en Torrevieja, también en la Vega Baja, tras recibir varios disparos efectuados desde la calle, un caso que los investigadores relacionaron entonces con un posible ajuste de cuentas entre grupos dedicados al narcotráfico. No consta que ambos sucesos estén relacionados.</li>\n<li><strong>Próximos pasos:</strong> el resultado de la autopsia y de los análisis forenses orientará la investigación. Si se produjeran detenciones, los arrestados pasarían a disposición judicial, y cualquier persona investigada goza de la presunción de inocencia.</li>\n</ul>",
+  "src": [
+    {"titulo": "20minutos (EFE): primeros datos de la investigación de la Guardia Civil", "url": "https://www.20minutos.es/comunidad-valenciana/alicante/investigan-muerte-disparos-bala-hombre-guardamar-segura_7072710_0.html"},
+    {"titulo": "Información: testigos, huida y vehículo abandonado en El Raso", "url": "https://www.informacion.es/sucesos/sucesos-en-alicante/2026/12/12/matan-tiros-hombre-guardamar-emboscado-137430513.html"},
+    {"titulo": "Las Provincias: hipótesis del ajuste de cuentas", "url": "https://www.lasprovincias.es/comunitat/investigan-muerte-tiros-hombre-guardamar-segura-20261212234525-nt.html"},
+    {"titulo": "Diario de Alicante: aviso vecinal y traslado del cuerpo", "url": "https://diariodealicante.net/hombre-muerto-disparos-guardamar/"}
+  ]
+}

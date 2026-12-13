@@ -1,8 +1,18 @@
 [
   {
     "pais": "España",
-    "texto": "PP y Vox prevén acelerar esta semana sus negociaciones para formar Gobierno, con la confianza de cerrar algún acuerdo concreto, y Sánchez y Feijóo se reunirán el lunes en Moncloa para hablar del traspaso, según EFE.",
+    "texto": "PP y Vox prevén acelerar esta semana sus negociaciones para formar Gobierno, con la confianza de cerrar algún acuerdo concreto, en vísperas de la reunión de Sánchez y Feijóo del lunes en Moncloa sobre el traspaso de poderes, según EFE.",
     "url": "https://www.infobae.com/espana/agencias/2026/12/12/temas-del-dia-de-efe-espana-del-domingo-13-de-diciembre-de-2026/"
+  },
+  {
+    "pais": "Comunidad de Madrid",
+    "texto": "Organizaciones sociales y sindicales del sector educativo se manifiestan este domingo a mediodía en Atocha en defensa de los servicios públicos y del derecho a la huelga, y por la mañana se celebra la octava marcha por el cierre de la incineradora de Valdemingómez, según la agenda de EFE.",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/12/temas-del-dia-de-efe-espana-del-domingo-13-de-diciembre-de-2026/"
+  },
+  {
+    "pais": "Cataluña",
+    "texto": "La Assemblea Educativa de Catalunya ha acordado nuevas movilizaciones y huelgas en la educación catalana durante el segundo trimestre del curso, en protesta por la actitud del Govern y de la consellera de Educación, Niubó, según Europa Press.",
+    "url": "https://www.20minutos.es/cataluna/aec-acuerda-nuevas-movilizaciones-huelgas-educacion-catalana-segundo-trimestre_7072707_0.html"
   },
   {
     "pais": "Cataluña",
@@ -10,23 +20,13 @@
     "url": "https://www.rtve.es/noticias/20261212/pasqual-margall-estado-grave/17354953.shtml"
   },
   {
-    "pais": "Comunidad de Madrid",
-    "texto": "El grupo HM Hospitales ha avisado a sus pacientes de una filtración de datos personales y de salud tras un incidente de seguridad, según Telemadrid.",
-    "url": "https://www.telemadrid.es/noticias/madrid/grupo-hm-hospitales-advierte-filtracion_1_2871655.html"
-  },
-  {
-    "pais": "Andalucía",
-    "texto": "Ha sido hallada sin vida una mujer octogenaria que estaba desaparecida desde julio en Zalamea la Real (Huelva), según 20minutos.",
-    "url": "https://www.20minutos.es/andalucia/huelva/hallan-muerta-mujer-octogenaria-desaparecida-julio-zalamea-real_7072656_0.html"
+    "pais": "Cantabria",
+    "texto": "Un tren de Cercanías de la línea Cabezón de la Sal-Santander se quedó parado el sábado por la tarde en Santander con más de 230 pasajeros a bordo, entre ellos una decena de niños, tras salir humo del convoy y quedarse sin luz, según Europa Press.",
+    "url": "https://www.20minutos.es/cantabria/un-tren-cercanias-se-queda-varado-santander-con-mas-230-personas-una-decena-ellos-ninos_7072671_0.html"
   },
   {
     "pais": "Galicia",
     "texto": "Los equipos de búsqueda han localizado en el interior de la aeronave los cuerpos de los tres tripulantes de la avioneta que cayó al mar en Oia (Pontevedra), según Europa Press.",
     "url": "https://www.europapress.es/galicia/noticia-am2-localizan-cuerpos-tripulantes-avioneta-cayo-mar-oia-interior-20261212191257.html"
-  },
-  {
-    "pais": "Comunidad de Madrid",
-    "texto": "Organizaciones sociales y sindicales del sector educativo han convocado para este domingo a mediodía una manifestación en Atocha en defensa de los servicios públicos y del derecho a la huelga, según la agenda de EFE.",
-    "url": "https://www.infobae.com/espana/agencias/2026/12/12/temas-del-dia-de-efe-espana-del-domingo-13-de-diciembre-de-2026/"
   }
 ]
