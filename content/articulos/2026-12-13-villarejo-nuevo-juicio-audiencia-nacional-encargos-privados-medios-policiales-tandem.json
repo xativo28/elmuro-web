@@ -1,0 +1,49 @@
+{
+  "slug": "villarejo-nuevo-juicio-audiencia-nacional-encargos-privados-medios-policiales-tandem",
+  "section": "sucesos.html",
+  "kicker": "Sucesos · Audiencia Nacional",
+  "datetime": "2026-12-13T20:36:00+01:00",
+  "title": "Villarejo vuelve este lunes al banquillo de la Audiencia Nacional, acusado de usar medios policiales en encargos privados de un empresario",
+  "dek": "La Fiscalía Anticorrupción pide 22 años de prisión para el excomisario por cohecho y revelación de secretos en una nueva pieza del caso Tándem. Junto a él se sientan el empresario que supuestamente hizo los encargos y tres colaboradores.",
+  "summary": "La Audiencia Nacional juzga desde este lunes a Villarejo por supuestas investigaciones privadas con medios policiales; Anticorrupción pide 22 años.",
+  "figure": "",
+  "foto": "audiencia-nacional",
+  "facts": [
+    {
+      "etiqueta": "Petición para Villarejo",
+      "valor": "22 años",
+      "nota": "Y 72.000 euros de multa, según la Fiscalía Anticorrupción"
+    },
+    {
+      "etiqueta": "Acusados",
+      "valor": "5",
+      "nota": "Villarejo, el empresario y tres colaboradores"
+    },
+    {
+      "etiqueta": "Pieza del caso Tándem",
+      "valor": "N.º 14",
+      "nota": "Proyectos 'Ámbar' y 'Lucam'"
+    },
+    {
+      "etiqueta": "Facturas localizadas",
+      "valor": "57.266 €",
+      "nota": "De una sociedad vinculada a Villarejo, según la acusación"
+    }
+  ],
+  "side": [
+    "El juicio comienza el lunes 14 de diciembre en la Audiencia Nacional.",
+    "Los acusados están amparados por la presunción de inocencia.",
+    "Villarejo espera además la sentencia del caso Kitchen."
+  ],
+  "body": "<p>El excomisario jubilado José Manuel Villarejo regresa este lunes a la Audiencia Nacional para ser juzgado en una nueva pieza del caso Tándem. La Fiscalía Anticorrupción le atribuye haber utilizado de forma ilícita medios y contactos policiales para realizar investigaciones privadas por encargo de un empresario, enfrentado con miembros de su familia y con su expareja.</p>\n<p>Junto a Villarejo se sientan en el banquillo el propio empresario, un abogado y socio del excomisario que trabajaba en su grupo de sociedades, un expolicía de su confianza y un exinspector. Todos ellos mantienen la presunción de inocencia hasta que haya una sentencia firme.</p>\n<!--ANUNCIO-->\n<h2>Los dos encargos que se juzgan</h2>\n<p>Según el escrito de acusación, recogido por Europa Press y EFE, el primer encargo, bautizado como proyecto 'Ámbar', se contrató en 2014. El empresario quería averiguar qué había ocurrido con una parte no declarada de su patrimonio, que creía que su hermana y su cuñado habían manejado mientras él estuvo en prisión fuera de España. La Fiscalía sostiene que para ello se ofrecieron pagos a informadores, consultas en archivos y registros y la propia condición policial de Villarejo, y que se obtuvieron datos de bases policiales de acceso restringido, como antecedentes o entradas y salidas del país.</p>\n<p>El segundo, el proyecto 'Lucam', se refería a la expareja del empresario tras su ruptura en 2015, después de que ella le denunciara por malos tratos. Anticorrupción afirma que el grupo de Villarejo obtuvo el registro de llamadas de la mujer y datos de sus cuentas bancarias con ayuda de los expolicías acusados. El fiscal no ha podido acreditar los pagos por esos trabajos, pero sí ha localizado facturas de una sociedad vinculada al excomisario por 57.266 euros, por conceptos de asesoramiento jurídico en los conflictos con la expareja.</p>\n<h2>Qué penas se piden</h2>\n<p>La Fiscalía reclama 22 años de prisión y 72.000 euros de multa para Villarejo por un delito de cohecho y cuatro de descubrimiento y revelación de secretos. Para el empresario pide 15 años y 108.000 euros; para el socio abogado y el expolicía de confianza, 16 años y medio y multas de 27.000 euros cada uno, y para el exinspector, cuatro años por un delito de revelación de secretos.</p>\n<h2>Claves para entenderlo</h2>\n<p><strong>Qué es el caso Tándem.</strong> Es la macrocausa abierta en la Audiencia Nacional tras la detención de Villarejo en noviembre de 2017. La Fiscalía sostiene que el comisario, mientras seguía en activo, montó una estructura de empresas que recurría a policías y a sus accesos a bases de datos para atender encargos privados de empresas y particulares. La investigación se dividió en numerosas piezas que se juzgan por separado; esta es la número 14. Villarejo pasó casi tres años y medio en prisión provisional.</p>\n<p><strong>Su historial judicial.</strong> Según EFE, el excomisario acumula tres condenas en distintas piezas del caso, la más alta de 13 años de prisión, y ha sido absuelto en otros cinco procedimientos.</p>\n<p><strong>Qué pasa ahora.</strong> El juicio arranca el lunes 14 de diciembre en la Audiencia Nacional y la sentencia llegará después de que concluya la vista. Mientras tanto, Villarejo sigue pendiente de la sentencia del caso Kitchen, la supuesta operación parapolicial para arrebatar a Luis Bárcenas documentos del caso Gürtel, en la que también fue juzgado el exministro del Interior Jorge Fernández Díaz.</p>\n<p><em>Si sufres violencia de género, puedes llamar al 016, un teléfono gratuito y que no deja rastro en la factura.</em></p>",
+  "src": [
+    {
+      "titulo": "Europa Press: escrito de la Fiscalía Anticorrupción y penas solicitadas",
+      "url": "https://www.europapress.es/nacional/noticia-an-juzga-villarejo-semana-supuestamente-usar-medios-policiales-investigar-litigios-privados-20261213132953.html"
+    },
+    {
+      "titulo": "EFE (vía Infobae): detalles de los proyectos, facturas, condenas y absoluciones previas",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/13/un-encargo-de-un-empresario-para-espiar-a-su-familia-lleva-a-un-nuevo-juicio-a-villarejo/"
+    }
+  ]
+}
