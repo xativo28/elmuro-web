@@ -1,6 +1,16 @@
 [
   {
     "pais": "España",
+    "texto": "Ocho presidentes autonómicos —los de Aragón, Cantabria, Castilla-La Mancha, Navarra, Extremadura, Galicia, La Rioja y Asturias— prevén subirse el sueldo en 2027 en línea con el aumento anunciado para los funcionarios, según Europa Press.",
+    "url": "https://www.europapress.es/nacional/noticia-son-ocho-presidentes-autonomicos-preven-subirse-sueldo-2027-20261213103954.html"
+  },
+  {
+    "pais": "España",
+    "texto": "Las fuerzas de seguridad registraron 17.943 delitos de tráfico de drogas entre enero y septiembre, un 5 % más que un año antes y la cifra más alta de la serie, según datos de Interior recogidos por Europa Press.",
+    "url": "https://www.europapress.es/nacional/noticia-graficos-delitos-trafico-drogas-registrados-marcan-record-casi-duplican-hace-decada-20261213095947.html"
+  },
+  {
+    "pais": "España",
     "texto": "La secretaria de Estado de Seguridad en funciones, Aina Calvo, declarará este viernes como investigada ante la jueza de la Audiencia Nacional que instruye la causa por la entrada masiva de migrantes en Ceuta a finales de julio, según Europa Press.",
     "url": "https://www.europapress.es/nacional/noticia-numero-dos-marlaska-comparece-viernes-imputada-jueza-entrada-masiva-ceuta-20261213122948.html"
   },
@@ -15,18 +25,8 @@
     "url": "https://www.europapress.es/nacional/noticia-pp-no-pondra-obstaculos-pnv-cc-formen-grupo-congreso-lazos-partido-clavijo-20261213112950.html"
   },
   {
-    "pais": "Melilla",
-    "texto": "El PP acusa a PSOE y Coalición por Melilla de utilizar a melillenses bereberes y musulmanes como «escudo» frente a las denuncias de fraude electoral del 29-N, según Europa Press.",
-    "url": "https://www.europapress.es/ceuta-y-melilla/noticia-pp-acusa-psoe-cpm-utilizar-melillenses-bereberes-musulmanes-escudo-denuncias-fraude-29n-20261213172334.html"
-  },
-  {
     "pais": "Canarias",
     "texto": "Salvamento Marítimo rescató este domingo a 73 personas migrantes que viajaban en una neumática a 66 millas de Lanzarote, según RTVE y Europa Press.",
     "url": "https://www.rtve.es/noticias/20261213/rescatados-73-migrantes-embarcacion-neumatica-aguas-proximas-a-lanzarote/17355516.shtml"
-  },
-  {
-    "pais": "Galicia",
-    "texto": "Las fuerzas de seguridad han desarticulado en Galicia una red que robaba al descuido y después usaba las tarjetas bancarias de las víctimas, según RTVE.",
-    "url": "https://www.rtve.es/noticias/20261213/cae-red-robaba-descuido-galicia-usaba-tarjetas-bancarias-victimas/17355439.shtml"
   }
 ]
