@@ -1,13 +1,18 @@
 [
   {
     "pais": "España",
-    "texto": "La Agencia Tributaria ha confirmado consultas masivas no autorizadas entre el 4 y el 9 de diciembre que permitieron obtener nombres y apellidos asociados a NIF en su sede electrónica, sin que se expusieran datos fiscales ni bancarios, según Xataka.",
-    "url": "https://www.xataka.com/seguridad/hacienda-ha-detectado-su-web-consultas-masivas-no-autorizadas-nombres-apellidos-usando-solo-nif"
+    "texto": "La Guardia Civil ha detenido a nueve hombres, siete por presunto homicidio y dos por presunto encubrimiento, por la muerte de un hombre en Muriedas (Camargo, Cantabria) el 15 de noviembre; uno de ellos ha ingresado en prisión, según Filtr@ción.",
+    "url": "https://www.periodicofiltracion.es/region/bahia/guardia-civil-realiza-nueve-detenciones-relacion-homicidio-hombre-muriedas-camargo/20261218152125033815.html"
+  },
+  {
+    "pais": "Cataluña",
+    "texto": "Las autoridades han intervenido 51 kilos de heroína en Barcelona, la mayor incautación de esta droga en España en 2026, según EFE.",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/18/temas-del-dia-de-efe-espana-del-viernes-18-de-diciembre-de-2026-1400-horas/"
   },
   {
     "pais": "España",
-    "texto": "La Policía Nacional ha detenido a 14 personas en varias provincias por fabricar y vender fármacos y drogas a través de aplicaciones de mensajería y taquillas automáticas, con más de 22.000 dosis de medicamentos intervenidas, según The Objective.",
-    "url": "https://theobjective.com/sociedad/suceso/2026-12-18/golpe-redes-farmacos-drogas-detenidos/"
+    "texto": "El Banco de España mantiene en el 2,6 % su previsión de crecimiento para 2026, según EFE.",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/18/temas-del-dia-de-efe-espana-del-viernes-18-de-diciembre-de-2026-1400-horas/"
   },
   {
     "pais": "España",
@@ -16,17 +21,12 @@
   },
   {
     "pais": "España",
-    "texto": "La DGT inicia este viernes a las 15.00 su operación especial de Navidad, que se prolongará hasta el 6 de enero y en la que prevé 23,9 millones de desplazamientos por carretera, según Antena 3.",
+    "texto": "La DGT ha iniciado este viernes a las 15.00 su operación especial de Navidad, que se prolongará hasta el 6 de enero y en la que prevé 23,9 millones de desplazamientos por carretera, según Antena 3.",
     "url": "https://www.antena3.com/noticias/sociedad/dgt-pone-marcha-operacion-especial-trafico-navidad-que-esperan-casi-24-millones-desplazamientos_202612186b24c8c7187d0d4959ba93e9.html"
   },
   {
     "pais": "España",
-    "texto": "La Aemet avisa de un episodio de lluvias, nevadas por encima de 1.200 metros y fuertes rachas de viento, con temporal marítimo en el Atlántico y el Cantábrico el sábado por la borrasca Diane, según Euronews.",
+    "texto": "La Aemet avisa de lluvias, nevadas por encima de 1.200 metros y fuertes rachas de viento, con temporal marítimo en el Atlántico y el Cantábrico el sábado por la borrasca Diane, según Euronews.",
     "url": "https://es.euronews.com/2026/12/18/alerta-en-espana-por-la-borrasca-diane"
-  },
-  {
-    "pais": "Cataluña",
-    "texto": "La Asamblea Educativa de Cataluña propone una semana de marchas y huelgas docentes del 22 al 26 de febrero, a las puertas de las elecciones sindicales, mientras Ustec prefiere aplazar los paros, según El País.",
-    "url": "https://elpais.com/espana/catalunya/2026-12-18/la-asamblea-educativa-de-cataluna-convoca-una-nueva-tanda-de-huelgas-a-las-puertas-de-las-elecciones-sindicales.html"
   }
 ]
