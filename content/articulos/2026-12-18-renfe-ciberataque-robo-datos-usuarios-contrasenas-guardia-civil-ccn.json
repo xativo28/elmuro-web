@@ -1,0 +1,49 @@
+{
+  "slug": "renfe-ciberataque-robo-datos-usuarios-contrasenas-guardia-civil-ccn",
+  "section": "sucesos.html",
+  "kicker": "Sucesos · Ciberataque",
+  "datetime": "2026-12-18T23:37:00+01:00",
+  "title": "Renfe confirma el robo de datos de usuarios de su web en un ciberataque que comenzó el 11 de diciembre",
+  "dek": "Los atacantes se llevaron correos, teléfonos, números de la tarjeta Más Renfe y contraseñas cifradas. La compañía descarta que se hayan visto afectados datos bancarios o del DNI y ha trasladado el caso a la Guardia Civil y al Centro Criptológico Nacional.",
+  "summary": "Renfe Viajeros detectó el lunes un acceso no autorizado iniciado el día 11 y pide a los usuarios registrados que cambien su contraseña y desconfíen de mensajes fraudulentos.",
+  "figure": "",
+  "foto": "guardia-civil",
+  "foto_pie": "Agentes de la Guardia Civil, cuerpo que ha recibido la información del ciberataque (imagen de archivo)",
+  "facts": [
+    {
+      "etiqueta": "Inicio del ataque",
+      "valor": "11 dic.",
+      "nota": "Detectado el lunes 14, según Renfe"
+    },
+    {
+      "etiqueta": "Datos bancarios",
+      "valor": "No constan",
+      "nota": "Tampoco DNI, NIE ni pasaporte"
+    },
+    {
+      "etiqueta": "Afectados",
+      "valor": "Sin precisar",
+      "nota": "Renfe no ha dado una cifra"
+    }
+  ],
+  "side": [
+    "Datos sustraídos: correo electrónico, teléfono, número de la tarjeta Más Renfe y contraseñas protegidas con hash.",
+    "Renfe recomienda cambiar la contraseña de su web y de cualquier servicio que use la misma clave.",
+    "La empresa ha informado al CCN, a la Guardia Civil y a la Agencia Española de Protección de Datos."
+  ],
+  "body": "<p>Renfe Viajeros, la división de transporte de pasajeros de Renfe, ha confirmado que sufrió un ciberataque con robo de información de los usuarios registrados en su página web. Según la compañía, el acceso no autorizado a sus sistemas se detectó el lunes 14 de diciembre, aunque las primeras investigaciones indican que comenzó el viernes 11. La operadora lo comunicó a sus clientes este viernes, según han informado RTVE, La Vanguardia y otros medios.</p>\n<p>Los datos sustraídos incluyen direcciones de correo electrónico, números de teléfono, números de las tarjetas del programa de fidelización Más Renfe y contraseñas, estas últimas protegidas mediante funciones criptográficas de <em>hash</em> que impiden leerlas directamente. Renfe asegura que no le consta que se hayan visto afectados datos de tarjetas bancarias ni números de documentos de identidad como el DNI, el NIE o el pasaporte, ni que la información se haya usado de forma fraudulenta.</p>\n<!--ANUNCIO-->\n<h2>Qué ha hecho Renfe</h2>\n<p>La empresa afirma que, al detectar la intrusión, activó sus protocolos de respuesta y contención, limitó el acceso y desplegó medidas adicionales de seguridad. También ha abierto una investigación forense para determinar el origen del ataque y el alcance completo de la filtración, que todavía no ha concretado: Renfe no ha precisado cuántos usuarios están afectados.</p>\n<p>La operadora ha puesto la información del incidente a disposición del Centro Criptológico Nacional (CCN) y de la Guardia Civil, y ha notificado la brecha a la Agencia Española de Protección de Datos (AEPD) y a los organismos competentes en ciberseguridad e infraestructuras críticas. Además, ha pedido a sus proveedores externos que conserven y le faciliten información útil para la investigación. Para consultas, ha habilitado el correo de su delegado de protección de datos, dpd-viajeros@renfe.es.</p>\n<h2>Riesgo de fraudes y recomendaciones</h2>\n<p>La principal preocupación es el uso de los datos para campañas de <em>phishing</em>: correos, SMS o llamadas que se hagan pasar por Renfe u otras entidades para obtener contraseñas, códigos de verificación o datos bancarios. Al disponer de información real de los usuarios, estos mensajes pueden resultar más creíbles.</p>\n<p>Renfe advierte también de que los atacantes podrían intentar descifrar las contraseñas más débiles por fuerza bruta. Por ello recomienda:</p>\n<ul>\n<li>Cambiar cuanto antes la contraseña de acceso a la web de Renfe y en cualquier otro servicio donde se use la misma clave.</li>\n<li>Desconfiar de comunicaciones inesperadas que pidan datos personales, credenciales o información bancaria, y comprobarlas por los canales oficiales.</li>\n<li>Vigilar posibles movimientos o actividad inusual en las cuentas.</li>\n</ul>\n<h2>Claves para entenderlo</h2>\n<ul>\n<li><strong>No es el primer incidente:</strong> según Libertad Digital, Renfe ya informó a sus clientes el pasado 25 de septiembre de otro ataque informático; entonces su presidente, Álvaro Fernández Heredia, aseguró que no se habían visto comprometidos datos bancarios ni contraseñas.</li>\n<li><strong>Una oleada de ataques:</strong> en las últimas semanas otras empresas han comunicado incidentes similares, entre ellas Aena, que conoció el 14 de diciembre un acceso no autorizado a repositorios documentales sin efectos en la operativa de los aeropuertos, según el mismo medio.</li>\n<li><strong>A quién afecta:</strong> según la compañía, a usuarios registrados en la web de Renfe Viajeros; la cifra exacta de afectados aún no se conoce.</li>\n<li><strong>Próximos pasos:</strong> la investigación forense y las diligencias de la Guardia Civil deben determinar el número de afectados y la autoría. La AEPD, a la que el reglamento europeo de protección de datos obliga a notificar estas brechas, puede abrir su propio procedimiento.</li>\n</ul>",
+  "src": [
+    {
+      "titulo": "RTVE: datos sustraídos, recomendaciones y comunicación a las autoridades",
+      "url": "https://www.rtve.es/noticias/20261218/renfe-ciberataque-robo-datos-usuarios/17366761.shtml"
+    },
+    {
+      "titulo": "La Vanguardia: Renfe confirma el robo de datos tras el ataque del 11 de diciembre",
+      "url": "https://www.lavanguardia.com/economia/20261218/11712356/renfe-sufrio-ciberataque-pasado-viernes-confirma-robaron-datos-usuarios.html"
+    },
+    {
+      "titulo": "Libertad Digital (con EFE): comunicado de Renfe y ataque previo de septiembre",
+      "url": "https://www.libertaddigital.com/libremercado/2026-12-18/renfe-sufre-un-segundo-ciberataque-y-confirma-el-robo-de-datos-de-usuarios-7507582/"
+    }
+  ]
+}
