@@ -1,23 +1,18 @@
 [
   {
     "pais": "España",
-    "texto": "Felipe VI celebrará tras las elecciones del 29 de noviembre su undécima ronda de consultas para una investidura, la misma cifra que alcanzó Juan Carlos I en casi cuatro décadas de reinado, según Europa Press recogido por El Plural.",
-    "url": "https://www.elplural.com/politica/espana/felipe-vi-alcanza-numero-consultas-investidura-juan-carlos-tercio-tiempo_807771102"
+    "texto": "Un montañero de 27 años ha muerto este domingo en La Pedriza (Madrid) tras caer varios metros, previsiblemente empujado por el fuerte viento; el temporal impidió el acceso del helicóptero, según El Mundo.",
+    "url": "https://www.elmundo.es/madrid/2026/12/20/6b282804fc6c83be538b4570.html"
   },
   {
     "pais": "España",
-    "texto": "La borrasca Diane ha causado unas 500 incidencias en Galicia hasta el final de la alerta naranja por fuertes vientos en tierra, según Europa Press.",
-    "url": "https://www.europapress.es/galicia/noticia-borrasca-diane-provoca-500-incidencias-galicia-final-alerta-naranja-tierra-fuertes-vientos-20261220143321.html"
+    "texto": "El PSOE de Castilla y León ha denunciado un ataque contra su sede en Aguilar de Campoo (Palencia), cuya puerta apareció destrozada, según Europa Press recogido por Press Digital.",
+    "url": "https://www.pressdigital.es/articulo/politica/2026-12-20/6139458-psoe-denuncia-ataque-sede-aguilar-campoo"
   },
   {
     "pais": "España",
-    "texto": "El temporal de lluvia ha provocado este domingo en Navarra caídas de árboles, desprendimientos y alrededor de una docena de incidencias en las carreteras, según OKDiario Navarra.",
-    "url": "https://navarra.okdiario.com/navarra/sucesos/temporal-lluvia-golpea-navarra-arboles-caidos-desprendimientos-docena-incidencias-domingo/20261220174350671837.html"
-  },
-  {
-    "pais": "España",
-    "texto": "La Guardia Civil ha detenido en Valladolid a dos hombres de 32 y 36 años como presuntos responsables de la muerte de un vecino en el incendio de una chabola en Sant Josep de sa Talaia (Ibiza) en septiembre, según Faro de Vigo.",
-    "url": "https://www.farodevigo.es/sucesos/2026/12/20/detenidos-valladolid-hombres-buscados-muerte-137685627.html"
+    "texto": "La agrupación del PSOE de Puerto Real (Cádiz) ha aprobado con el 91 % de los votos pedir a Ferraz un expediente disciplinario contra Felipe González por anunciar su voto en blanco, según Puerto Real Hoy.",
+    "url": "https://www.puertorealhoy.es/el-psoe-de-puerto-real-avala-con-un-91-de-los-votos-pedir-un-expediente-disciplinario-a-felipe-gonzalez/"
   },
   {
     "pais": "España",
@@ -26,7 +21,12 @@
   },
   {
     "pais": "España",
-    "texto": "La Policía Nacional ha detenido en Vigo a un hombre por presuntamente herir con un arma blanca a un compañero de trabajo en un restaurante del centro; el herido está fuera de peligro, según Galiciapress.",
-    "url": "https://www.galiciapress.es/articulo/vigo/2026-12-20/6139423-detienen-hombre-herir-otro-vigo"
+    "texto": "Un motorista ha muerto este domingo en un accidente con cuatro turismos implicados en la C-32 a su paso por Castelldefels (Barcelona); los Mossos investigan las causas, según Catalunya Press.",
+    "url": "https://www.catalunyapress.es/articulo/sucesos/2026-12-20/6139512-muere-motorista-accidente-c-32"
+  },
+  {
+    "pais": "España",
+    "texto": "La borrasca Diane ha causado unas 500 incidencias en Galicia hasta el final de la alerta naranja por fuertes vientos en tierra, según Europa Press.",
+    "url": "https://www.europapress.es/galicia/noticia-borrasca-diane-provoca-500-incidencias-galicia-final-alerta-naranja-tierra-fuertes-vientos-20261220143321.html"
   }
 ]
