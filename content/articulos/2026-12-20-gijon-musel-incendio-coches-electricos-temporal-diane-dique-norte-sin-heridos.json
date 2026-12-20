@@ -1,0 +1,58 @@
+{
+  "slug": "gijon-musel-incendio-coches-electricos-temporal-diane-dique-norte-sin-heridos",
+  "section": "sucesos.html",
+  "kicker": "Sucesos · Asturias",
+  "datetime": "2026-12-20T11:46:00+01:00",
+  "title": "El temporal provoca un incendio que daña a cientos de coches eléctricos en el puerto de Gijón",
+  "dek": "El oleaje rompió parte del dique norte de El Musel y alcanzó la explanada donde esperaban unos 4.400 vehículos recién desembarcados. El fuego, declarado de madrugada, está controlado y no hay heridos; la Autoridad Portuaria cifra en unos 320 los coches afectados.",
+  "summary": "Un incendio originado por el temporal marítimo en la ampliación del puerto de El Musel, en Gijón, dañó a unos 320 coches eléctricos; no hubo heridos y el fuego está controlado.",
+  "figure": "",
+  "foto": "bomberos",
+  "foto_pie": "Un camión de bomberos (imagen de archivo, no corresponde a este incendio)",
+  "facts": [
+    {
+      "etiqueta": "Coches afectados",
+      "valor": "Unos 320",
+      "nota": "255 por el fuego y unos 70 por golpes, según la Autoridad Portuaria (EFE)"
+    },
+    {
+      "etiqueta": "Vehículos en la explanada",
+      "valor": "4.400",
+      "nota": "Desembarcados el miércoles"
+    },
+    {
+      "etiqueta": "Aviso al 112",
+      "valor": "3.50",
+      "nota": "Madrugada del domingo"
+    },
+    {
+      "etiqueta": "Heridos",
+      "valor": "0",
+      "nota": "Sin daños personales"
+    }
+  ],
+  "side": [
+    "El oleaje arrancó unos 60 metros del espaldón de hormigón del dique norte.",
+    "El Principado activó y después desactivó su plan de emergencias al quedar el fuego sin llama.",
+    "La costa asturiana sigue en aviso rojo por olas de hasta 12 metros hasta las 16.00."
+  ],
+  "body": "<p>El temporal marítimo asociado a la borrasca Diane provocó en la madrugada de este domingo un incendio en la ampliación del puerto de El Musel, en Gijón, que ha afectado a varios cientos de coches eléctricos almacenados en la explanada a la espera de ser distribuidos por Europa. No hubo heridos y el fuego está controlado desde primera hora de la mañana, según el Servicio de Emergencias del Principado de Asturias (SEPA).</p>\n<p>De acuerdo con la Autoridad Portuaria, citada por EFE, unos 320 vehículos resultaron dañados: alrededor de 255 por las llamas y unos 70 porque el agua los desplazó y chocaron entre sí. Las primeras estimaciones recogidas por La Nueva España hablaban de unos 250 coches alcanzados por el fuego y de otro centenar con daños, cifras que siguen pendientes de un balance definitivo.</p>\n<!--ANUNCIO-->\n<h2>El mar rebasó el dique</h2>\n<p>Según la información facilitada por el puerto, el oleaje dañó el dique norte y arrancó unos 60 metros del espaldón de hormigón que protege la explanada. Por ese hueco las olas sobrepasaron la estructura y arrastraron material sobre los vehículos estacionados en el muelle Romualdo Alvargonzález. El aviso llegó al centro de coordinación del 112 a las 3.50, según EFE.</p>\n<p>En la zona había unos 4.400 coches de la marca BYD que habían llegado el miércoles en un buque procedente del puerto chino de Taicang, según La Nueva España. Era la segunda llegada de vehículos de fabricación china al puerto gijonés en pocos días.</p>\n<h2>Operativo de emergencia</h2>\n<p>En la extinción trabajaron los bomberos de Gijón y personal del propio puerto, con el apoyo de Bomberos de Asturias; agentes de la Policía Nacional cortaron los accesos. Uno de los problemas del operativo fue el humo tóxico que desprendían los vehículos al arder, según las fuentes consultadas por el diario asturiano.</p>\n<p>Ante la evolución del fuego, el consejero de Movilidad, Medio Ambiente y Gestión de Emergencias, Alejandro Calvo, elevó el Plan Territorial de Emergencias del Principado (Platerpa) a fase de emergencia en situación 1 para Gijón y se constituyó un centro de coordinación en La Morgal. El plan se desactivó a las 8.14, una vez que el incendio quedó «sin llama», según el SEPA. La alcaldesa de Gijón, Carmen Moriyón, activó a su vez a las 6.47 el plan de emergencias municipal en nivel 1, que se mantiene hasta que la Alcaldía decida lo contrario. Los bomberos seguían en el lugar a media mañana.</p>\n<h2>Claves para entenderlo</h2>\n<ul>\n<li><strong>El temporal.</strong> La borrasca Diane mantiene este domingo el aviso rojo de la Aemet por fenómenos costeros en todo el litoral asturiano, con olas de hasta 12 metros, hasta las 16.00; después pasa a naranja, con olas de hasta ocho metros. El temporal afecta también a otras zonas del Cantábrico y del noroeste peninsular.</li>\n<li><strong>A quién afecta.</strong> Los vehículos dañados formaban parte de un cargamento destinado a distintos puntos de Europa, gestionado por el Grupo Suardíaz, según La Nueva España. Además de las pérdidas materiales, el daño en el dique norte afecta a la protección de la ampliación portuaria frente a nuevos temporales.</li>\n<li><strong>Qué falta por saber.</strong> No hay todavía un balance oficial cerrado del número de vehículos perdidos ni del coste de los daños, ni una explicación detallada de cómo se originó el fuego. Las autoridades portuarias y de emergencias deberán evaluar también el estado del dique.</li>\n</ul>",
+  "src": [
+    {
+      "titulo": "EFE (vía Infobae): balance de la Autoridad Portuaria y daños en el dique norte",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/20/el-temporal-maritimo-causa-danos-en-mas-de-300-coches-electricos-en-el-puerto-de-gijon/"
+    },
+    {
+      "titulo": "EFE (vía Infobae): aviso al 112, operativo y desactivación del Platerpa",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/20/controlan-un-incendio-en-el-puerto-de-gijon-por-el-temporal-que-afecto-a-coches-electricos/"
+    },
+    {
+      "titulo": "El Correo Gallego / La Nueva España: lugar exacto, origen de los vehículos y planes de emergencia",
+      "url": "https://www.elcorreogallego.es/sucesos/2026/12/20/cientos-coches-electricos-arden-puerto-137681847.html"
+    },
+    {
+      "titulo": "Telecinco: directo sobre la borrasca Diane",
+      "url": "https://telecinco.es/noticias/tiempo/20261219/ultima-hora-borrasca-diane-directo-alertas-temporal-precipitaciones-viento_18_021011197.html"
+    }
+  ]
+}
