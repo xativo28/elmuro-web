@@ -3,9 +3,9 @@
   "section": "sucesos.html",
   "kicker": "Sucesos · Alicante",
   "datetime": "2026-12-21T17:47:00+01:00",
-  "title": "El expresidente valenciano Carlos Mazón sufre una agresión en Alicante y los partidos la condenan",
-  "dek": "Un joven lo insultó y lo golpeó en la calle General Lacy antes de huir. Las lesiones son leves, según la Policía Nacional, que investiga los hechos y no había practicado detenciones a media tarde.",
-  "summary": "Carlos Mazón fue insultado y golpeado este lunes en el centro de Alicante; sufre lesiones leves, ha presentado denuncia y la Policía busca al agresor.",
+  "title": "Detenido un joven de 22 años tras entregarse como presunto autor de la agresión a Carlos Mazón en Alicante",
+  "dek": "El joven acudió a la Comisaría de Distrito Centro unas siete horas después de los hechos y reconoció haber golpeado al expresidente valenciano. Pasará a disposición judicial este martes. Mazón sufrió contusiones leves y ya ha recibido el alta.",
+  "summary": "Un joven de 22 años se entrega y reconoce haber golpeado a Carlos Mazón en el centro de Alicante; pasará este martes a disposición judicial.",
   "figure": "",
   "foto": "policia-nacional",
   "foto_pie": "Un vehículo de la Policía Nacional, que investiga la agresión (imagen de archivo, no corresponde a este suceso)",
@@ -13,26 +13,52 @@
     {
       "etiqueta": "Lesiones",
       "valor": "Leves",
-      "nota": "Hematomas, según la Policía y RTVE"
+      "nota": "Contusiones en la cabeza; ya tiene el alta"
     },
     {
       "etiqueta": "Detenidos",
-      "valor": "Ninguno",
-      "nota": "A media tarde del lunes"
+      "valor": "1",
+      "nota": "Se entregó hacia las 20.15 del lunes"
     },
     {
-      "etiqueta": "Lugar",
-      "valor": "Alicante",
-      "nota": "Calle General Lacy, en el centro"
+      "etiqueta": "Edad del detenido",
+      "valor": "22 años",
+      "nota": "Según la Policía Nacional"
+    },
+    {
+      "etiqueta": "Juzgado",
+      "valor": "Martes",
+      "nota": "Pasará a disposición judicial a primera hora"
     }
   ],
   "side": [
-    "El presunto agresor, un joven de unos 25 años, huyó corriendo tras golpear a Mazón.",
-    "Mazón fue atendido en un centro hospitalario y ha denunciado los hechos en comisaría.",
-    "PP, PSPV-PSOE y Compromís condenan la agresión; Vox afirma que nada justifica la violencia."
+    "El presunto agresor se presentó en comisaría «fruto de la presión policial», según la Policía Nacional.",
+    "Ha reconocido los golpes; los motivos no se han confirmado oficialmente.",
+    "Mazón recibió el alta tras ser atendido de contusiones leves.",
+    "PP, PSPV-PSOE, Compromís y Vox condenaron la agresión."
   ],
-  "body": "<p>El expresidente de la Generalitat Valenciana Carlos Mazón ha sido víctima este lunes de una agresión en el centro de Alicante. Un joven se le acercó en la calle General Lacy, lo insultó y lo golpeó varias veces antes de marcharse corriendo, según fuentes de la Policía Nacional citadas por Europa Press y la información de RTVE.</p>\n<p>Las lesiones son leves. Mazón fue trasladado a un centro hospitalario para que le trataran los hematomas y ha presentado una denuncia en la Comisaría de Distrito Centro. La Policía investiga lo ocurrido y, según las informaciones publicadas a media tarde, no se habían producido detenciones.</p>\n<!--ANUNCIO-->\n<h2>Qué se sabe de la agresión</h2>\n<p>Los hechos ocurrieron en torno al mediodía. La descripción que maneja la Policía es la de un varón de unos 25 años. 20minutos eleva a cuatro los puñetazos recibidos en la cabeza, un detalle que la versión policial difundida por Europa Press no concreta.</p>\n<p>Tampoco se ha informado oficialmente de la identidad del agresor ni de los motivos del ataque. Algunos dirigentes lo han relacionado con el clima político, pero la investigación no ha confirmado por ahora ninguna motivación.</p>\n<h2>Las reacciones de los partidos</h2>\n<p>El presidente de la Generalitat y líder del PP valenciano, Juanfran Pérez Llorca, trasladó su apoyo a Mazón y afirmó que «ninguna circunstancia justifica la violencia». Su partido condenó el ataque y lo atribuyó al «odio y la violencia sembrados por la izquierda». En la misma línea, la portavoz del PP en el Congreso, Ester Muñoz, lo vinculó con los «discursos de odio». El alcalde de Alicante, Luis Barcala, también popular, calificó estos comportamientos de intolerables en democracia.</p>\n<p>El PSPV-PSOE condenó «rotundamente» la agresión y sostuvo que ninguna discrepancia política ampara la violencia. Su secretaria general y ministra de Ciencia en funciones, Diana Morant, pidió que el respeto y la convivencia estén por encima de las diferencias. La dirigente socialista Pilar Bernabé añadió que la violencia no tiene cabida, venga de quien venga y se dirija contra quien se dirija.</p>\n<p>Desde Compromís, su portavoz en Les Corts, Joan Baldoví, escribió que «la violencia no es el camino». El diputado Alberto Ibáñez pidió justicia y reparación por la gestión de la dana, pero «nunca violencia». El portavoz de Vox en la Cámara valenciana, José María Llanos, señaló que nada justifica la violencia y aprovechó para cargar contra la izquierda y contra Pedro Sánchez.</p>\n<h2>Claves para entenderlo</h2>\n<ul>\n<li><strong>Quién es:</strong> Mazón, del PP, presidió la Generalitat desde julio de 2023. Anunció su dimisión el 3 de noviembre de 2025, un año después de la dana del 29 de octubre de 2024, y le sucedió Pérez Llorca.</li>\n<li><strong>Por qué es una figura discutida:</strong> su gestión de aquella emergencia, que dejó más de 200 muertos, motivó protestas de víctimas y familiares, que reclaman responsabilidades.</li>\n<li><strong>Su situación judicial:</strong> no está imputado. El Tribunal Superior de Justicia de la Comunitat Valenciana rechazó en marzo de 2026 investigarlo, al no ver que incumpliera deberes jurídicos específicos. La causa sigue en un juzgado de Catarroja, con la exconsellera Salomé Pradas y el ex secretario autonómico Emilio Argüeso como investigados. El Español situaba en octubre el límite de la instrucción en abril de 2027.</li>\n<li><strong>Qué pasa ahora:</strong> la Policía Nacional debe identificar y localizar al agresor. La denuncia, junto con los partes médicos, servirá de base para las actuaciones. La calificación de los hechos dependerá del alcance de las lesiones y corresponderá a la autoridad judicial.</li>\n</ul>",
+  "body": "<p>Un joven de 22 años se ha entregado este lunes por la tarde en la Comisaría de Distrito Centro de Alicante y ha reconocido ser el autor de la agresión sufrida horas antes por el expresidente de la Generalitat Valenciana Carlos Mazón. Según la Policía Nacional, citada por EFE, se presentó hacia las 20.15 «fruto de la presión policial» y quedó detenido. Pasará la noche en los calabozos y está previsto que comparezca ante el juez a primera hora de este martes.</p>\n<p>Mazón, del PP, fue golpeado en la cabeza en torno a las 13.00 en la calle General Lacy, en pleno centro de la ciudad. Fue atendido de contusiones leves y ya ha recibido el alta médica, según 20minutos. La Policía no ha informado oficialmente de los motivos del ataque.</p>\n<!--ANUNCIO-->\n<h2>Cómo se produjo la agresión y la entrega</h2>\n<p>Según el relato policial difundido por EFE, el agresor abordó a Mazón por detrás y, cuando este se giró, empezó a golpearlo mientras lo insultaba, hasta que cayó al suelo. Después se marchó y permaneció en paradero desconocido unas siete horas. El expresidente iba acompañado de otra persona; el diario Información precisa que era una periodista y que salían de una librería.</p>\n<p>Ese mismo periódico explica que la acompañante siguió al joven y le hizo una fotografía con el móvil, que Mazón aportó al presentar la denuncia y que se convirtió en una de las principales pistas de la investigación. Información añade que la Policía tomó declaración a una veintena de testigos y que el detenido, al ser fotografiado, aludió a que la casa de su abuela se había inundado en la dana de 2024. Ninguna fuente oficial ha confirmado por ahora esa motivación.</p>\n<p>Como el resto de expresidentes, Mazón tiene derecho a escolta, pero no la llevaba en ese momento. Según fuentes de su entorno citadas por Información, solo la utiliza cuando se desplaza a la provincia de Valencia.</p>\n<h2>Las reacciones de los partidos</h2>\n<p>La agresión fue condenada a lo largo del día por todo el arco político. El presidente de la Generalitat, Juanfran Pérez Llorca, afirmó que «ninguna circunstancia justifica la violencia». El PP la atribuyó al «odio» sembrado por la izquierda, y su portavoz en el Congreso, Ester Muñoz, la vinculó con los «discursos de odio». El secretario general del PP, Miguel Tellado, trasladó su solidaridad a Mazón por la «terrible agresión», según Europa Press.</p>\n<p>El PSPV-PSOE la condenó «rotundamente» y su líder, la ministra en funciones Diana Morant, pidió que el respeto esté por encima de las diferencias. Desde Compromís, Joan Baldoví escribió que «la violencia no es el camino», y el portavoz de Vox en Les Corts, José María Llanos, sostuvo que nada justifica la violencia, a la vez que criticó a la izquierda y a Pedro Sánchez.</p>\n<h2>Claves para entenderlo</h2>\n<ul>\n<li><strong>Qué pasa ahora:</strong> el detenido pasará este martes a disposición del juzgado de guardia de Alicante, que decidirá su situación procesal. La calificación penal de los hechos dependerá del alcance de las lesiones acreditado en los partes médicos y corresponde a la autoridad judicial. Hasta que haya sentencia firme, rige la presunción de inocencia.</li>\n<li><strong>Quién es Mazón:</strong> presidió la Generalitat desde julio de 2023. Anunció su dimisión el 3 de noviembre de 2025, un año después de la dana del 29 de octubre de 2024, y le sucedió Pérez Llorca.</li>\n<li><strong>Por qué es una figura discutida:</strong> su gestión de aquella emergencia, que causó más de 200 muertos, ha motivado protestas de víctimas y familiares que reclaman responsabilidades.</li>\n<li><strong>Su situación judicial:</strong> no está imputado. El Tribunal Superior de Justicia de la Comunitat Valenciana rechazó en marzo de 2026 investigarlo. La causa sigue en un juzgado de Catarroja, con la exconsellera Salomé Pradas y el ex secretario autonómico Emilio Argüeso como investigados.</li>\n</ul>",
   "src": [
+    {
+      "titulo": "EFE (vía Infobae): entrega del joven, hora y paso a disposición judicial",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/21/se-entrega-a-la-policia-el-agresor-de-carlos-mazon-un-joven-de-22-anos/"
+    },
+    {
+      "titulo": "Información: la fotografía de la acompañante, testigos y escolta",
+      "url": "https://www.informacion.es/sucesos/sucesos-en-alicante/2026/12/21/joven-entrega-policia-agresion-mazon-alicante-137727813.html"
+    },
+    {
+      "titulo": "20minutos: entrega del detenido y alta médica de Mazón",
+      "url": "https://www.20minutos.es/comunidad-valenciana/joven-22-anos-que-agredio-carlos-mazon-se-entrega-una-comisaria-alicante_7076435_0.html"
+    },
+    {
+      "titulo": "Europa Press: entrega del presunto autor en comisaría",
+      "url": "https://www.europapress.es/comunitat-valenciana/noticia-presunto-autor-agresion-mazon-entrega-comisaria-alicante-20261221213435.html"
+    },
+    {
+      "titulo": "Europa Press: solidaridad de Tellado con Mazón",
+      "url": "https://www.europapress.es/nacional/noticia-tellado-traslada-solidaridad-mazon-terrible-agresion-alicante-algunos-muro-sigue-pie-20261221192813.html"
+    },
     {
       "titulo": "Europa Press: versión policial, denuncia y reacciones de los partidos",
       "url": "https://www.europapress.es/comunitat-valenciana/noticia-carlos-mazon-agredido-centro-alicante-20261221151242.html"
@@ -57,5 +83,6 @@
       "titulo": "El Español: situación de la causa judicial de la dana",
       "url": "https://www.elespanol.com/valencia/20261029/causa-judicial-dana-agil-lejos-acabar-sin-posibilidad-imputar-mazon-foco-emergencias/1003744437847_0.html"
     }
-  ]
+  ],
+  "updated": "2026-12-21T23:36:00+01:00"
 }
