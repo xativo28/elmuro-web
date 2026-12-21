@@ -357,7 +357,7 @@ for fn, (name, desc) in SECTIONS.items():
 
 # ---------- Páginas institucionales ----------
 OWNER = {"Tu nombre": "Javier Muro González", "Tu nombre o razón social": "Javier Muro González",
-         "Tu NIF": "79057242D", "tu correo de contacto": '<a href="mailto:marki1426g@gmail.com">marki1426g@gmail.com</a>',
+         "Tu NIF": "79057242D", "Tu domicilio": "Calle de la Dama d'Elx, 24", "tu correo de contacto": '<a href="mailto:marki1426g@gmail.com">marki1426g@gmail.com</a>',
          "Tu dirección": None}
 F = lambda t: OWNER[t] if OWNER.get(t) else f'<span class="fill">{t}</span>'
 
@@ -409,6 +409,7 @@ page("aviso-legal.html", f"Aviso legal | {SITE}", f"Aviso legal de {SITE}.", f""
 <ul>
 <li>Titular: {F("Tu nombre o razón social")}</li>
 <li>NIF/CIF: {F("Tu NIF")}</li>
+<li>Domicilio: {F("Tu domicilio")}</li>
 <li>Correo electrónico: {F("tu correo de contacto")}</li>
 </ul>
 <h2>Propiedad intelectual</h2>
