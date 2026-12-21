@@ -1,0 +1,61 @@
+{
+  "slug": "dgt-incidente-ciberseguridad-midgt-sede-electronica-limitaciones-carne-digital",
+  "section": "sucesos.html",
+  "kicker": "Sucesos · Ciberseguridad",
+  "datetime": "2026-12-21T17:47:00+01:00",
+  "title": "La DGT limita el acceso a miDGT y a su sede electrónica por un incidente de ciberseguridad",
+  "dek": "Tráfico avisa de que las restricciones pueden durar varios días y no da fecha para la vuelta a la normalidad. Tampoco ha informado, por ahora, de si hay datos de ciudadanos comprometidos.",
+  "summary": "Tráfico restringe durante los próximos días el acceso a la aplicación miDGT y a los trámites en línea tras un incidente de ciberseguridad, sin aclarar si hay datos afectados.",
+  "figure": "",
+  "foto": "guardia-civil",
+  "foto_pie": "Un vehículo de la Guardia Civil, cuerpo que vigila el tráfico en las carreteras (imagen de archivo, sin relación directa con el incidente)",
+  "facts": [
+    {
+      "etiqueta": "Servicios afectados",
+      "valor": "miDGT y sede",
+      "nota": "Sobre todo, el acceso de los usuarios"
+    },
+    {
+      "etiqueta": "Duración",
+      "valor": "Varios días",
+      "nota": "Sin fecha de restablecimiento"
+    },
+    {
+      "etiqueta": "Datos comprometidos",
+      "valor": "Sin aclarar",
+      "nota": "La DGT no se ha pronunciado"
+    }
+  ],
+  "side": [
+    "La DGT habla de «medidas excepcionales» para proteger sus sistemas y la información de los ciudadanos.",
+    "Colabora con el Centro Criptológico Nacional y con el centro de ciberseguridad de la Administración.",
+    "Conviene llevar el carné físico: consultar o verificar documentos en miDGT requiere conexión."
+  ],
+  "body": "<p>La Dirección General de Tráfico (DGT) ha comunicado este lunes un incidente de ciberseguridad que limitará algunos de sus servicios durante los próximos días. Las restricciones afectan sobre todo al acceso de los usuarios a la aplicación miDGT y a la sede electrónica, según fuentes de Tráfico citadas por EFE.</p>\n<p>El organismo no ha explicado qué tipo de ataque ha sufrido, cuándo empezó ni quién puede estar detrás. Tampoco ha aclarado si se ha accedido a datos personales. En su comunicado se limita a señalar que las medidas buscan garantizar la seguridad de los sistemas y proteger la información de la ciudadanía.</p>\n<!--ANUNCIO-->\n<h2>Una vuelta por fases y sin fecha</h2>\n<p>La DGT asegura que trabaja con el Centro Criptológico Nacional (CCN) y con el Centro de Operaciones de Ciberseguridad de la Administración General del Estado (COCS), y que ha puesto la situación en conocimiento de las autoridades competentes. Los servicios se recuperarán de forma progresiva, a medida que se compruebe que pueden funcionar con seguridad.</p>\n<p>Tráfico define la protección de los ciudadanos y de sus datos como su «máxima prioridad» y pide comprensión por las molestias. No ha detallado qué ocurrirá con los trámites en curso.</p>\n<h2>Qué se hace en miDGT y en la sede</h2>\n<p>La aplicación permite llevar en el móvil el permiso de conducir y la documentación del vehículo, además de:</p>\n<ul>\n<li>Consultar los puntos y recibir avisos de caducidad del carné o de la ITV.</li>\n<li>Pagar multas e identificar al conductor de una infracción.</li>\n<li>Comprar tasas, pedir el informe de un vehículo o comunicar un cambio de domicilio.</li>\n</ul>\n<h2>Qué pueden hacer los conductores</h2>\n<p>El carné digital tiene la misma validez que el físico para circular por España. Sin embargo, la propia DGT recomienda llevar también los documentos físicos y advierte de que consultar los datos o verificar un documento en la aplicación exige conexión.</p>\n<p>El Reglamento General de Conductores obliga a llevar el permiso y a mostrarlo si lo pide un agente. Según explican el RACE y Motorpasión, no poder enseñarlo cuando los agentes sí comprueban que está en vigor suele tratarse como una infracción leve, con una multa de unos 10 euros y sin pérdida de puntos. La DGT no ha indicado si aplicará algún criterio especial mientras dure la incidencia.</p>\n<h2>Claves para entenderlo</h2>\n<ul>\n<li><strong>A quién afecta:</strong> a los conductores y titulares de vehículos que usan la aplicación o necesitan hacer gestiones por internet, en vísperas de los desplazamientos de Navidad.</li>\n<li><strong>Una sucesión de incidentes:</strong> en las últimas semanas han comunicado ataques o accesos no autorizados Redsys, Renfe, Aena, la Agencia Tributaria, Red.es y GLS. Europa Press precisa que no se ha acreditado una conexión directa entre todos ellos.</li>\n<li><strong>Precaución ante fraudes:</strong> el Instituto Nacional de Ciberseguridad (Incibe) aconseja desconfiar de los mensajes que pidan verificar datos o hacer pagos mediante enlaces, y entrar siempre directamente en las páginas y aplicaciones oficiales. El consejo vale también para supuestos avisos de multas.</li>\n<li><strong>Qué pasa ahora:</strong> queda por conocer el alcance del incidente. Si se confirmara una brecha de datos personales con riesgo para los afectados, la normativa europea obliga a notificarla a la autoridad de protección de datos en un plazo general de 72 horas desde que se conoce y, si el riesgo es alto, a informar también a los ciudadanos.</li>\n</ul>",
+  "src": [
+    {
+      "titulo": "Infobae (EFE): comunicado de la DGT y servicios afectados",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/21/la-dgt-interrumpe-temporalmente-sus-servicios-tras-un-incidente-de-ciberseguridad/"
+    },
+    {
+      "titulo": "20minutos (Europa Press): limitaciones y restablecimiento progresivo",
+      "url": "https://www.20minutos.es/nacional/dgt-sufre-un-ciberataque-que-podria-provocar-limitaciones-temporales-determinados-servicios-los-proximos-dias_7076309_0.html"
+    },
+    {
+      "titulo": "DGT: funciones y validez de la aplicación miDGT",
+      "url": "https://sede.dgt.gob.es/export/sites/dgt/es/appmidgt/index.html"
+    },
+    {
+      "titulo": "Europa Press: otros ciberataques recientes y consejos del Incibe",
+      "url": "https://www.europapress.es/economia/noticia-ciberataques-espana-empresas-organismos-sido-afectados-datos-filtrado-protegerse-20261221132117.html"
+    },
+    {
+      "titulo": "RACE: obligación de acreditar el permiso de conducir",
+      "url": "https://www.race.es/es-obligatorio-llevar-carnet-conducir"
+    },
+    {
+      "titulo": "Motorpasión: qué dice la norma si miDGT no funciona",
+      "url": "https://www.motorpasion.com/revision/app-midgt-se-cuelga-no-hay-cobertura-para-ensenar-carnet-conducir-control-trafico-esto-que-dice-ley-cual-multa-no-tenerlo/amp"
+    }
+  ]
+}
