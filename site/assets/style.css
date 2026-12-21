@@ -117,3 +117,7 @@ footer a{padding:6px 0;display:inline-block}
 .lead .photo{margin:0}
 .card .thumb{display:block;margin-bottom:12px}
 .card .thumb img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:var(--paper)}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.related{margin-top:32px;padding-top:16px;border-top:1px solid var(--line)}
+.related h2{font-family:Archivo,system-ui,sans-serif;font-size:20px;margin:0 0 8px}
+.related ul{margin:0 0 8px;padding-left:18px}.related li{margin:6px 0}

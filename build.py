@@ -52,7 +52,8 @@ def page(path, title, desc, body, active=None, extra_head="", og_type="website",
 <meta name="twitter:image" content="{image}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap"></noscript>
 <link rel="stylesheet" href="{pre}assets/style.css">
 {extra_head}</head>
 <body>
@@ -126,7 +127,9 @@ def sources(items):
 
 SECTION_NAMES = {"politica.html": "Política", "protestas.html": "Protestas", "sucesos.html": "Sucesos", "internacional.html": "Internacional"}
 PUBLISHER = {"@type": "NewsMediaOrganization", "name": SITE, "url": f"{DOMAIN}/",
-             "logo": {"@type": "ImageObject", "url": f"{DOMAIN}/assets/logo.png", "width": 600, "height": 60}}
+             "logo": {"@type": "ImageObject", "url": f"{DOMAIN}/assets/logo.png", "width": 600, "height": 60},
+             "sameAs": ["https://x.com/ELMURONOTICIA"], "publishingPrinciples": f"{DOMAIN}/quienes-somos.html",
+             "inLanguage": "es-ES", "foundingDate": "2026-12-01"}
 
 # ---------- Imagen propia de cada noticia (titular sobre fondo de la marca) ----------
 def card_url(a):
@@ -173,7 +176,7 @@ def jsonld(a):
     sec = SECTION_NAMES.get(a["section"], "")
     art = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": a["title"][:110],
         "description": a["dek"], "datePublished": a["datetime"], "dateModified": a.get("updated", a["datetime"]),
-        "image": [card_url(a)], "articleSection": sec, "inLanguage": "es-ES",
+        "image": list(dict.fromkeys(([a["foto"]["url"]] if foto_ok(a) else []) + ([f'{DOMAIN}/assets/cards/{a["slug"]}.png'] if a.get("_card") else [f"{DOMAIN}/assets/og.png"]))), "articleSection": sec, "inLanguage": "es-ES",
         "isAccessibleForFree": True, "url": url, "mainEntityOfPage": {"@type": "WebPage", "@id": url},
         "author": {"@type": "Organization", "name": f"Redacción {SITE}", "url": f"{DOMAIN}/quienes-somos.html"},
         "publisher": PUBLISHER}
@@ -281,6 +284,10 @@ for a in A:
     facts = f'<dl class="facts">{facts}</dl>' if facts else ""
     side = "".join(f"<li>{s}</li>" for s in a.get("side", []))
     others = "".join(f'<li><a href="{o["slug"]}.html">{o["title"]}</a></li>' for o in A[:8] if o is not a)
+    secname = SECTION_NAMES.get(a["section"], "")
+    same = [o for o in A if o["section"] == a["section"] and o is not a][:5]
+    related = (f'<section class="related"><h2>Más de {secname}</h2><ul>' + "".join(f'<li><a href="{o["slug"]}.html">{o["title"]}</a></li>' for o in same) +
+               f'</ul><p><a href="../{a["section"]}">Todas las noticias de {secname}</a></p></section>') if same else ""
     body_html = a["body"].replace("<!--ANUNCIO-->", INART, 1).replace("<!--ANUNCIO-->", "")
     if INART not in body_html:
         parts = body_html.split("</p>", 2)
@@ -292,12 +299,12 @@ for a in A:
   <p class="kicker">{a["kicker"]}</p>
   <h1>{a["title"]}</h1>
   <p class="dek">{a["dek"]}</p>
-  <p class="meta">Redacción {SITE} · Publicado el {date_es(a["datetime"], True)}{" · Actualizado el " + date_es(upd, True) if upd != a["datetime"] else ""}</p>
+  <p class="meta">Redacción {SITE} · Publicado el <time datetime="{a["datetime"]}">{date_es(a["datetime"], True)}</time>{' · Actualizado el <time datetime="' + upd + '">' + date_es(upd, True) + '</time>' if upd != a["datetime"] else ""}</p>
   {figure(a)}
   {facts}
 </section>
 <div class="wrap grid">
-  <article>{body_html}{ad("inart", "auto")}{sources(a["src"])}</article>
+  <article>{body_html}{ad("inart", "auto")}{sources(a["src"])}{related}</article>
   <aside class="side">
     <div><h2>Lo esencial</h2><ul>{side}</ul></div>
     {ad("tall", "vertical", "Anuncio 300×600")}
@@ -319,6 +326,7 @@ briefs = "".join(f'<li><b>{b["pais"]}</b>{b["texto"]} <a class="meta" href="{b["
 more = "".join(f'<li><b>{a["kicker"]}</b><a href="noticias/{a["slug"]}.html">{a["title"]}</a></li>' for a in older)
 more_html = f'<section class="briefs" style="margin-top:32px"><h2>Más noticias</h2><ul>{more}</ul></section>' if more else ""
 home = f"""
+<h1 class="sr">{SITE}: noticias de España sobre política, protestas y sucesos</h1>
 <div class="wrap">{ad("wide", "horizontal", "Anuncio 728×90 / adaptable")}</div>
 <div class="wrap">
   <section class="lead">
@@ -337,8 +345,8 @@ home = f"""
   </div>
 </div>"""
 HOME_LD = '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": [
-    {"@type": "WebSite", "name": SITE, "url": f"{DOMAIN}/", "inLanguage": "es-ES"},
-    PUBLISHER | {"description":"Medio digital sobre la actualidad de España: política, protestas y sucesos."}]},
+    {"@type": "WebSite", "name": SITE, "alternateName": "El Muro Noticias", "url": f"{DOMAIN}/", "inLanguage": "es-ES", "publisher": {"@id": f"{DOMAIN}/#org"}},
+    PUBLISHER | {"@id": f"{DOMAIN}/#org", "description":"Medio digital sobre la actualidad de España: política, protestas y sucesos."}]},
     ensure_ascii=False) + "</script>\n"
 page("index.html", f"{SITE} | Noticias de España: política, protestas y sucesos",
      "Noticias de España: política, protestas y sucesos, explicadas con claridad y con sus fuentes.", home, "index.html", HOME_LD)
@@ -441,6 +449,9 @@ page("404.html", f"Página no encontrada | {SITE}", "La página que buscas no ex
 # ---------- Archivos técnicos ----------
 with open(os.path.join(OUT, "ads.txt"), "w") as f:
     f.write(f"google.com, {CONFIG['adsense_client'].replace('ca-pub', 'pub')}, DIRECT, f08c47fec0942fa0\n")
+INDEXNOW_KEY = "8f3c2a9e5d4b47c1a6e0f7b2c9d81e35"
+with open(os.path.join(OUT, f"{INDEXNOW_KEY}.txt"), "w") as f:
+    f.write(INDEXNOW_KEY)
 with open(os.path.join(OUT, "CNAME"), "w") as f:
     f.write("elmuronoticias.com\n")
 with open(os.path.join(OUT, "robots.txt"), "w") as f:
@@ -451,9 +462,11 @@ pages = [("", UPDATED)] + [(sec, max([art_mod(a) for a in A if a["section"] == s
         [(p, UPDATED) for p in ("quienes-somos.html", "contacto.html", "aviso-legal.html", "privacidad.html")] + \
         [(f'noticias/{a["slug"]}.html', art_mod(a)) for a in A]
 with open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8") as f:
-    f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
+    f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n')
+    IMG = {f'noticias/{a["slug"]}.html': a["foto"]["url"] for a in A if foto_ok(a)}
     for u, mod in pages:
-        f.write(f"  <url><loc>{DOMAIN}/{u}</loc><lastmod>{mod}</lastmod></url>\n")
+        im = f"<image:image><image:loc>{x(IMG[u])}</image:loc></image:image>" if u in IMG else ""
+        f.write(f"  <url><loc>{DOMAIN}/{u}</loc><lastmod>{mod}</lastmod>{im}</url>\n")
     f.write("</urlset>\n")
 # Sitemap de Google News: solo noticias de las últimas 48 horas
 now = datetime.now(timezone.utc)

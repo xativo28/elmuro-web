@@ -18,9 +18,23 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
       - id: deployment
         uses: actions/deploy-pages@v4
+      # Avisa a Bing, Yandex y otros buscadores (IndexNow) de las noticias nuevas o actualizadas.
+      - name: Avisar a los buscadores (IndexNow)
+        continue-on-error: true
+        run: |
+          sleep 30
+          KEY=8f3c2a9e5d4b47c1a6e0f7b2c9d81e35
+          URLS=$(git diff --name-only HEAD~1 HEAD -- content/articulos/ 2>/dev/null \
+            | while read f; do [ -f "$f" ] && python3 -c "import json,sys;print('https://elmuronoticias.com/noticias/'+json.load(open(sys.argv[1]))['slug']+'.html')" "$f"; done)
+          URLS=$(printf '%s\nhttps://elmuronoticias.com/\n' "$URLS" | sed '/^$/d' | sort -u)
+          JSON=$(python3 -c "import json,sys;print(json.dumps({'host':'elmuronoticias.com','key':'$KEY','keyLocation':'https://elmuronoticias.com/$KEY.txt','urlList':sys.stdin.read().split()}))" <<< "$URLS")
+          echo "$JSON"
+          curl -sS -o /dev/null -w "IndexNow: HTTP %{http_code}\n" -H "Content-Type: application/json; charset=utf-8" -d "$JSON" https://api.indexnow.org/indexnow
