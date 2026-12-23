@@ -1,13 +1,23 @@
 [
   {
     "pais": "España",
-    "texto": "La Fiscalía Europea ha pedido al Tribunal Supremo que designe un juez de garantías para investigar a un diputado electo de Vox por Cádiz en la causa sobre la contratación de asistentes del grupo del partido en la Eurocámara, según El País.",
-    "url": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html"
+    "texto": "Pedro Rollán (PP) ha sido reelegido presidente del Senado con 156 votos a favor en la sesión constitutiva de la Cámara Alta, según Canal Sur.",
+    "url": "https://www.canalsur.es/noticias/espana/pedro-rollan-reelegido-presidente-senado_1_1463696.html"
   },
   {
     "pais": "España",
-    "texto": "Juanma Moreno pide «máxima prudencia» y estar prevenidos ante posibles réplicas tras el terremoto de magnitud 4,7 con epicentro en Cacín (Granada), según Europa Press.",
-    "url": "https://www.europapress.es/andalucia/noticia-moreno-pide-maxima-prudencia-terremoto-magnitud-47-llama-estar-prevenidos-posibles-replicas-20261222205815.html"
+    "texto": "RTVE confirma que España no participará en Eurovisión 2027, por segundo año consecutivo, según Europa Press.",
+    "url": "https://www.europapress.es/chance/video-espana-fuera-eurovision-segundo-ano-consecutivo-decision-rtve-20261223135210.html"
+  },
+  {
+    "pais": "España",
+    "texto": "La Audiencia Nacional notifica este miércoles las penas a los seis condenados del caso Kitchen, entre ellos el exministro Jorge Fernández Díaz, cuyas defensas recurrirán, según EFE.",
+    "url": "https://rtvc.es/fernandez-diaz-francisco-martinez-recurriran-sentencias-caso-kitchen/"
+  },
+  {
+    "pais": "España",
+    "texto": "La Fiscalía Europea ha pedido al Tribunal Supremo que designe un juez de garantías para investigar a un diputado electo de Vox por Cádiz en la causa sobre la contratación de asistentes del grupo del partido en la Eurocámara, según El País.",
+    "url": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html"
   },
   {
     "pais": "España",
@@ -16,17 +26,7 @@
   },
   {
     "pais": "España",
-    "texto": "La Guardia Civil investiga el tiroteo en un local de copas de Rivas Vaciamadrid que dejó un joven muerto y dos heridos críticos el martes de madrugada; no hay detenidos, según Europa Press.",
-    "url": "https://www.eldiario.es/madrid/somos/rivas/muerto-heridos-graves-tiroteo-local-copas-rivas_1_13752612.html"
-  },
-  {
-    "pais": "España",
-    "texto": "La Audiencia Nacional cita este miércoles a los condenados del caso Kitchen, entre ellos el exministro Jorge Fernández Díaz, para notificarles la sentencia, que sus defensas han anunciado que recurrirán, según EFE.",
-    "url": "https://rtvc.es/fernandez-diaz-francisco-martinez-recurriran-sentencias-caso-kitchen/"
-  },
-  {
-    "pais": "España",
-    "texto": "La gasolina llega a Navidad en su precio más bajo desde enero, con la rebaja fiscal a los carburantes prorrogada hasta finales de enero, según EFE.",
-    "url": "https://www.infobae.com/espana/agencias/2026/12/22/temas-del-dia-de-efe-espana-del-miercoles-23-de-diciembre-de-2026/"
+    "texto": "La Guardia Civil detiene a cuatro personas e investiga a otras dos por vender cocaína, heroína y hachís en Baiona (Pontevedra), según el Diario de Pontevedra.",
+    "url": "https://www.diariodepontevedra.es/narcotrafico/desarticulada-red-venta-drogas-que-abastecia-comarca-val-minor/202612231347591482726.html"
   }
 ]
