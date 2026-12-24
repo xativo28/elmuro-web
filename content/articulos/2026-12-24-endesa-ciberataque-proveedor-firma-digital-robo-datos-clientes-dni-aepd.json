@@ -1,0 +1,59 @@
+{
+  "slug": "endesa-ciberataque-proveedor-firma-digital-robo-datos-clientes-dni-aepd",
+  "section": "sucesos.html",
+  "kicker": "Sucesos · Ciberataque",
+  "datetime": "2026-12-24T17:36:00+01:00",
+  "title": "Endesa confirma el robo de datos personales de clientes, incluido el DNI, en un ciberataque contra un proveedor",
+  "dek": "La eléctrica asegura que los datos bancarios no se han visto afectados y que sus propios sistemas no fueron atacados. Conoció la intrusión el 9 de diciembre, la ha comunicado a la Agencia Española de Protección de Datos y no ha precisado cuántos clientes están afectados.",
+  "summary": "Un ciberataque contra el proveedor que gestiona la firma digital de contratos de Endesa ha permitido robar nombres, teléfonos, correos y DNI de clientes; la compañía descarta que haya datos bancarios afectados.",
+  "figure": "",
+  "foto": "guardia-civil",
+  "foto_pie": "Agentes de la Guardia Civil (imagen de archivo, no corresponde a este caso)",
+  "facts": [
+    {
+      "etiqueta": "Detección",
+      "valor": "9 de diciembre",
+      "nota": "Fecha en la que Endesa tuvo conocimiento del ataque"
+    },
+    {
+      "etiqueta": "Datos robados",
+      "valor": "5 tipos",
+      "nota": "Nombre, apellidos, teléfono, correo electrónico y DNI"
+    },
+    {
+      "etiqueta": "Datos bancarios",
+      "valor": "No afectados",
+      "nota": "Según la compañía"
+    },
+    {
+      "etiqueta": "Clientes afectados",
+      "valor": "Sin precisar",
+      "nota": "Endesa no ha dado la cifra"
+    }
+  ],
+  "side": [
+    "El ataque afectó a un proveedor externo que gestiona la firma digital de contratos por correo electrónico y SMS.",
+    "Endesa ha desactivado ese servicio y lo está reconstruyendo sobre una infraestructura nueva.",
+    "La compañía pide desconfiar de llamadas, correos y SMS que soliciten contraseñas o códigos.",
+    "Es el segundo incidente de seguridad que Endesa reconoce este año."
+  ],
+  "body": "<p>Endesa ha informado este jueves de que un ciberataque dirigido contra uno de sus proveedores tecnológicos ha permitido a terceros acceder sin autorización a datos personales de sus clientes y llevárselos. Entre la información sustraída figuran nombres y apellidos, números de teléfono, direcciones de correo electrónico y números del DNI, según el comunicado de la compañía recogido por RTVE y Euronews.</p>\n<p>La eléctrica sostiene que la información bancaria no se ha visto comprometida y que el ataque no alcanzó su propia infraestructura informática. Endesa tuvo conocimiento de la intrusión el pasado 9 de diciembre y, según Zonamovilidad, empezó a avisar por correo electrónico a los clientes afectados el miércoles 23. La empresa no ha precisado cuántas personas están afectadas ni ha identificado al proveedor que sufrió el ataque.</p>\n<!--ANUNCIO-->\n<h2>Un servicio de firma digital de contratos</h2>\n<p>El incidente se produjo en los sistemas de una empresa externa encargada de gestionar la firma digital de contratos que Endesa envía a sus clientes por correo electrónico y por SMS. Según Zonamovilidad, los datos sustraídos corresponden a clientes de Endesa Energía y de Energía XXI, la comercializadora del grupo que opera en el mercado regulado.</p>\n<p>Como medida de seguridad, Endesa ha desactivado los servicios de firma digital afectados y afirma que está reconstruyéndolos por completo sobre una infraestructura nueva, con mecanismos reforzados de protección de los accesos. El resto de sus servicios funciona con normalidad, según la compañía. Endesa asegura que trabaja de forma coordinada con el proveedor para contener el ataque y evitar nuevos accesos, que ha notificado la brecha a la Agencia Española de Protección de Datos (AEPD), como exige la normativa, y que mantiene un seguimiento continuo de la situación.</p>\n<h2>Riesgo de fraudes y recomendaciones</h2>\n<p>La empresa afirma que, por ahora, no le consta que los datos robados se hayan usado de forma fraudulenta y considera baja la probabilidad de que el incidente cause daños a los afectados. Aun así, la combinación de nombre, teléfono, correo y DNI puede servir para campañas de <em>phishing</em> o de suplantación de identidad, en las que los delincuentes se hacen pasar por la compañía u otras entidades para resultar más creíbles. Endesa recomienda a sus clientes:</p>\n<ul>\n<li>Extremar las precauciones ante llamadas, correos electrónicos o SMS inesperados que digan proceder de la compañía.</li>\n<li>No facilitar contraseñas, códigos de verificación ni otros datos sensibles a través de comunicaciones cuya autenticidad no se haya comprobado.</li>\n<li>Comunicar cualquier sospecha de fraude a las Fuerzas y Cuerpos de Seguridad del Estado.</li>\n</ul>\n<p>Los clientes con dudas pueden escribir al delegado de protección de datos de Endesa en la dirección contactodpo@endesa.es, según RTVE.</p>\n<h2>Claves para entenderlo</h2>\n<ul>\n<li><strong>No es el primer incidente del año:</strong> según Zonamovilidad, Endesa ya reconoció a principios de 2026 un acceso no autorizado a su plataforma comercial que comprometió datos personales asociados a contratos de luz y gas y que, a diferencia del actual, pudo afectar también al IBAN de las cuentas bancarias vinculadas.</li>\n<li><strong>Una oleada de ataques en diciembre:</strong> el caso se suma a otros comunicados en las últimas semanas, como el robo de datos de usuarios de la web de Renfe y el incidente que desde el 22 de diciembre limita los servicios electrónicos de la DGT, que ha ampliado los plazos de sus trámites. Euronews recuerda que un proveedor de IKEA también sufrió una brecha con datos de clientes.</li>\n<li><strong>El papel del proveedor:</strong> el ataque no entró por los sistemas de la eléctrica, sino por los de una empresa subcontratada. Las compañías que encargan a terceros el tratamiento de datos siguen siendo responsables de protegerlos ante la AEPD.</li>\n<li><strong>Qué puede pasar ahora:</strong> la AEPD, que ya tiene la notificación, puede abrir actuaciones de investigación para comprobar cómo se produjo la brecha y si se aplicaron las medidas de seguridad exigibles. Queda pendiente que Endesa concrete el número de clientes afectados.</li>\n</ul>",
+  "src": [
+    {
+      "titulo": "RTVE: Endesa alerta del robo de datos personales de sus clientes tras un ciberataque a un proveedor",
+      "url": "https://www.rtve.es/noticias/20261224/endesa-robo-datos-personales-clientes-ciberataque/17373981.shtml"
+    },
+    {
+      "titulo": "Euronews: Endesa confirma el robo de datos personales de clientes tras un ciberataque a un proveedor",
+      "url": "https://es.euronews.com/2026/12/24/endesa-confirma-el-robo-de-datos-personales-de-clientes-tras-un-ciberataque-a-un-proveedor"
+    },
+    {
+      "titulo": "Zonamovilidad: comercializadoras afectadas, aviso a clientes y brecha anterior de 2026",
+      "url": "https://www.zonamovilidad.es/endesa-sufre-nueva-filtracion-datos-clientes-tras-ciberataque-proveedor"
+    },
+    {
+      "titulo": "RTVE: la DGT amplía los plazos de sus trámites tras el ciberataque",
+      "url": "https://www.rtve.es/noticias/20261224/dgt-amplia-plazos-tramites-telematicos-tras-ciberataque/17373605.shtml"
+    }
+  ]
+}
