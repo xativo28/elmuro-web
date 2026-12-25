@@ -1,0 +1,58 @@
+{
+  "slug": "mossos-detienen-joven-23-anos-muerte-hombre-pelea-cal-font-igualada-navidad",
+  "section": "sucesos.html",
+  "kicker": "Sucesos · Igualada",
+  "datetime": "2026-12-25T14:46:00+01:00",
+  "title": "Detenido un joven de 23 años por la muerte de un hombre en una pelea en el centro de Igualada la mañana de Navidad",
+  "dek": "Los Mossos d'Esquadra arrestaron al presunto autor en el mismo lugar de los hechos, en Cal Font. La División de Investigación Criminal trata de esclarecer qué ocurrió.",
+  "summary": "Un hombre muere en una pelea en Igualada (Barcelona) y los Mossos detienen a un joven de 23 años como presunto autor.",
+  "figure": "",
+  "foto": "mossos",
+  "foto_pie": "Un coche de los Mossos d'Esquadra (imagen de archivo, no corresponde a este suceso)",
+  "facts": [
+    {
+      "etiqueta": "Hora del aviso",
+      "valor": "07.25",
+      "nota": "Viernes 25 de diciembre"
+    },
+    {
+      "etiqueta": "Detenido",
+      "valor": "1",
+      "nota": "Un joven de 23 años, presunto autor"
+    },
+    {
+      "etiqueta": "Plazo para pasar a disposición judicial",
+      "valor": "72 horas",
+      "nota": "Máximo legal de la detención"
+    }
+  ],
+  "side": [
+    "La pelea se produjo en Cal Font, uno de los puntos más céntricos de Igualada.",
+    "La víctima, cuya identidad no se ha difundido, murió por las heridas pese a la llegada del SEM.",
+    "El Ayuntamiento condena los hechos y reitera su «tolerancia cero» con la violencia.",
+    "Se desconocen el móvil y si los implicados se conocían."
+  ],
+  "body": "<p>Los Mossos d'Esquadra han detenido a un joven de 23 años como presunto autor de la muerte de un hombre durante una pelea registrada a primera hora de la mañana de este viernes, día de Navidad, en el centro de Igualada (Barcelona), según han informado la policía catalana y la agencia EFE.</p>\n<p>El aviso llegó a los servicios de emergencia hacia las 07.25 horas. Varios testigos alertaron de una discusión en la vía pública en Cal Font, uno de los espacios más céntricos de la capital de l'Anoia. Hasta allí se desplazaron varias patrullas y efectivos del Sistema d'Emergències Mèdiques (SEM), que no pudieron salvar la vida de la víctima, un hombre cuya identidad no ha trascendido. Según los medios locales, presentaba varias heridas causadas por un arma blanca.</p>\n<!--ANUNCIO-->\n<h2>La investigación</h2>\n<p>Los agentes detuvieron en el mismo lugar al presunto autor. La División de Investigación Criminal (DIC) de los Mossos se ha hecho cargo del caso para reconstruir lo sucedido, en colaboración con la Policía Local de Igualada, que intervino desde el primer momento.</p>\n<p>Por ahora no se ha informado del móvil de la agresión, de si víctima y detenido se conocían ni de si hubo más personas implicadas en la pelea. Tampoco consta que haya otros detenidos o investigados. La policía mantiene la investigación abierta y trasladará sus diligencias al juzgado competente, que dirigirá la instrucción.</p>\n<h2>Reacciones</h2>\n<p>El Ayuntamiento de Igualada ha expresado su condena «profunda» por una pelea entre jóvenes que ha acabado con la muerte de una persona y ha reiterado su política de «tolerancia cero» frente a la violencia, según recoge el diario local La Ciutat. Las autoridades no han ofrecido por el momento más valoraciones sobre el caso.</p>\n<p>El suceso se suma a otros episodios violentos registrados en España durante estas fiestas. En la madrugada de Navidad, un hombre resultó herido de bala en una pelea multitudinaria en la barriada sevillana de Padre Pío-Palmete, y en Nochebuena murió un hombre apuñalado en el Polígono Sur de Sevilla tras intentar mediar en una discusión.</p>\n<h2>Qué pasa ahora</h2>\n<ul>\n<li><strong>Paso a disposición judicial.</strong> La ley establece que una persona detenida debe quedar en libertad o ser puesta a disposición del juez en un plazo máximo de 72 horas. El juzgado decidirá entonces si decreta prisión provisional u otras medidas cautelares, y lo hará tras escuchar a la Fiscalía y a la defensa.</li>\n<li><strong>Presunción de inocencia.</strong> El joven está detenido como presunto autor, pero no ha sido juzgado ni condenado. Será la instrucción judicial la que determine su posible responsabilidad y la calificación de los hechos.</li>\n<li><strong>Diligencias.</strong> Como es habitual en las muertes violentas, la autoridad judicial ordenará la autopsia, mientras los investigadores toman declaración a los testigos que alertaron a los servicios de emergencia para reconstruir la secuencia de la pelea.</li>\n<li><strong>Quién investiga.</strong> En Cataluña, los Mossos d'Esquadra son la policía integral y asumen la investigación de los homicidios a través de sus unidades de investigación criminal.</li>\n</ul>",
+  "src": [
+    {
+      "titulo": "Infobae (EFE): los Mossos detienen a un hombre por la muerte de otro en Igualada",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/25/los-mossos-detienen-a-un-hombre-por-la-muerte-de-otro-en-una-pelea-en-igualada-barcelona/"
+    },
+    {
+      "titulo": "Crónica Global: hora del aviso, lugar e investigación de la DIC",
+      "url": "https://cronicaglobal.elespanol.com/vida/20261225/mossos-detienen-joven-muerte-hombre-pelea-igualada/1003742823455_0.html"
+    },
+    {
+      "titulo": "La Ciutat: reacción del Ayuntamiento de Igualada y colaboración de la Policía Local",
+      "url": "https://laciutat.cat/es/laciutat-de-catalunya-central/pelea-manana-navidad-acaba-con-hombre-muerto-joven-23-anos-detenido-en-igualada_908679_102.html"
+    },
+    {
+      "titulo": "El Caso: investigación abierta por los Mossos",
+      "url": "https://elcaso.elnacional.cat/es/noticias/crimen-madrugada-navidad-en-igualada-detenido-por-matar-joven-punalada-en-medio-c_1745154102.html"
+    },
+    {
+      "titulo": "Moncloa.com: testigos, SEM y próximos pasos judiciales",
+      "url": "https://www.moncloa.com/2026/12/25/detenido-crimen-igualada-pelea-navidad-3493591"
+    }
+  ]
+}
