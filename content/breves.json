@@ -11,16 +11,6 @@
   },
   {
     "pais": "España",
-    "texto": "Una persona muere en el incendio de una vivienda en Peal de Becerro (Jaén) y otras tres resultan heridas en otro fuego en Almería durante la Nochevieja.",
-    "url": "https://www.diariodeibiza.es/sucesos/2027/01/01/muerto-tres-heridos-incendios-graves-137974363.html"
-  },
-  {
-    "pais": "España",
-    "texto": "Un hombre resulta herido por arma blanca en Santa Eulària des Riu (Ibiza) en un intento de robarle el móvil durante la Nochevieja, según Diario de Ibiza.",
-    "url": "https://www.diariodeibiza.es/ibiza/2027/01/01/nochevieja-tragica-santa-eularia-fq-137970423.html"
-  },
-  {
-    "pais": "España",
     "texto": "China rebaja desde hoy del 10 % al 5 % el arancel a la importación de aceite de oliva, una medida que beneficia especialmente a España, informa EFE.",
     "url": "https://es-us.noticias.yahoo.com/aceite-oliva-espa%C3%B1a-especial-beneficia-084035851.html"
   },
@@ -28,5 +18,15 @@
     "pais": "España",
     "texto": "Vera, nacida en Madrid pasada la medianoche, es la primera bebé española de 2027, según El Mundo.",
     "url": "https://www.elmundo.es/espana/2027/01/01/6b378c48e85ece4d1e8b4570.html"
+  },
+  {
+    "pais": "España",
+    "texto": "La Aemet mantiene el aviso naranja por olas de hasta ocho metros en las costas de Galicia, Asturias, Cantabria y el País Vasco por la borrasca Eric, con avisos amarillos por nieve y viento en otras seis comunidades, informa EDATV.",
+    "url": "https://edatv.news/actualidad/2027-arranca-diez-comunidades-alerta-nieve-viento-oleaje-aviso-naranja-galicia-cantabrico"
+  },
+  {
+    "pais": "España",
+    "texto": "España superó a mediados de diciembre las 53.000 llegadas irregulares en 2026, un 47,8 % más que el año anterior, y Baleares rebasó por primera vez los 8.000 migrantes llegados en patera, según datos de Interior recogidos por Europa Press.",
+    "url": "https://forbes.es/baleares/actualidad-baleares/1090870/baleares-supera-por-primera-vez-los-8-000-migrantes-llegados-en-patera-en-un-solo-ano/"
   }
 ]
