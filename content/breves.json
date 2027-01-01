@@ -1,6 +1,21 @@
 [
   {
     "pais": "España",
+    "texto": "CCOO, UGT, CGT, USO y otros sindicatos mantienen la huelga indefinida en el transporte por carretera desde el 15 de enero para exigir la jubilación anticipada de los conductores profesionales, informa EFE.",
+    "url": "https://www.publico.es/sociedad/transporte-carretera-convoca-huelga-indefinida-partir-15-enero.html"
+  },
+  {
+    "pais": "España",
+    "texto": "El debate de investidura de Feijóo se celebrará el 12 y 13 de enero con el apoyo de Vox asegurado en la votación, pero sin acuerdo cerrado sobre si el partido de Abascal entrará en el Gobierno, según Qué!.",
+    "url": "https://www.que.es/2027/01/01/investidura-feijoo-pacto-vox"
+  },
+  {
+    "pais": "España",
+    "texto": "Sindicatos docentes y organizaciones educativas valencianas convocan manifestaciones por la escuela pública el 30 de enero y huelgas provinciales los días 2, 3 y 4 de febrero, recoge Valencia Plaza.",
+    "url": "https://valenciaplaza.com/valenciaplaza/educacion/convocan-manifestaciones-por-la-ensenanza-publica-el-30-de-enero-y-tres-jornadas-de-huelga-en-febrero"
+  },
+  {
+    "pais": "España",
     "texto": "El salario mínimo interprofesional sube desde hoy un 5,3 % tras la aprobación del Consejo de Ministros, y la subida queda excluida de tributar en el IRPF, recoge ABC.",
     "url": "https://www.abc.es/economia/cuentas-corrientes/sube-smi-2027-queda-salaio-minimo-espana-20270101053005-nt.html"
   },
@@ -13,20 +28,5 @@
     "pais": "España",
     "texto": "China rebaja desde hoy del 10 % al 5 % el arancel a la importación de aceite de oliva, una medida que beneficia especialmente a España, informa EFE.",
     "url": "https://es-us.noticias.yahoo.com/aceite-oliva-espa%C3%B1a-especial-beneficia-084035851.html"
-  },
-  {
-    "pais": "España",
-    "texto": "Vera, nacida en Madrid pasada la medianoche, es la primera bebé española de 2027, según El Mundo.",
-    "url": "https://www.elmundo.es/espana/2027/01/01/6b378c48e85ece4d1e8b4570.html"
-  },
-  {
-    "pais": "España",
-    "texto": "La Aemet mantiene el aviso naranja por olas de hasta ocho metros en las costas de Galicia, Asturias, Cantabria y el País Vasco por la borrasca Eric, con avisos amarillos por nieve y viento en otras seis comunidades, informa EDATV.",
-    "url": "https://edatv.news/actualidad/2027-arranca-diez-comunidades-alerta-nieve-viento-oleaje-aviso-naranja-galicia-cantabrico"
-  },
-  {
-    "pais": "España",
-    "texto": "España superó a mediados de diciembre las 53.000 llegadas irregulares en 2026, un 47,8 % más que el año anterior, y Baleares rebasó por primera vez los 8.000 migrantes llegados en patera, según datos de Interior recogidos por Europa Press.",
-    "url": "https://forbes.es/baleares/actualidad-baleares/1090870/baleares-supera-por-primera-vez-los-8-000-migrantes-llegados-en-patera-en-un-solo-ano/"
   }
 ]
