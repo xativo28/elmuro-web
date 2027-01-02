@@ -1,8 +1,18 @@
 [
   {
     "pais": "España",
-    "texto": "La segunda jornada de huelga estatal de los repartidores de Glovo, Uber Eats, Just Eat y sus subcontratas, convocada por CCOO con el apoyo de CGT, terminó a las 9.00 de hoy, tras denuncias sindicales de sanciones por el paro de Navidad, informa Infobae.",
-    "url": "https://www.infobae.com/espana/2027/01/01/los-repartidores-retoman-la-huelga-en-ano-nuevo-y-denuncian-represalias-de-las-empresas-tras-un-paro-historico-el-25-de-diciembre/"
+    "texto": "Feijóo y Abascal encaran la recta final de su negociación a diez días de la investidura: Vox pide garantías de que habrá «un solo gobierno» y propone una comisión de arbitraje, mientras el PP le pide comprometer de antemano su apoyo a los Presupuestos, según Europa Press.",
+    "url": "https://www.teleprensa.com/nacional-3/feijoo-abascal-afrontan-recta-final-negociacion-mientras-vox-pide-garantias-temor-perder-peso-politico/202701020832242592245.html"
+  },
+  {
+    "pais": "España",
+    "texto": "Abascal reparte al 33 % las opciones de que Vox entre en el Gobierno, apoye desde fuera con un acuerdo programático o negocie ley a ley, y cifra el pacto de programa con el PP «a la mitad», recoge El Independiente.",
+    "url": "https://www.elindependiente.com/espana/2027/01/02/pp-vox-mes-negociacion-programa-mitad-fuera-fechas-sin-arquitectura-gobierno/"
+  },
+  {
+    "pais": "España",
+    "texto": "La líder del PSOE andaluz, María Jesús Montero, cree que Sánchez seguirá «en segundo plano» tras dejar la Secretaría General, descarta optar a sucederle y prefiere que le releve una mujer, en una entrevista con Europa Press.",
+    "url": "https://www.teleprensa.com/andalucia/sevilla/montero-cree-que-sanchez-seguira-segundo-plano-dimision-desea-que-suceda-mujer-como-lider-psoe/202701020932262592272.html"
   },
   {
     "pais": "España",
@@ -11,22 +21,12 @@
   },
   {
     "pais": "España",
-    "texto": "La Guardia Civil ha detenido en Zuera (Zaragoza) a un hombre de 41 años como presunto autor de acoso continuado a 33 niñas de entre 9 y 12 años y de amenazas de muerte a sus padres, recoge El País.",
-    "url": "https://elpais.com/sociedad/2026-12-31/detenido-un-hombre-por-acoso-continuado-a-33-ninas-en-zuera-zaragoza.html"
-  },
-  {
-    "pais": "España",
-    "texto": "La Guardia Civil busca al autor del apuñalamiento de un hombre de 40 años en Santa Eulària (Ibiza) durante la Nochevieja; la víctima sigue hospitalizada con pronóstico reservado, según Diario de Ibiza.",
-    "url": "https://www.diariodeibiza.es/ibiza/2027/01/01/guardia-civil-ibiza-busca-apunalamiento-fq-137972229.html"
-  },
-  {
-    "pais": "España",
-    "texto": "La Audiencia Nacional cumple 50 años el 5 de enero y su presidente, Juan Manuel Fernández, señala como retos una respuesta penal más rápida y más juzgados, informa EFE.",
+    "texto": "El Palacio de la Moncloa cumple 50 años como sede de la Presidencia del Gobierno a la espera de su octavo inquilino, previsiblemente Alberto Núñez Feijóo, informa EFE.",
     "url": "https://www.infobae.com/espana/agencias/2027/01/01/temas-del-dia-de-efe-espana-del-sabado-2-de-enero-de-2027/"
   },
   {
     "pais": "España",
-    "texto": "Un frente asociado a la borrasca Eric deja este primer sábado del año lluvias débiles o moderadas en buena parte de la Península, con temperaturas máximas en ascenso, según EFE.",
+    "texto": "La pensión media de jubilación se ha duplicado en España en los últimos 19 años, con subidas desiguales que han reducido la distancia entre provincias, según EFE.",
     "url": "https://www.infobae.com/espana/agencias/2027/01/01/temas-del-dia-de-efe-espana-del-sabado-2-de-enero-de-2027/"
   }
 ]
